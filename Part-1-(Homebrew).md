@@ -1,18 +1,18 @@
-The Homebrew Launcher has many different entrypoints, or methods of launching. The most common is browserhax, which launches the Homebrew Launcher using nothing more than the included browser. This can then be used to install menuhax, which lets you hold a button while the console is booting up to launch the Homebrew Launcher before the rest of the system starts.
+Hombrew Launcher are multe căi de lansare, sau multe metode de lansare. Dar cel mai comun este browserhax, care lansează Homebrew Launcher folosind doar browserul. Asta poate fi folosit pentru a instala menuhax, care te lasă să ți apăsat un buton la pornirea consolei pentru a lansa Homebrew Launcher înainte de restul sistemului.
 
-9.0.0 - 9.8.0: Follow this guide, but skip changing the date and time and initializing savedata in the beginning.
+9.0.0 - 9.8.0: Urmează ghidul, dar sari peste schimbarea dății și Initalize Save Data de la început
 
-9.9.0 - 10.5.0: Follow this guide as written.
+9.9.0 - 10.5.0: Urmează ghidul ca scris.
 
-10.6.0 - 11.0.0, or have a browser version (the last number in the version, such as 11.0.0**-33**) of less than **-20**:    
-Use the following instructions for various alternate entrypoints *in place of* Part 1 (as Browserhax and menuhax were patched with 10.6.0 and will no longer work and versions less than -20 cannot be used with Browserhax.)
+10.6.0 - 11.0.0, au o versiune browser (Ultimul număr în versiune, ca 11.0.0**-33**) mai mică decât **-20**:    
+Folosiți următoarele instrucțiuni pentru alte căi de intrare *în loc de* Partea 1 (ca Browserhax și menuhax care au fost rezolvate cu 10.6.0 și nu va mai funcționa și versiuni mai mici de -20 nu pot fi folosite cu Browserhax.)
     
-+ [Ninjhax](http://smealum.github.io/ninjhax2/) (requires Cubic Ninja)    
-+ [smashbroshax](https://gbatemp.net/threads/397194/) (requires Super Smash Bros. and **only works on New 3DS**) 
-+ [oot3dhax](https://github.com/yellows8/oot3dhax) (requires Ocarina of Time 3D and either a powersaves or another 3DS which has the HomeBrew Launcher)       
-+ [supermysterychunkhax](https://smd.salthax.org/) (requires Pokemon Super Mystery Dungeon and another 3DS which has the HomeBrew Launcher)
-+ [freakyhax](http://plutooo.github.io/freakyhax/) (requires Freakyforms Deluxe)
-+ [basehaxx](http://mrnbayoh.github.io/basehaxx/) (requires Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 with the ability to have a secret base and another 3DS which has the HomeBrew Launcher)
++ [Ninjhax](http://smealum.github.io/ninjhax2/) (îți trebuie Cubic Ninja)    
++ [smashbroshax](https://gbatemp.net/threads/397194/) (îți trebuie Super Smash Bros. and **și funcționează doar pe New3DS**) 
++ [oot3dhax](https://github.com/yellows8/oot3dhax) (îți trebuie Ocarina of Time 3D și powersave-uri saul alt 3DS cu homebrew)       
++ [supermysterychunkhax](https://smd.salthax.org/) (îți trebuie Pokemon Super Mystery Dungeon și alt 3DS cu homebrew)
++ [freakyhax](http://plutooo.github.io/freakyhax/) (îți trebuie Freakyforms Deluxe)
++ [basehaxx](http://mrnbayoh.github.io/basehaxx/) (îți trebuie Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 cu abilitatea de a avea o bază secretă si alt 3DS cu homebrew)
 
 **11.0.0: You MUST have used a hardmod downgrade to successfully complete Part 2 later.**
 
