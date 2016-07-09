@@ -104,7 +104,7 @@ Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defra
    4. Apasă A. 3DS-ul ar trebui să se închidă; asta înseamna că arm9loaderhax merge și altceva este stricat; 3DS-ul **nu** este stricat permanent.
 3. 3DS-ul tău s-ar putea să fie stricat. Pentru suport în timp real, contactează-mă sau orice alt operator de canal pe [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
-## <a name="ts_sys_blue" />Blue screen on boot (bootrom error)
+## <a name="ts_sys_blue" />Ecran albastru la deschidere (eroare bootrom)
 
 1. 3DS-ul tău este stricat.
 2. Îți va trebui un [hardmod](https://gbatemp.net/threads/414498/) sau să repari 3DS-ul / să cumperi un nou 3DS.
