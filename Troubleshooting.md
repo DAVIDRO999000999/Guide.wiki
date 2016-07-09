@@ -4,19 +4,19 @@ Daca nu poți să îți bootezi 3DS-ul, uităte la secțuinea potrivită și con
 
 **Dacă tot nu poți să îți rezolvi problema, te rog să copii fișierele .log de la rădăcina cardului SD într-un [Gist](https://gist.github.com/), apoi vino pentru ajutor pregătit cu o descripție detaliată a problemei și ce ai încercat.**
 
-## <a name="ts_browser" />A browser based exploit is not working
-Browser based exploits (such as browserhax or 2xrsa) are often unstable and crash frequently, but they can sometimes be fixed by doing the following steps.
+## <a name="ts_browser" />Un exploit de browser nu merge
+Exploituri bazate pe browser (ca browserhax sau 2xrsa) sunt instabile și au crashuri frecvent, dar uneori pot fi reparate prin urmarea a următorilor pași.
 
-1. Open the browser, then open the browser settings
-   1. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) 
-   2. Try the exploit again
+1. Deschide browserul, apoi setarile
+   1. Dă scroll și Initialize Savedata (s-ar putea să fie numit și Clear All Save Data) 
+   2. Încearca exploitul din nou până merge.
 
-## <a name="ts_safe_a9lh" />System boots directly SafeA9LHInstaller
-You copied the wrong `arm9loaderhax.bin` file to your SD card (you were only supposed to copy the `3ds` folder and `SafeA9LHInstaller.dat` file from the SafeA9LHInstaller zip).
+## <a name="ts_safe_a9lh" />Sistemul bootează direct în SafeA9LHInstaller
+Ai copiat versiunea greșită de `arm9loaderhax.bin` pe cardul tău SD (trebuia să copii doar folderul `3ds` și `SafeA9LHInstaller.dat` din SafeA9LHInstaller.zip).
 
-1. Use the correct `arm9loaderhax.bin`
-   1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
-   2. Reboot holding select and continue
+1. Folosește `arm9loaderhax.bin`-ul corect.
+   1. Copie `arm9loaderhax.bin` din fișierul zip Luma3DS la rădăcina cardului SD.
+   2. Restartează ținând Select apăsat și continuă.
 
 ## <a name="ts_safe_a9lh_screen" />SafeA9LHInstaller shows a glitched screen
 This happens occasionally, but the reason is unknown. The buttons will still work, but the screen will be glitched looking. 
