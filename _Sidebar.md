@@ -1,4 +1,4 @@
-[Pagina de Start](https://github.com/DAVIDRO999000999/Guide/wiki)    
+[Pagina de Start](https://github.com/DAVIDRO999000999/Guide/wiki/Pagina-de-Start)    
 [FAQ](https://github.com/DAVIDRO999000999/Guide/wiki/FAQ)    
 [Troubleshooting](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/DAVIDRO999000999/Guide/wiki/Get-Started)**
