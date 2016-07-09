@@ -91,20 +91,20 @@ Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defra
 ## <a name="ts_sys_a9lh" />Ecran negru pe SysNAND după instalarea arm9loaderhax
 
 1. Fi sigur că ai un payload care funcționeaza.
-   1. Check for the existence of `arm9loaderhax.bin` in the root of your SD card.
-2. Try resetting Luma's config and fix options
-   1. Delete `/luma/config.bin` from your SD card
-   2. Set your options when it boots
-2. Test booting Hourglass9
-   2. On Luma3DS, hold Start on boot
-2. Try [this test payload](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
-   1. Rename `/arm9loaderhax.bin`, if it exists, to something else.
-   2. Place the `arm9loaderhax.bin` from the archive linked above in your SD root.
-   3. Insert your SD card into your 3DS and power on.
-   4. Press A. Your 3DS should power off; this means arm9loaderhax is working and something else is broken; your device is **not** bricked.
-3. Your 3DS may be bricked. For real time support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+   1. Verifică dacă `arm9loaderhax.bin` există în rădăcina cardului SD.
+2. Încearcă să resetezi configul Luma și să repari opțiunile
+   1. Șterge `/luma/config.bin` din rădăcina cardului SD
+   2. Setează opțiunile la boot.
+2. Încearcă să bootezi Hourglass9
+   2. Pe Luma3DS, ține apăsat Start la pornire
+2. Încearcă [acest payload de test](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
+   1. Renumește `/arm9loaderhax.bin`, dacă există în altceva.
+   2. Pune `arm9loaderhax.bin` din linkul de mai sus în rădăcina cardului SD
+   3. Introduce cardul SD în 3DS-ul tău și pornește consola.
+   4. Apasă A. 3DS-ul ar trebui să se închidă; asta înseamna că arm9loaderhax merge și altceva este stricat; 3DS-ul **nu** este stricat permanent.
+3. 3DS-ul tău s-ar putea să fie stricat. Pentru suport în timp real, contactează-mă sau orice alt operator de canal pe [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 ## <a name="ts_sys_blue" />Blue screen on boot (bootrom error)
 
-1. Your 3DS is bricked.
-2. You will need to get a [hardmod](https://gbatemp.net/threads/414498/) or repair / replace the device.
+1. 3DS-ul tău este stricat.
+2. Îți va trebui un [hardmod](https://gbatemp.net/threads/414498/) sau să repari 3DS-ul / să cumperi un nou 3DS.
