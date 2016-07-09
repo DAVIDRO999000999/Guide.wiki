@@ -18,79 +18,79 @@ Ai copiat versiunea greșită de `arm9loaderhax.bin` pe cardul tău SD (trebuia 
    1. Copie `arm9loaderhax.bin` din fișierul zip Luma3DS la rădăcina cardului SD.
    2. Restartează ținând Select apăsat și continuă.
 
-## <a name="ts_safe_a9lh_screen" />SafeA9LHInstaller aratã un ecran glitchuit 
-Se întâmplã ocazional , cauza este necunoscutã. Butoanele încã merg, doar ecranul aratã rãu
+## <a name="ts_safe_a9lh_screen" />SafeA9LHInstaller arată un ecran glitchuit 
+Se întâmplã ocazional , cauza este necunoscută. Butoanele încă merg, doar ecranul arată rău
 
-1. Urmeazã instruc
-   1. Press select and arm9loaderhax will be installed
-   2. The console will reboot
+1. Urmează instrucțiunile
+   1. Apasă select și arm9loaderhax va fi instalat
+   2. Consola se va restarta
 
-## <a name="ts_bs_rednand" />Black screen on RedNAND boot
+## <a name="ts_bs_rednand" />Ecran negru când lansez RedNAND
 
-1. Try resetting Luma's config and fix options
-   1. Delete `/luma/config.bin` from your SD card
-   2. Set your options when it boots
-2. Try restoring a backup to RedNAND. *(You should have one of these)*
+1. Încearcă să resetezi configul
+   1. Șterge `/luma/config.bin` depe cardul SD
+   2. Setează opțiunile când încerci sa pornești RedNAND.
+2. Încearca să d-ai restore la un backup. *(Ar trebui să ai unul)*
 
-## <a name="ts_otphelper_verify_fail" />OTPHelper fails to verify my NAND
+## <a name="ts_otphelper_verify_fail" />OTPHelper nu poate să îmi verifice NAND-ul
 
-Do the steps for the error you are getting.
+Fă pași pentru eroarea pe care o primești.
 
 ####"FIRM0 hash mismatch!"
 
-1. **STOP; DO NOT TOUCH ANYTHING; A REBOOT RIGHT NOW COULD BRICK YOU IF AN INCORRECT FIRM WAS INSTALLED TO SYSNAND**
-3. Download the 2.1.0 [firm.bin](https://mega.nz/#!R0NHBBhZ!R8EjGr9aL5iL_OFoGmDpXxtoIk4bLlFxE68ioo4zLEQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVm55N1dhNmsyZjQ/view?usp=sharing))
-2. On your 3DS, press B until you see the main menu
-3. **Carefully** press the **SELECT** button to eject your SD card
-4. **WITHOUT TURNING OFF YOUR 3DS,** take your SD card out and put it in your computer
-5. Copy `firm.bin` to the root of your SD card
-6. Reinsert your SD card into your 3DS
-7. Press **B** until you see the main menu
-8. Select "FIRM Dump & Inject..."
-9. Select "EmuNAND FIRM0 Inject" from `firm.bin`
-11. Select "EmuNAND FIRM1 Inject" from `firm.bin`
-12. Press B until you see the main menu
-13. Perform "One Click Setup"
-14. If this still fails, restore SysNAND from `sysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section IV - Step 9.
+1. **STOP; NU ATINGE NIMIC!; UN RESTART AR PUTEA SA STRICE CONSOLA!**
+3. Descarca [firm.bin] 2.1.0 (https://mega.nz/#!R0NHBBhZ!R8EjGr9aL5iL_OFoGmDpXxtoIk4bLlFxE68ioo4zLEQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVm55N1dhNmsyZjQ/view?usp=sharing))
+2. Pe 3DS, apasă B până vezi meniul principal
+3. **Atent** apasă **SELECT** pentru a putea scoate cardul SD
+4. **FARA A ÎȚI ÎNCHIDE 3DS-UL** scoate cardul SD și pune-l în calculator
+5. Copie `firm.bin` la rădăcina cardului SD
+6. Pune cardul SD înapoi în 3DS
+7. Apasă **B** până vezi meniul principal
+8. Selectează "FIRM Dump & Inject..."
+9. Selectează "EmuNAND FIRM0 Inject" din `firm.bin`
+11. Selectează "EmuNAND FIRM1 Inject" din `firm.bin`
+12. Apasă B până vezi meniul principal
+13. Apasă "One Click Setup"
+14. Dacă tot nu merge, dă restore la SysNAND din `sysNAND_original.bin`, dă restore la RedNAND din `emuNAND_formatted.bin` și re-încearca Partea 4 - Secțiunea IV - Pasul 9.
 
-####"Validation Stage 1: FAILED" and "Validation Stage 2: FAILED"  
+####"Validation Stage 1: FAILED" și "Validation Stage 2: FAILED"  
 
-You should restore SysNAND from `sysNAND_original.bin`, restore RedNAND from `emuNAND_formatted.bin` and retry from Part 4 - Section IV - Step 9.
+Ar trebui să d-ai restore la SysNAND din `sysNAND_original.bin`, restore la RedNAND din `emuNAND_formatted.bin` și să re-încerci Partea 4 - Secțiunea IV - Pasul 9.
 
 ####"Validation Stage 1: SUCCESS" and "Validation Stage 2: FAILED"
 
-This will happen due to having a fragmented NAND (caused by various things such as rxTools' shitty FBI injection or some Gateway software). OTPHelper cannot check the files of a fragmented NAND, but if you got "Validation Stage 1: SUCCESS" then "Validation Stage 2: FAILED" will rarely be an anything but a false positive.
+Asta se va întâmpla din cauza unui NAND fragmentat (cauzat de 'rxTools' FBI injection sau niște programe Gateway). OTPHelper nu poate să verifice fișierele unui NAND fragmentat, dar dacă ai primit "Validation Stage 1: SUCCESS" apoi "Validation Stage 2: FAILED" rar va fi altceva decât o pozitivă-falsă.
 
-You can either flash to SysNAND at your own risk, or attempt to defragment your NAND by using Decrypt9 to dump your CTRNAND partition, then mounting it on your computer using something like [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) and defragging that mounted CTRNAND using something like [Defraggler](https://www.piriform.com/defraggler/download/standard).
+Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defragment la NAND folosind Decrypt9 pentru a da dump la partiția CTRNAND, apoit montând-o pe calculator folosind ceva de genul [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) și defragmentând acel CTRNAND montat folosind ceva ca[Defraggler](https://www.piriform.com/defraggler/download/standard).
 
-## <a name="ts_otp_helper" />OTPHelper/Decrypt9 won't restore / can't find my NAND backup
+## <a name="ts_otp_helper" />OTPHelper/Decrypt9 nu dă restore / nu îmi poate găsi backup-ul NAND
 
-1. Make sure you do not have any folder named "Decrypt9" on **the root** of your SD card
-1. Try redownloading and recopying the OTPHelper files
-3. Try checking your SD card file system with something like `fsck.vfat <sd partition path>` (on *nix) or `CHKDSK <sd drive letter> /F` (on Windows)
-2. Try backing up your SD card files, then formatting it and copying them back
-5. Try a different SD card
+1. Fi sigur că nu ai nici un folder numit "Decrypt9" pe **rădăcina** cardului SD
+1. Încearcă să re-descarci și să re-copi fișierele pentru OTPHelper
+3. Încearca să verifici file systemul cardului tău SD folosind ceva de genul `fsck.vfat <locația partiției>` (pe *nix) sau `CHKDSK <litera cardului SD> /F` (pe Windows)
+2. Încearca să faci un backup la toate fișierele de pe cardul SD, formateaza cardul, și copiăle înapoi
+5. Încearca un card SD diferit.
 
-## <a name="ts_sys_down" />Black screen on SysNAND boot after downgrading
+## <a name="ts_sys_down" />Ecran negru pe SysNAND după downgrade
 
-1. Try booting with your SD card out, and then reinserting it after booting.
-   1. Power off your 3DS by holding down the power button.
-   2. Take out the SD card.
-   3. Power on the 3DS.
-   4. When the home menu appears, reinsert your SD card.
-2. If you have a hardmod and a NAND backup, flash the backup back to SysNAND.
-3. Try booting into recovery mode and updating your system.    
-   *This probably will not work for an Old 3DS downgraded to 2.1.0*    
-   **This will BRICK a New 3DS downgraded to 2.1.0**
-   1. Power off your 3DS by holding down the power button.
-   2. Hold L+R+A+Up.
-   3. Power on the 3DS.
-   4. If you enter safe mode, update your 3DS *only if you have an entrypoint for the latest FW version and it is possible to downgrade from it* and attempt the downgrade again.
-4. Your 3DS may be bricked. For real time support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
+1. Încearca să bootezi fară cardul SD, și pune-l înauntru dupa ce ai bootat.
+   1. Închideți 3DS-ul folosind butonul de power.
+   2. Scoate cardul SD.
+   3. Pornește 3DS-ul.
+   4. Când ecranul principal apare poți să pui cardul SD inapoi.
+2. Dacă ai un hardmod și un backup NAND, dă flash la backup pe SysNAND.
+3. Încearcă să bootezi în recovery mode și să faci update.    
+   *Probabil nu va merge pe un O3DS pe 2.1.0*    
+   **Acest lucru probabil va strica un N3DS pe 2.1.0**
+   1. Închideți 3DS-ul folosind butonul de putere.
+   2. Țineți apăsat L+R+A+Up.
+   3. Deschideți 3DS-ul.
+   4. Dacă intrați în safe mode, updatați-vă 3DS-ul *doar dacă poți să acesezi Homebrew pe cel mai now FW și este posibil să faci downgrade* și încearcă să faci downgrade din nou.
+4. 3DS-ul tău s-ar putea să fie stricat. Pentru suport în timp real, contactează-mă sau orice alt operator de canal pe [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
-## <a name="ts_sys_a9lh" />Black screen on SysNAND boot after installing arm9loaderhax
+## <a name="ts_sys_a9lh" />Ecran negru pe SysNAND după instalarea arm9loaderhax
 
-1. Ensure you have a working payload.
+1. Fi sigur că ai un payload care funcționeaza.
    1. Check for the existence of `arm9loaderhax.bin` in the root of your SD card.
 2. Try resetting Luma's config and fix options
    1. Delete `/luma/config.bin` from your SD card
