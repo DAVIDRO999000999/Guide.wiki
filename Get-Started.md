@@ -1,4 +1,4 @@
-** Înainte de a începe ghidul, trebuie să se cunoască riscurile de 3DS hacking: De fiecare dată când modificați sistemul dumneavoastră, există întotdeauna potențialul pentru o cărămidă iremediabilă. Sunt rare, dar încă o posibilitate astfel încât asigurați-vă că urmați toate direcțiile EXACT. **
+**Înainte de a începe ghidul, trebuie să se cunoască riscurile de 3DS hacking: De fiecare dată când modificați sistemul dumneavoastră, există întotdeauna potențialul pentru o cărămidă iremediabilă. Sunt rare, dar încă o posibilitate astfel încât asigurați-vă că urmați toate direcțiile EXACT.**
 
 Fiecare parte a acestui ghid este conceput pentru a fi în măsură să fie utilizate independent de celelalte părți, astfel încât oricine poate începe de la partea care se aplică în situația lor. Ca rezultat, software-ul poate fi listat de mai multe ori, în diferite secțiuni de "De ce ai nevoie". Nu aveți nevoie să descarcați software-ul de mai multe ori.
 
@@ -10,9 +10,9 @@ Vechiul 3DS și 2DS sunt dispozitive extrem de similare pe plan intern. Singura 
 
 În cazul în care aveți nevoie de a formata un nou card SD, puteți utiliza [acest] instrument (http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) setat la o mărime a unității de alocare de 32K.
 
-* Următoarele se aplică tuturor dispozitivelor: *
+*Următoarele se aplică tuturor dispozitivelor:*
 
-** 9.0.0 - 9.2.0 (cu un CFW existent): menuhax modificare de tip 1, setați declanșatorul menuhax la D-Pad în jos, apoi porniți ghidul de la partea 4. Rețineți că oriunde "RedNAND" este menționat, se poate pretinde că spune "EmuNAND", în schimb, deoarece acestea sunt foarte asemănătoare și instrucțiunile vor fi aceeași alta decât cea. **
+**9.0.0 - 9.2.0 (cu un CFW existent): menuhax modificare de tip 1, setați declanșatorul menuhax la D-Pad în jos, apoi porniți ghidul de la partea 4. Rețineți că oriunde "RedNAND" este menționat, se poate pretinde că spune "EmuNAND", în schimb, deoarece acestea sunt foarte asemănătoare și instrucțiunile vor fi aceeași alta decât cea.**
 
 <9.0.0: Urmați instrucțiunile de pe "9.2.0 Update" pagina pentru a actualiza în mod direct la 9.2.0.
 
