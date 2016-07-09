@@ -4,9 +4,9 @@
 **[Get Started](https://github.com/DAVIDRO999000999/Guide/wiki/Get-Started)**
 
 
-[Informații OTP](https://github.com/DAVIDRO999000999/Guide/wiki/OTP-Info)    
-[Mărimi NAND](https://github.com/DAVIDRO999000999/Guide/wiki/NAND-Size)    
-[Informații Device](https://github.com/DAVIDRO999000999/Guide/wiki/Device-Info)    
+[Informații OTP](https://github.com/DAVIDRO999000999/Guide/wiki/Informații-OTP)    
+[Mărimi NAND](https://github.com/DAVIDRO999000999/Guide/wiki/Mărimi-NAND)    
+[Informații Device](https://github.com/DAVIDRO999000999/Guide/wiki/Informații-Device)    
 
 
 [Partea 1 - Homebrew](https://github.com/DAVIDRO999000999/Guide/wiki/Part-1-(Homebrew))    
