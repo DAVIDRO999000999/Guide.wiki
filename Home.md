@@ -7,14 +7,13 @@
 [如需查看本教程的中文版，请点击这里（由majia67翻译）](
 https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
-#### Read all of the introductory pages before proceeding.
+#### Citiți toate paginile introductive înainte de a continua.
 
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+**Înainte de a începe ghidul, trebuie să se cunoască riscurile de 3DS hacking: De fiecare dată când modificați sistemul dumneavoastră, există întotdeauna potențialul pentru o consolă iremediabilă. Sunt rare, dar încă o posibilitate astfel încât asigurați-vă că urmați toate direcțiile EXACT.**
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+Acest ghid este conceput pentru a ajuta un utilizator să ia un 3DS complet nemodificat din stoc de firmware complet la firmware-ul arm9loaderhax(ceea ce permite un control aproape complet al dispozitivului pentru lucruri, cum ar fi instalarea software-ului la meniul de start).
 
-**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
+**There has been some confusion among users about what devices they own and their names. See [aceasta](https://github.com/Plailect/Guide/wiki/Device-Info) pagina for images of each kind of 3DS.**
 
 This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JPN, or USA regions on firmware 11.0.0 or below.
 
