@@ -1,12 +1,12 @@
-A valid NAND backup should be one of the following sizes in most situations.
+Un backup NAND valid ar trebui să fie una din aceste mărimi în cele mai multe cazuri
 
-Occasionally, you will get a backup with a different size than one of these listed. It is fine for a backup to be larger than expected, just ensure that it is never *smaller* than the sizes listed.
+Oczional, vei avea un backup cu o mărime diferită. Este ok pentru ca un NAND să fie mai mare, doar fiți siguri că nu este niciodata *mai mic* decât mărimile listate.
 
-**Your backup should match one of the sizes on this page; if it does not, you should delete it and make a new one!**
+**Backup-ul ar trebui să se potrivească una dintre dimensiunile de pe această pagină; dacă nu, ar trebui să-l ștergeți și să faceți unul nou!**
 
-The brand name refers to the manufacturer of the NAND chip in your device, **not** your SD card.
+Numele de marcă se referă la producătorul de cip NAND în aparat, **nu** cardul SD.
 
-**https://github.com/Plailect/Guide/wiki/FAQ#faq_rednand**
+**https://github.com/DAVIDRO999000999/Guide/wiki/FAQ#faq_rednand**
 
 ## 2DS:    
 
