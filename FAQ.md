@@ -1,66 +1,66 @@
-+ <a name="faq_latestfw" />**Q:** *I am on the latest firmware version, is my device hackable?*    
-  **A:** See [this](https://www.reddit.com/r/3dshacks/comments/4iry4s/).
++ <a name="faq_latestfw" />**Q:** *Sunt pe cea mai recentă versiune de firmware, este aparatul meu hackable?*    
+  **A:** Vedeți [asta](https://www.reddit.com/r/3dshacks/comments/4iry4s/).
 
-+ <a name="faq_n3ds" />**Q:** *Do I have to do anything different for New 3DS vs and Old 3DS or 2DS?*    
-  **A:** All device models are done in the same way; OTPHelper autodetects which model you are using and does the correct action for it when you select One Click Setup, including unbricking RedNAND on New 3DS.
++ <a name="faq_n3ds" />**Q:** *Trebuie să fac ceva diferit pentru New 3DS vs și Old 3DS sau 2DS?*    
+  **A:** Toate modelele de dispozitiv sunt efectuate în același mod; OTPHelper automat detectează modelul pe care îl utilizați și face acțiunea corectă pentru ea atunci când selectați One Click Setup, inclusiv RedNAND unbricking pe New 3DS.
 
-+ <a name="faq_updatecfw" />**Q:** *How do I update Luma3DS?*    
-  **A:** Use Luma3DS Updater
++ <a name="faq_updatecfw" />**Q:** *Cum pot actualiza Luma3DS?*    
+  **A:** Folosiți updater-ul Luma3DS
 
-+ <a name="faq_rednand" />**Q:** *What is the difference between RedNAND and EmuNAND?*    
-  **A:** RedNAND and EmuNAND are both different types of [NAND redirection](http://3dbrew.org/wiki/NAND_Redirection) with small differences in the way they are handled behind the scenes. The main advantage to using RedNAND instead of EmuNAND is that RedNAND will *always* use the smallest [NAND size](https://github.com/Plailect/Guide/wiki/NAND-Size) the device offers, regardless of the size of the SysNAND chip. For example, a New 3DS user with a 1.8GB internal NAND chip will only have to use 1.2GB for all RedNAND backups.
++ <a name="faq_rednand" />**Q:** *Care este diferența dintre RedNAND și EmuNAND?*    
+  **A:** RedNAND și EmuNAND sunt ambele tipuri diferite de [redirecționare NAND] (http://3dbrew.org/wiki/NAND_Redirection), cu mici diferențe în modul în care sunt tratate în spatele scenei. Principalul avantaj de a utiliza RedNAND în loc de EmuNAND este că RedNAND va * intotdeauna * utiliza cea mai mică [dimensiune NAND] (https://github.com/Plailect/Guide/wiki/NAND-Size) ofertele de dispozitiv, indiferent de dimensiunea de cip SysNAND. De exemplu, un utilizator nou 3DS cu un cip 1.8GB intern NAND va trebui să utilizeze numai 1.2GB pentru toate copiile de rezervă RedNAND.
 
-+ <a name="faq_gatewaysky" />**Q:** *I heard about this thing I have to pay for (Gateway, Sky3DS, etc), is that something I need?*    
-  **A:** No. arm9loaderhax is a superior method of loading hax that runs early in boot and opens up the opportunity for things such as true custom firmware.
++ <a name="faq_gatewaysky" />**Q:** *Am auzit despre acest lucru(Gateway, Sky3DS, etc), este nevoie de așa ceva?*    
+  **A:** Nu. Arm9loaderhax este o metodă superioară de încărcare hax care ruleaza devreme în încărcare și deschide oportunitatea pentru lucruri, cum ar fi firmware adevărat.
 
-+ <a name="faq_gatewaysaves" />**Q:** *How do I move saves from an existing Gateway setup to device installed games?*    
-  **A:** See [this](https://gbatemp.net/threads/425743/)
++ <a name="faq_gatewaysaves" />**Q:** *Cum pot muta salvări de la o configurație de Gateway existentă la jocuri instalate pe dispozitiv?*    
+  **A:** Vedeți [asta](https://gbatemp.net/threads/425743/)
 
-+ <a name="faq_need" />**Q:** *What do I need to do this guide?*    
-  **A:** This guide can be completely done with free software and **(if you are on 10.6.0 or 10.7.0)** a compatible game   
-    *Note: If you are using a game for hacks, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.*
++ <a name="faq_need" />**Q:** *De ce am nevoie pentru a face acest ghid?*    
+  **A:** Acest ghid poate fi complet realizat cu software-ul liber și **(dacă sunteți pe 10.6.0 sau 10.7.0)** un joc compatibil
+     * Notă: Dacă utilizați un joc pentru hax, va trebui să introduceți homebrew lansator folosindu-l în loc de browserhax sau menuhax. După parcurgerea inițială 9.2.0 downgrade, nu mai este nevoie de joc pentru a finaliza restul ghidului.*
 
-+ <a name="faq_risky" />**Q:** *How risky is hacking my console?*    
-  **A:** Bricks are now *basically* impossible unless you ignore/circumvent all safety checks.
++ <a name="faq_risky" />**Q:** *Cât de riscant este să îmi modez consola mea?*    
+  **A:** Cărămizile sunt acum * practic * imposibile, cu excepția cazului în care ignorați toate controalele de siguranță.
 
-+ <a name="faq_piracy" />**Q:** *Can I pirate games with this?*    
-  **A:** [Yes](https://github.com/Cruel/freeShop/releases). Do not ask me any further questions related to piracy than are answered here, there are plenty of other resources for that.
++ <a name="faq_piracy" />**Q:** *Pot pirata jocuri cu asta?*    
+  **A:** [Da](https://github.com/Cruel/freeShop/releases). Nu-mi pune întrebări suplimentare legate de piraterie decât sunt răspunse aici, există o mulțime de alte resurse pentru asta.
 
-+ <a name="faq_piracy_online" />**Q:** *Can I play online with pirated games without getting banned?*    
-  **A:** If you installed the CIA file, you won't get banned. If you are using a flashcart, you might be.
++ <a name="faq_piracy_online" />**Q:** *Pot juca on-line, cu jocuri piratate, fără a fi banat?*    
+  **A:** Dacă ați instalat fișierul CIA, nu veți primi ban. În cazul în care utilizați un flashcart, s-ar putea să fiți.
 
-+ <a name="faq_piracy_header" />**Q:** *Do I need this thing I heard about called a private header?*    
-  **A:** Those are only needed for flashcarts, not CIA installed games.
++ <a name="faq_piracy_header" />**Q:** *Am nevoie de acest lucru am auzit despre, numit un header privat?*    
+  **A:** Acestea sunt necesare doar pentru flashcarturi, nu pentru jocuri instalate cu fișiere CIA.
 
-+ <a name="faq_homebrew" />**Q:** *Can I run awesome homebrew and emulators with this?*    
-  **A:** Yes! Custom Firmware not only enables the Homebrew Launcher, but it also will give you hacks on all versions, which means you keep it forever, even with updates.
++ <a name="faq_homebrew" />**Q:** *Pot rula homebrew minunat și emulatoare cu asta?*    
+  **A:** Da! Firmware-ul nu numai că permite Homebrew Launcher, dar, de asemenea, vă va da hacks pe toate versiunile, ceea ce înseamnă că păstrați-l pentru totdeauna, chiar și cu actualizări.
 
-+ <a name="faq_regionfree" />**Q:** *Can I use this to play games from other regions?*    
-  **A:** Luma3DS supports Region Free patches, which enables users to install games from any region without any extra modification or steps.
++ <a name="faq_regionfree" />**Q:** *Pot folosi aceasta pentru a juca jocuri din alte regiuni?*    
+  **A:** Luma3DS sprijină patchuri de region-free, care le permite utilizatorilor să instaleze jocuri din orice regiune, fără nici o modificare suplimentară sau pași.
 
-+ <a name="faq_updates" />**Q:** *Is it safe to update CFW SysNAND?*    
-  **A:** Yes, but if you are feeling apprehensive you can wait until there is confirmation it works.
++ <a name="faq_updates" />**Q:** *Este sigur pentru a actualiza CFW SysNAND?*    
+  **A:** Da, dar dacă vă simțiți neliniștiți puteți aștepta până când există confirmarea că funcționează.
 
-+ <a name="faq_support" />**Q:** *Where should I go for support?*    
-  **A:** For support, contact me or any other channel operator at [#3dshacks on Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4).
++ <a name="faq_support" />**Q:** *În cazul în care îmi trebuie, unde trebui să mă duc pentru sprijin?*    
+  **A:** Pentru sprijin, contactați-mă sau orice alt operator de canal de la [# 3dshacks de pe Rizon IRC] (https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
-+ <a name="faq_le4gbsd" />**Q:** *Can I do this with a 4GB (or smaller) SD card?*    
-  **A:** You might be able to make do with 4GB, but any smaller is pushing it, because the emuNAND itself will take up about 1GB of your card and NAND backups are large. You may have to unmount your SD to transfer files to or from your computer more frequently than the guide instructs. Do so at your own risk.
++ <a name="faq_le4gbsd" />**Q:** *Pot face acest lucru cu un card de 4GB (sau mai mic)?*    
+  **A:** S-ar putea sa fiți capabili de a face acest lucru cu 4GB, dar orice este mai mic împinge limitele, pentru că emuNAND în sine va lua aproximativ 1GB de spațiu și NAND backup-uri sunt mari. Poate fi necesar să demonteazi cardul SD pentru a transfera fișiere către sau de la computer mai frecvent decât ghidul instructează. Daca faci acest lucru ești pe propriul risc.
 
-+ <a name="faq_ge128gbsd" />**Q:** *Can I use a 128 GB (or larger) SD card?*    
-  **A:** Yes, but some users have reported slowdowns when using such large sizes. Note that you cannot format the card with exFAT; you need to format it with FAT32.
++ <a name="faq_ge128gbsd" />**Q:** *Pot să folosesc un card SD de 128 de GB(sau mai mare)?*    
+  **A:** Da, Dar unii utilizatori au raportat reducerea vitezei atunci când se utilizează astfel de dimensiuni mari. Rețineți că nu puteți formata cardul cu exFAT; trebuie să-l formatați cu FAT32.
 
-+ <a name="faq_movesd" />**Q:** *How do I move to a new SD card at the end of this?*    
-  **A:** Just copy all the files to the new SD card.
++ <a name="faq_movesd" />**Q:** *Cum pot să mă mut la un nou card SD la sfârșitul acestui ghid?*    
+  **A:** Doar copie toate fișierele la un nou card SD.
 
-+ <a name="faq_NNID" />**Q:** *Can I keep my NNID?*    
-  **A:** If you start with an NNID and follow every step, you will end up keeping your NNID at the end.
++ <a name="faq_NNID" />**Q:** *Pot sa îmi păstrez propriul NNID?*    
+  **A:** Dacă începi cu un NNID și urmezi fiecare pas, vei avea NNID-ul tau la sfârșit.
 
-+ <a name="faq_systransfer" />**Q:** *What about System Transfers?*    
-  **A:** Once you have completed the guide, you can system transfer to and from an arm9loaderhax'd 3DS or 2DS exactly like you would a regular stock console or EmuNAND (you will lose any non-legitimate games/themes/DLC in the transfer; saves will stay even for games that are lost).
++ <a name="faq_systransfer" />**Q:** *Pot să fac transfere de sistem?*    
+  **A:** Odată ce ați completat acest ghid, puteți să faceți transfer de la un sistem cu arm9loaderhax exact cum ai face cu o consolă nouă sau EmuNAND (vei pierde orice joc ne-legitimat/teme/DLC în transfer; salvarile se vor păstra chiar și pentru jocurile care au fost pierdute în transfer).
 
-+ <a name="faq_nopc" />**Q:** *Can I do this without a computer (e.g. an Android phone)?*    
-  **A:** You may be able to complete up to part 3 of the guide (getting emuNAND running). However, part 4 as of now requires a computer to inject FBI into Health & Safety.
++ <a name="faq_nopc" />**Q:** *Pot să fac asta fără un calculator (e.x. un telefon Android)?*    
+  **A:** S-ar putea să poți completa până la partea a III-a a ghidului (făcând un emuNand). Dar, la partea a-IV-a, la timpul scriieri este necesar să ai un calculator pentru a injecta FBI în Health & Safety.
 
-+ <a name="faq_problem" />**Q:** *Help! Something bad happened and now I cannot boot...*    
-  **A:** Please look at the [[troubleshooting guide|Troubleshooting]].
++ <a name="faq_problem" />**Q:** *Ajutor! Ceva rău s-a întâmplat și acum nu pot s-a bootez...*    
+  **A:** Te rog să te uiți la [[troubleshooting guide|Troubleshooting]].
