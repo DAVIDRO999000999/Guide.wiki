@@ -1,6 +1,6 @@
-This page is to help new users differentiate between the different 3DS devices.
+Această pagină este de a ajuta utilizatorii noi să facă diferența între diferitele dispozitive 3DS.
 
-The colors may vary, but note the button placement and features of each device carefully.
+Culorile pot varia, dar nu și plasarea butonului și caracteristicile fiecărui dispozitiv.
 
 ##New 3DS
 
