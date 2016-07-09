@@ -14,7 +14,7 @@ Vechiul 3DS și 2DS sunt dispozitive extrem de similare pe plan intern. Singura 
 
 **9.0.0 - 9.2.0 (cu un CFW existent): menuhax modificare de tip 1, setați declanșatorul menuhax la D-Pad în jos, apoi porniți ghidul de la partea 4. Rețineți că oriunde "RedNAND" este menționat, se poate pretinde că spune "EmuNAND", în schimb, deoarece acestea sunt foarte asemănătoare și instrucțiunile vor fi aceeași alta decât cea.**
 
-<9.0.0: Urmați instrucțiunile de pe "9.2.0 Update" pagina pentru a actualiza în mod direct la 9.2.0.
+<9.0.0: Urmați instrucțiunile de pe pagina "Update-ul 9.2.0" pentru a actualiza în mod direct la 9.2.0.
 
 9.0.0 - 9.2.0: Start pe "Partea 1 - Homebrew", apoi săriți de cele mai multe "Partea a 2 - 9.2.0 Downgrade" (mai multe informații pe această pagină).
 (9.0.0 și 9.1.0 sunt practic identice cu 9.2.0)
