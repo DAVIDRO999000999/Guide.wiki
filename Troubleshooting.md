@@ -1,8 +1,8 @@
-If you are unable to boot your 3DS, please look for the section relevant to you, and follow the instructions. Once a solution works for you, you can proceed on with the main guide.
+Daca nu poți să îți bootezi 3DS-ul, uităte la secțuinea potrivită și continuă cu ghidul.
 
-(The section is fairly long, try using Ctrl+F to search for your issue.)
+(Această secțiune este destul de lungă, încearca să folosești Ctrl+F pentru a îți căuta problema.)
 
-**If you still cannot solve your issue and need to reach out for help, please paste the contents of all relevant .log files from the root of your SD card into a [Gist](https://gist.github.com/), then come for help prepared with a detailed description of your problem and what you've tried.**
+**Dacă tot nu poți să îți rezolvi problema, te rog să copii fișierele .log de la rădăcina cardului SD într-un [Gist](https://gist.github.com/), apoi vino pentru ajutor pregătit cu o descripție detaliată a problemei și ce ai încercat.**
 
 ## <a name="ts_browser" />A browser based exploit is not working
 Browser based exploits (such as browserhax or 2xrsa) are often unstable and crash frequently, but they can sometimes be fixed by doing the following steps.
