@@ -1,5 +1,5 @@
-[Home](https://github.com/Plailect/Guide/wiki)    
-[FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
+[Home](https://github.com/DAVIDRO999000999/Guide/wiki)    
+[FAQ](https://github.com/DAVIDRO999000999/Guide/wiki/FAQ)    
 [Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
 
