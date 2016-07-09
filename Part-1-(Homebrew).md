@@ -14,9 +14,9 @@ Folosiți următoarele instrucțiuni pentru alte căi de intrare *în loc de* Pa
 + [freakyhax](http://plutooo.github.io/freakyhax/) (îți trebuie Freakyforms Deluxe)
 + [basehaxx](http://mrnbayoh.github.io/basehaxx/) (îți trebuie Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 cu abilitatea de a avea o bază secretă si alt 3DS cu homebrew)
 
-**11.0.0: You MUST have used a hardmod downgrade to successfully complete Part 2 later.**
+**11.0.0: Iți trebuie un hardmod pentru a completa Partea a II-a.**
 
-<9.0.0: you can find instructions for updating to 9.2.0-20 [here](https://github.com/Plailect/Guide/wiki/9.2.0-Update). Browserhax does not support versions below 9.0.0.
+<9.0.0: poți găsi instrucțiuni pentru a updata la 9.2.0-20 [aici](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update). Browserhax nu suportă versiuni mai mici de 9.0.0.
 
 If you are using a game for hax, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax while on 10.6.0/10.7.0. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.
 
