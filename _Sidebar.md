@@ -1,24 +1,24 @@
-[Home](https://github.com/DAVIDRO999000999/Guide/wiki)    
+[Pagina de Start](https://github.com/DAVIDRO999000999/Guide/wiki)    
 [FAQ](https://github.com/DAVIDRO999000999/Guide/wiki/FAQ)    
 [Troubleshooting](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting)    
 **[Get Started](https://github.com/DAVIDRO999000999/Guide/wiki/Get-Started)**
 
 
-[OTP Info](https://github.com/DAVIDRO999000999/Guide/wiki/OTP-Info)    
-[NAND Size](https://github.com/DAVIDRO999000999/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/DAVIDRO999000999/Guide/wiki/Device-Info)    
+[Informații OTP](https://github.com/DAVIDRO999000999/Guide/wiki/OTP-Info)    
+[Mărimi NAND](https://github.com/DAVIDRO999000999/Guide/wiki/NAND-Size)    
+[Informații Device](https://github.com/DAVIDRO999000999/Guide/wiki/Device-Info)    
 
 
-[Part 1 - Homebrew](https://github.com/DAVIDRO999000999/Guide/wiki/Part-1-(Homebrew))    
-[Part 2 - 9.2.0 Downgrade](https://github.com/DAVIDRO999000999/Guide/wiki/Part-2-(9.2.0-Downgrade))    
-[Part 3 - RedNAND](https://github.com/DAVIDRO999000999/Guide/wiki/Part-3-(RedNAND))    
-[Part 4 - 2.1.0 Downgrade](https://github.com/DAVIDRO999000999/Guide/wiki/Part-4-(2.1.0-Downgrade))    
-[Part 5 - arm9loaderhax](https://github.com/DAVIDRO999000999/Guide/wiki/Part-5-(arm9loaderhax))     
+[Partea 1 - Homebrew](https://github.com/DAVIDRO999000999/Guide/wiki/Part-1-(Homebrew))    
+[Partea 2 - Downgrade la 9.2.0](https://github.com/DAVIDRO999000999/Guide/wiki/Part-2-(9.2.0-Downgrade))    
+[Partea 3 - RedNAND](https://github.com/DAVIDRO999000999/Guide/wiki/Part-3-(RedNAND))    
+[Partea 4 - Downgrade la 2.1.0](https://github.com/DAVIDRO999000999/Guide/wiki/Part-4-(2.1.0-Downgrade))    
+[Partea 5 - arm9loaderhax](https://github.com/DAVIDRO999000999/Guide/wiki/Part-5-(arm9loaderhax))     
 
-[9.2.0 Update](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update)    
-[Region Changing](https://github.com/DAVIDRO999000999/Guide/wiki/Region-Changing)      
-[Hardmod Downgrade](https://github.com/DAVIDRO999000999/Guide/wiki/Hardmod-Downgrade/)    
-[Updating arm9loaderhax](https://github.com/DAVIDRO999000999/Guide/wiki/Updating-arm9loaderhax/)    
+[Update-ul 9.2.0](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update)    
+[Schimbare de Regiune](https://github.com/DAVIDRO999000999/Guide/wiki/Region-Changing)      
+[Downgrade cu hardmod](https://github.com/DAVIDRO999000999/Guide/wiki/Hardmod-Downgrade/)    
+[Updatare arm9loaderhax](https://github.com/DAVIDRO999000999/Guide/wiki/Updating-arm9loaderhax/)    
 
-[Donations](https://github.com/DAVIDRO999000999/Guide/wiki/Donations)    
-[Credits](https://github.com/DAVIDRO999000999/Guide/wiki/Credits)    
+[Donații](https://github.com/DAVIDRO999000999/Guide/wiki/Donations)    
+[Credite](https://github.com/DAVIDRO999000999/Guide/wiki/Credits)    
