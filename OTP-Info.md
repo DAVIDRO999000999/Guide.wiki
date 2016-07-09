@@ -1,4 +1,4 @@
-** [Link] (https://github.com/Plailect/Guide/wiki/Get-Started) pentru oricine care a fost redirecționat din ghidul de vechiul OTP. **
+**[Link] (https://github.com/DAVIDRO999000999/Guide/wiki/Get-Started) pentru oricine care a fost redirecționat din ghidul de vechiul OTP.**
 
 OTP este o regiune octet 0x100 de date aparent aleatorii la adresa 0x10012000. Se presupune că consola chei unice sunt derivate din această regiune, deși este în prezent necunoscută exact cum. Regiunea este probabil consola de magazin unic de date, care este decriptat de bootrom, dar noi nu știm cum că se face până când cineva a rampelor de bootrom completă protejat. Nu se cunoaște în acest moment dacă cineva a aruncat cu succes bootrom protejat.
 
