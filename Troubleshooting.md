@@ -18,10 +18,10 @@ Ai copiat versiunea greșită de `arm9loaderhax.bin` pe cardul tău SD (trebuia 
    1. Copie `arm9loaderhax.bin` din fișierul zip Luma3DS la rădăcina cardului SD.
    2. Restartează ținând Select apăsat și continuă.
 
-## <a name="ts_safe_a9lh_screen" />SafeA9LHInstaller shows a glitched screen
-This happens occasionally, but the reason is unknown. The buttons will still work, but the screen will be glitched looking. 
+## <a name="ts_safe_a9lh_screen" />SafeA9LHInstaller aratã un ecran glitchuit 
+Se întâmplã ocazional , cauza este necunoscutã. Butoanele încã merg, doar ecranul aratã rãu
 
-1. Follow instructions as normal
+1. Urmeazã instruc
    1. Press select and arm9loaderhax will be installed
    2. The console will reboot
 
