@@ -13,23 +13,23 @@ https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
 Acest ghid este conceput pentru a ajuta un utilizator să ia un 3DS complet nemodificat din stoc de firmware complet la firmware-ul arm9loaderhax(ceea ce permite un control aproape complet al dispozitivului pentru lucruri, cum ar fi instalarea software-ului la meniul de start).
 
-**There has been some confusion among users about what devices they own and their names. See [aceasta](https://github.com/Plailect/Guide/wiki/Device-Info) pagina for images of each kind of 3DS.**
+**A existat o oarecare confuzie în rândul utilizatorilor cu privire la dispozitivele pe care le dețin și numele acestora. Vedeți [aceasta](https://github.com/Plailect/Guide/wiki/Device-Info) pagina pentru imagini cu fiecare tip de 3DS.**
 
-This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JPN, or USA regions on firmware 11.0.0 or below.
+Acest ghid merge la New 3DS, 3DS vechi, și 2DS în EUR, JPN, și regiunile din SUA privind firmware-ul 11.0.0 sau mai jos.
 
-This guide uses arm9loaderhax, the newest and best method of Custom Firmware that gives us nearly full control of the system only milliseconds into boot, which is similar to the effect of BootMii for the Wii. The benefits of this are numerous, and as such it is recommended to use this guide over any other that relies on outdated software (such as menuhax or rxTools). (We use rxTools in the 9.2.0 update guide because nothing else supports very old software versions.)
+Acest ghid utilizează arm9loaderhax, cel mai nou și cea mai bună metodă de firmware care ne oferă un control aproape complet al sistemului de doar milisecunde în deschiderea lui, care este similar cu efectul BootMii pentru Wii. Beneficiile acestui fapt sunt numeroase, și, ca atare, se recomandă utilizarea acestui ghid asupra oricărei alte care se bazează pe software depășite (cum ar fi menuhax sau rxTools). (Noi folosim rxTools în ghidul 9.2.0 actualizare, deoarece nimic altceva suporta versiuni de software foarte vechi.)
 
-This guide will take you through the steps of getting an entrypoint into the HomeBrew Launcher, downgrading to 9.2.0 to re-enable ARM9-kernel exploits that were blocked, downgrading to version 2.1.0 to get the console-unique OTP, then installing arm9loaderhax + Luma3DS for permanent homebrew on SysNAND and true custom firmware.
+Acest ghid vă va duce prin etapele de a obține un punct de intrare Homebrew Launcher, retrogradarea la 9.2.0 pentru a reactiva problema de securitate in ARM9-kernel, care au fost blocate, declasarea la versiunea 2.1.0 pentru a obține un OTP unic, apoi instalarea arm9loaderhax + Luma3DS pentru homebrew permanent pe SysNAND și un adevărat firmware.
 
-**If everything goes according to plan, you will lose no data and end up with everything that you started with (games, NNID, saves, etc will be preserved).**
+**Dacă totul merge conform planului, Nu veți pierde nimic și ghidul se încheie cu tot ceea ce ai început cu (jocuri, și, salvează, etc vor fi păstrate).**
 
-The China, Korea, and Taiwan regions shipped with version 4.X which is after the OTP lockout, and as such *cannot* downgrade far enough to get their OTP or use arm9loaderhax.
+Cele China, Coreea, Taiwan și regiunile livrate împreună cu versiunea 4.X, care este, după blocaj OTP, și, ca atare, nu se poate face downgrade suficient de mult pentru a obține OTP lor sau de a folosi arm9loaderhax.
 
-A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
+O mare parte a acestui ghid este de lungă durată backupri NAND și downgraduri, astfel încât întregul proces poate dura mai multe ore grație procesorului lent al 3DS lui.
 
-C, K, and T regions may be able to switch to U, E, or J temporarily but that is outside of the scope of this guide.
+C, K, T și regiunile pot fi în măsură să treacă la U, E sau J temporar, dar care se află în afara domeniului de aplicare al acestui ghid.
 
-This guide was written by me with the process refined and software developed by the fine folks over at [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey). See the credits page for the full credits, this guide would not exist without them.
+Acest ghid a fost scris de mine cu procesul de rafinat și software-ul dezvoltat de cei de la peste fine [#Cakey pe FreeNode] (http://webchat.freenode.net/?channels=%23Cakey). A se vedea pagina de credite pentru creditele complete, acest ghid nu ar exista fără ele.
 
 Sha256Sum | Zip File
 :---: | :---:
