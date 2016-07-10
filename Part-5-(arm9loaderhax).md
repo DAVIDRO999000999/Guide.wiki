@@ -45,103 +45,105 @@ arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loader
 
 1. **Copie `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, și `firm0firm1.xorpad` de la rădăcina cardului SD pe calculatorul dvs.; ele nu înlocuiesc backupuri NAND, dar în caz de NAND backupuri pierdute te pot salva de la pierdere totală a datelor (după ce se mai face un pic de căutări)**
 2. Șterge `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, și `firm0firm1.xorpad` de la rădăcina cardului SD
-2. Delete the `EmuNAND9` folder from the root of your SD card if you have one
-3. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
-3. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
-2. Copy `arm11.bin` and `arm9.bin` from the SafeA9LHInstaller zip to the root of your SD card
-3. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the root of your SD card
-4. Copy `lumaupdate.cia` from the Luma3DS Updater zip to the root of your SD card
-1. Copy `arm9loaderhax.bin` and the `luma` folder from the Luma3DS zip to the root of your SD card
-7. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
-7. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/luma/payloads/` folder on your SD card and rename `EmuNAND9.bin` to `y_EmuNAND9.bin`
-7. Copy `Decrypt9WIP.bin` to the `/luma/payloads/` folder on your SD card and rename `Decrypt9WIP.bin` to `x_Decrypt9WIP.bin`
-1. Copy `aeskeydb.bin` to the root of your SD card
-2. Copy `DspDump.3dsx` to the `/3ds/` folder on your SD card
-2. Copy `emuNAND_original.bin` and `emuNAND_original.bin.sha` from Section II of Part 4 to the root of your SD card
+2. Șterge folderul `EmuNAND9` de la rădăcina cardului SD dacă ai așa un folder
+3. Copie folderul `a9lh` din arhiva `data_input_v2.zip` la rădăcina cardului SD
+3. Copie `payload_stage1.bin` și `payload_stage2.bin` din arhiva arm9loaderhax în folderul `a9lh` la rădăcina cardului SD
+2. Copie `arm11.bin` și `arm9.bin` din arhiva SafeA9LHInstaller la rădăcina cardului SD
+3. Copie `hblauncher_loader.cia` din arhiva hblauncher_loader la rădăcina cardului SD
+4. Copie `lumaupdate.cia` din arhiva Luma3DS Updater la rădăcina cardului SD
+1. Copie `arm9loaderhax.bin` și folderul `luma` din arhiva Luma3DS la rădăcina cardului SD
+7. Copie `Hourglass9.bin` din arhiva Hourglass9 în `/luma/payloads/` și renumește `Hourglass9.bin` în `start_Hourglass9.bin`
+7. Copie `EmuNAND9.bin` din arhiva EmuNAND9 în `/luma/payloads/` pe cardul SD și renumește `EmuNAND9.bin` în `y_EmuNAND9.bin`
+7. Copie `Decrypt9WIP.bin` în folderul `/luma/payloads/` pe cardul SD și renumește `Decrypt9WIP.bin` în `x_Decrypt9WIP.bin`
+1. Copie `aeskeydb.bin` la rădăcina cardului SD
+2. Copie `DspDump.3dsx` în folderul `/3ds/` pe cardul SD
+2. Copie `emuNAND_original.bin` și `emuNAND_original.bin.sha` din Secțiunea II Partea 4 la rădăcina cardului SD
 
-##### Section II - Installing arm9loaderhax
+##### Section II - Instalând arm9loaderhax
 
-12. Reinsert your SD card into your 2.1.0 3DS
-14. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
-    + If you get an error, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_browser)
-    + If you get a glitched screen, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_safe_a9lh_screen)
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-18. Following this, booting to a black screen is normal (Luma3DS cannot boot a 2.1.0 NAND).
-18. Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage)
+12. Pune cardul SD înapoi în 3DS-ul dvs.
+14. Mergi la `http://dukesrg.github.io/2xrsa.html?arm11.bin` pe 3DS
+    + Dacă primești o eroare, [citește asta]
+(https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_browser)
+    + Dacă vezi un ecran glitchuit, [citește asta](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_safe_a9lh_screen)
+14. Selectează Full Install
+15. Instalatorul va instala arm9loaderhax pe 3DS (asta este foarte rapid)
+18. După asta, pornirea la un ecran negru este normal (Luma3DS nu poate lansa un NAND de 2.1.0).
+18. Copie fișierul specific consolei numit `OTP.bin` din folderul `/a9lh/` de pe cardul SD pe un loc sigur în calulatorul dvs. și în locații online(acest fișier este **EXTREM** de important în caz de un exploit nou)
 
-##### Section III - Configuring Luma3DS
+##### Secțiunea III - Configurând Luma3DS
 
-1. Hold select on boot to enter the Luma3DS menu.     
-  + If you get a black screen, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).    
-  + If you boot to SafeA9LHInstaller, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_safe_a9lh).
-1. Use the A button and the D-Pad to turn on the following:    
+1. Ține select la pornire pentru a intra în meniul Luma3DS.     
+  + Dacă primești un ecran negru, [citește asta]
+(https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_sys_a9lh).    
+  + Dacă pornești direct în SafeA9LHInstaller, [citește asta](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_safe_a9lh).
+1. Folosește A și D-Padul pentru a porni următoarele opțiuni:    
  + "Autoboot SysNAND"
  + "SysNAND is updated"
  + "Force A9LH detection"
  + "Show current NAND in System Settings"
  + "Show GBA boot screen in patched AGB_FIRM"
-2. If you are using a New 3DS, you should *also* enable the following:
- + Toggle "New 3DS CPU" to "Clock+L2(x)" for improved game performance
-2. Press Start to save and reboot
-18. Following this, booting to a black screen is normal (Luma3DS cannot boot a 2.1.0 NAND).
+2. Dacă folosești un New3DS, *ar trebui* să pornești următoarele opțiuni:
+ + "New 3DS CPU" to "Clock+L2(x)" pentru performanță mai bună în jocuri
+2. Apasă Start pentru a salva și a restarta
+18. După asta, pornind la un ecran negru este normal (Luma3DS nu poate porni un NAND de 2.1.0).
 
-##### Section IV - Copying RedNAND data to SysNAND
+##### Secțiunea IV - Copiând informațiile RedNAND pe SysNAND
 
-1. Open Hourglass9 from arm9loaderhax by holding Start on boot
-1. Go to "SysNAND Backup/Restore..."
-2. Select "SysNAND Restore"
-3. Confirm and restore from `emuNAND_original.bin`
-4. Your device should now be able to boot properly once more.
-  + If you get a black screen, [follow this troubleshooting guide](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
+1. Deschide Hourglass9 din arm9loaderhax folosind Start la pornire
+1. Du-te la "SysNAND Backup/Restore..."
+2. Selectează "SysNAND Restore"
+3. Confirmă și dă restore la `emuNAND_original.bin`
+4. 3DS-ul ar trebui să poată porni normal din nou.
+  + Dacă primești un ecran negru, [citește asta](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
 
-##### Section V - Removing RedNAND from your SD
+##### Secțiunea V - Ștergând RedNAND de pe cardul SD
 
-2. Press Select on the main menu to eject your SD card
-4. Delete `emuNAND_original.bin` and `emuNAND_original.bin.sha` from the root of your SD card
-3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**    
-(if you followed Part 3 of this guide, you can delete the SD card backup from that - this will replace it)
-0. Reinsert your SD card into your 3DS.
-2. Hold Y on boot to launch EmuNAND9
-4. Go to "SD Format Options", then "Format SD..."
-5. Select the "Format SD (No EmuNAND)" option
-6. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
+2. Apasă Select pe meniul principal pentru a scoate cardul SD
+4. Șterge `emuNAND_original.bin` și `emuNAND_original.bin.sha` de pe rădăcina cardului SD
+3. **Copie toate fișierele de pe cardul SD pe calculator, toate fișierele vor fi șterse în următorul pas**    
+(dacă ai urmărit partea 3 a ghidului, poți să ștergi backup-ul de acolo - asta îl va înlocui)
+0. Pune cardul înapoi în 3DS.
+2. Ține Y la pornire pentru a lansa EmuNAND9
+4. Du-te la "SD Format Options", apoi "Format SD..."
+5. Selectează "Format SD (No EmuNAND)"
+6. Apasă Select pe meniul principal pentru a ejecta cardul SD
+9. Pune cardul SD înapoi în calculator, copie toate fișierele înapoi pe el
 
-##### Section VI - Finalizing setup
+##### Secțiunea VI - Terminând Setup-ul
 
-14. Reinsert your SD card into your 3DS
-15. Still from EmuNAND9, go to EmuNAND Manager Options and make a backup of SysNAND to `sysNAND.bin`
-14. Press Select on the main menu to eject your SD card, then put it in your computer
-17. Rename `sysNAND.bin` to `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` `sysNAND-A9LHAX.bin.sha`, and copy both to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-15. Delete `sysNAND-A9LHAX.bin` and `sysNAND-A9LHAX.bin.sha` from your SD card
-7. Reinsert your SD card into your 3DS then press Start to reboot
-6. Update your CFW SysNAND to the latest version using system settings (if it is not already)
-8. Open Health and Safety (which is now FBI)
-9. Select "SD"
-9. Navigate to `hblauncher_loader.cia` and press A to install
-9. Navigate to `lumaupdate.cia` and press A to install
-10. Exit with the home button
-10. Launch the Homebrew Launcher from the home menu
-12. Select "DSP Dump"
-13. Press Start when prompted to exit
-14. Reboot!
+14. Pune cardul SD înapoi în 3DS
+15. Încă din EmuNAND9, dute în EmuNAND Manager Options și fă un backup la SysNAND în `sysNAND.bin`
+14. Apasă Select pe meniul principal pentru a ejecta cardul SD, apoi pune-l în calculator
+17. Renumește `sysNAND.bin` în `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` `sysNAND-A9LHAX.bin.sha`, și copie ambele la o locație sigură pe calculator; acesta este un backup SysNAND conținând arm9loaderhax **(Backupul ar trebui să fie una dintre [aceste](https://github.com/Plailect/Guide/wiki/NAND-Size) mărimi; dacă nu este așa ar trebui să îl ștergi și să faci altul!)**
+15. Șterge `sysNAND-A9LHAX.bin` și `sysNAND-A9LHAX.bin.sha` de pe cardul SD
+7. Reintrodu cardul SD în 3DS și apasă Start pentru a reporni
+6. Fă Update la CFW SysNAND(dacă nu este deja)
+8. Deschide Health and Safety (care este acum FBI)
+9. Selectează "SD"
+9. Navigează la `hblauncher_loader.cia` și apasă A pentru a instala
+9. Navigează la `lumaupdate.cia` și apasă A pentru a instala
+10. Ieși cu butonul de home
+10. Lansează homebrew launcher folosind iconița
+12. Selectează "DSP Dump"
+13. Apasă Start când ți se zice
+14. Restartează!
 
-If everything has gone according to plan, arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
+Dacă totul a mers ca la plan, arm9loaderhax este instalat, RedNAND este acum SysNAND, nu îți va mai trebui RedNAND, acum vei avea un instalator CIA, și vei putea să lansezi Homebrew Launcher folosind o iconiță. 3DS-ul acum va porni direct în CFW SysNAND.
 
-You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing A. *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
+Acum poți folosi Luma3DS updater pentru a updata Luma3DS la ultima versiune *(Asta nu este același lucru ca un system update.)*
 
-You will no longer be able to boot without the SD card in, that is normal.    
-You will now boot a Custom Firmware based SysNAND by default.    
-You can now hold Select on boot to launch the Luma3DS configuration menu.    
-You can now hold Start on boot to launch Hourglass9, an arm9loaderhax safe NAND tool.    
-You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD management tool.    
-You can now hold X on boot to launch Decrypt9, a full featured NAND + decryption tool which can also be used to [convert a physical game cart](https://www.reddit.com/r/3dshacks/comments/4qgap3/) to an installable file.    
+Nu vei mai putea să pornești fară cardul SD, este normal.
+Acum vei porni într-un Custom Firmware bazat pe SysNAND.    
+Acum poți tine Select apăsat la pornire pentru a lansa ecranul de configurare Luma3DS.    
+Acum poți tine Start apăsat la pornire pentru a lansa Hourglass9. 
+Acum poți tine Y apăsat la pornire pentru a lansa EmuNAND9.  
+Acum poți tine X apăsat la pornire pentru a lansa Decrypt9.  
 
-You can update your arm9loaderhax installation in the future by following the instructions on the [Updating arm9loaderhax](https://github.com/Plailect/Guide/wiki/Updating-arm9loaderhax/) page.
+Poți să updatezi instalația arm9loaderhax în viitor folosind [această](https://github.com/DAVIDRO999000999/Guide/wiki/Updating-arm9loaderhax/) pagină.
 
-To use [NTR CFW](https://github.com/44670/BootNTR/), get `ntr.bin` from the appropriate zip on [this](https://github.com/44670/BootNTR/releases) page and copy it to the root of your SD card, then install `BootNTR.cia` from [this](https://github.com/astronautlevel2/BootNTR/releases/) page.
+Pentru a folosi [NTR CFW](https://github.com/44670/BootNTR/), ia `ntr.bin` din arhiva corecta pe [acest](https://github.com/44670/BootNTR/releases) github și copie-l la rădăcina cardului SD, apoi instalează `BootNTR.cia` de pe [această](https://github.com/astronautlevel2/BootNTR/releases/) pagină.
 
-You can remove any extra files from the root of the SD card that are not in the image.    
+Poți șterge orice fișiere extra de pe cardul SD care nu sunt în imagine.    
 
 ![SD Card](http://i.imgur.com/TbXejSM.png)
