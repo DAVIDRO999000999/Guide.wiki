@@ -23,39 +23,39 @@ Dacă folosești un joc pentru hax, va trebui să folosești același joc pentru
 #### Pașii
 
 Această secțiune vă va duce prin descărcarea unui homebrew starter pack făcut de [smea](https://github.com/smealum) care include fișierele necesare pentru a rula homebrew launcher('boot.3dsx') și alte aplicații ('/3ds/')
-All \*hax variety entrypoints (which are the most commonly used entrypoints such as Ninjhax, oot3dhax, menuhax, and browserhax), after setting up their exploit code, launch a file named `boot.3dsx`, which is the Homebrew Launcher in this case. The file itself can be any valid `.3dsx` homebrew, but the Homebrew Launcher is prefered because it lets us launch *other* homebrew once it's running.
+Toate exploiturile de varietatea \*hax (care sunt cele mai folosite ca Ninjhax, oot3dhax, menuhax, și browserhax), după ce își setează codul de exploit, lansează un fișier numit `boot.3dsx`, care este homebrew launcher în acest caz. Fișierul poate fi orice homebrew dar homebrew launcher este preferat deoarece ne lasă să lansam *alt* homebrew odată ce rulează.
+Acest ghid folosește browserhax, care lansează homebrew launcher printr-un site exploit, dupaia instalăm menuhax, care este o temă exploatată și rulează Homebrew Launcher la pornire. Ambele exploituri au fost rezolvate cu updateul 10.6.0, și dacă folosiți 10.6.0 sau mai sus, vă va trebui un joc de mai sus.
 
-This guide uses browserhax, which runs the homebrew launcher through an exploit site, to install menuhax, which is an exploited theme that can run the Homebrew Launcher at boot. Both of these exploits were patched in 10.6.0, and as a result if you are using 10.6.0 or higher, you will need one of the alternate entrypoints described at the top.
+Orice versiune mai sus de 9.9.0 includ un check de versiune odată ce lansați browserul și nu vă va lăsa să mergeți pe orice site fără a fi pe cea mai nouă versiune, asta înseamnă că ar trebui să updatezi pentru a rula browserhax, dar asta ar însemna să rezolvam problema pe care browserhax o folosește.
 
-All versions above 9.9.0 include a browser version check that will not allow you to go to any sites if you are not on the latest system version, which means you'd normally have to update to the latest to run browserhax, but that would result in patching out browserhax.
+[Workaroundul](https://yls8.mtheall.com/3dsbrowserhax.php) pentru asta, descoperit de [yellows8](https://github.com/yellows8), este să schimbăm data la data de mai jos, apoi să dăm initalize save data rapid (*înainte* ca 3dsul să se conecteze la serverele Nintendo și să verifice versiunea browser). La acest punct, poți continua să folosești browserul normal până ce ceasul ajunge la o zi mai târziu sau închizi browserul.
 
-The [workaround](https://yls8.mtheall.com/3dsbrowserhax.php) for this, discovered by [yellows8](https://github.com/yellows8), is to change the clock to the date detailed below, then initialize the savedata quickly (*before* the 3DS connects to Nintendo to verify browser version). At this point, you can continue to use the browser normally until the clock hits one day later or you exit the browser using the home button.
+Urmărind asta, când instalăm menuhax (o tema cu un exploit) pentru a lansa `boot.3dsx` (în acest caz Homebrew Launcher) când ținem D-Pad jos la pornire.
 
-Following this, we setup menuhax (a custom exploit theme) to launch `boot.3dsx` (in this case the Homebrew Launcher) when we hold D-Pad Down on boot.
+#### De ce ai nevoie
 
-#### What you need
-
-+ The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
-+ An internet connection setup on your 3DS
++ Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
++ O conexiune internet pe 3DS
 
 #### Instructions
 
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card, then put the SD card back into your 3DS
-2. Open the theme menu, change your theme to any other theme, then switch back. This will initialize the theme data and is required
-3. Launch the Settings application
-4. Change the date to `January 1, 2000`
-5. Change the time to `00:00`
-6. Launch the browser, then open the browser settings as fast as possible
-7. Scroll to the bottom and Initialize Savedata (it also may be called Clear All Save Data) as fast as possible
-8. Navigate to `http://yls8.mtheall.com/3dsbrowserhax_auto.php` or scan the QR code on your 3DS (if you get a slider, zoom all the way in on it, then tap the very right edge of it; this can take quite a few tries)    
+1. Copie fisierele folderului `starter` din arhiva `starter.zip` la rădăcina cardului SD, apoi pune cardul SD înapoi în 3DS
+2. Deschide meniul cu teme, schimbă tema la orice altă temă, apoi schimb-o înapoi. Asta va da initialize la theme data și este necesar
+3. Deschide aplicația de setări
+4. Schimbă data la `January 1, 2000`
+5. Schimbă ora și minutul la `00:00`
+6. Deschide browserul, apoi deschide browser settings cât de rapid posibil
+7. Dă scroll până jos și apasă Initialize Savedata (s-ar putea să fie numit și Clear All Save Data) cât de rapid posibil
+8. Navigează la `http://yls8.mtheall.com/3dsbrowserhax_auto.php` sau scanează codul QR pe 3ds 3DS (dacă primești o bară, dă zoom foarte tare pe ea, apoi apasă marginea din dreapta; asta poate lua câteva încercări)    
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
-    + If you get an error, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_browser)
-9. Your console should load the homebrew menu
-10. Open the menuhax_manager application
-11. Press A to install, it may show some errors but that's fine as long as it shows "Success" towards the end
-12. Go back to the main menuhax_manager menu, then select "Configure/check haxx trigger..."
-13. Press A to continue, then select "Type1"
-14. Hold down on the D-Pad, then tap the touch screen; this is the recommended button to use for launching menuhax in this guide because it does not interfere with any other functions of tools we will be using
-15. Go back to the main menuhax_manager menu, then press B, followed by Start to exit back into the Homebrew Launcher
-16. Use the Start button to reboot
-17. You can now hold D-Pad down while the system is booting to launch the Homebrew Launcher
+    + Dacă primești o eroare, [uităte aici]
+(https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_browser)
+9. Consola ar trebui să încarce meniul homebrew
+10. Deschide menuhax_manager.
+11. Apasă A pentru a instala, s-ar putea să apară niște erori dar este ok dacă arată "Success" la final
+12. Du-te înapoi la meniul menuhax_manager, și selectează "Configure/check haxx trigger..."
+13. Apasă A pentru a continua, apoi selectează "Type1"
+14. Ține apăsat jos pe D-Pad, apoi atinge ecranul de jos; acesta este butonul recomandat pentru a lansa menuhax în acest ghid deoarece nu interferează cu alte funcțiuni a alte scule pe care le vom folosi
+15. Du-te înapoi la meniul principal menuhax, apoi apasă B, urmat de Start pentru a ieși inapoi la Homebrew Launcher
+16. Folosește butonul de Start pentru a reporni
+17. Acum poți ține D-Pad jos cât sistemul pornește pentru a lansa homebrew launcherul
