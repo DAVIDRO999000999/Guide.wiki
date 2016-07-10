@@ -63,7 +63,7 @@ Pentru o explicație mai detaliată a securității 3DS, a se vedea [acest lucru
 5. Deschide Homebrew Launcher-ul (dacă ai urmărit ultima parte, poți face asta ținând D-Pad jos la pornire)    
 **Dacă folosești supermysterychunkhax sau smashbroshax ca o cale de intrare, ar trebui să deschizi orice aplicație (ca menuhax_manager) și apoi să o închizi Homebrew Launcher (care va repara memoria folosită de joc). Dacă nu faceți asta, svchax nu va funcționa corect.**
 6. Deschide PlaiSysUpdater
-7. Dacă nu vezi o listă de butoane, închide 3DS-ul folosind butonul de putere și dute înapoi la pasul 5 (asta poate lua multe încercări)
+7. Dacă nu vezi o listă de butoane, închide 3DS-ul folosind butonul de putere și dute înapoi la pasul 7 (asta poate lua multe încercări)
 8. Dacă vezi lista de butoane, continua
 9. Apasă Y pentru a face downgrade la 9.2.0
 7. Dacă ești blocat pe "HAX INIT", închide 3DS-ul folosind butonul de putere și re-încearca (asta poate lua multe încercări)
