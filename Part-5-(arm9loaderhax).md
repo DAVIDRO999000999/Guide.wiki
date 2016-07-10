@@ -1,50 +1,50 @@
-**You cannot use another console's OTP or you will brick GUARANTEED.**
+**Nu poți folosi OTP de la altă consolă sau vei avea o cărămidă GARANTATĂ.**
 
-The final step of this guide is to install arm9loaderhax and setup Luma3DS to run just milliseconds into the boot. This is accomplished by using SafeA9LHInstaller by [AuroraWright](https://github.com/AuroraWright/).
+Ultimul pas al acestui ghid este să instalăm arm9loaderhax și să setam Luma3DS așa în cât să ruleze milisecunde în pornire. Asta este reușit folosind SafeA9LHInstaller de [AuroraWright](https://github.com/AuroraWright/).
 
-This will install [AuroraWright's Fork](https://github.com/AuroraWright/arm9loaderhax) of arm9loaderhax.
+Asta va folosi [AuroraWright's Fork](https://github.com/AuroraWright/arm9loaderhax) de arm9loaderhax.
 
-This guide uses "Updated SysNAND" mode, in which we copy our RedNAND to SysNAND (to keep games and such) and install arm9loaderhax to have permanent SysNAND hax with no RedNAND required at all.
+Acest ghid folosește "Updated SysNAND" mode, în care copiem RedNAND la SysNAND (pentru a păstra jocuri și altele) și instalăm arm9loaderhax pentru a avea SysNAND hax permanent fără RedNAND.
 
-We will also setup the ability to launch payloads from arm9loaderhax, giving us the ability to unbrick our SysNAND from situations that would normally brick us by restoring from backup.
+O să și setăm abilitatea de a lansa diferite payloaduri folosind arm9loaderhax, dândune ablitatea de a repara un brick pe SysNAND.
 
-#### Overview of steps
+#### Prezentare generală a etapelor
 
-In this section, we will go through the process that all the other steps have led up to: actually installing arm9loaderhax.
+În această secțiune, vom merge prin procesul care toți ceilalți pași ne au ajutat să ajungem la: instalând arm9loaderhax.
 
-This is nearly the best possible kind of device exploit because it is permanantly installable into the NAND firm partitions, and runs before most of the OS loads, allowing it to not only work on *all* versions once installed, but also protect itself and recover from most situations that would brick a non-a9lhax 3DS such as a nonfunctional home menu or bad title install.
+Aceast exploit este aproape cel mai bun tip posibil deoarece este instalabil permanent în NAND, și rulează înainte de restul sistemului, cea ce înseamnă că nu doar functionează pe **toate** versiunile odată ce este instalat, dar ne poate ajuta și în cazul unei cărămide.
 
-The file `arm9loaderhax.bin` is what is launched by arm9loaderhax itself after it finishes loading off of NAND, and can be any valid arm9 payload. This file can be replaced at any time, although Luma3DS allows for the launch of other arm9 payloads by holding buttons on boot.
+Fișierul `arm9loaderhax.bin` este ce fișierul lansat de arm9loaderhax după ce este încărcat de pe NAND, și poate fi orice payload ARM9 valid. Acest fișier poate fi înlocuit la orice timp, deși Luma3DS ne lasă să lansăm alte payloaduri prin ținerea butoanelor configurate la pornire(ca menuhax doar că de vro **100x** mai rapid).
 
-In this case, we use Luma3DS by [AuroraWright](https://github.com/AuroraWright/) to boot a patched SysNAND directly, allowing us to completely bypass the need for any kind of RedNAND, vastly simplifying the usage of a hacked 3DS in addition to saving SD card space.
+În acest caz, folosim Luma3DS de [AuroraWright](https://github.com/AuroraWright/) pentru a porni un SysNAND patchuit direct, cea ce înseamnă că nu ne mai trebuie RedNAND, și simplifică folosirea 3DS-ului și salvează spațiu deoarece ștergem RedNAND la final.
 
-Once arm9loaderhax is installed and Luma3DS is setup with the correct options, we then backup our SD card and format it using EmuNAND9 to remove the now obsolete RedNAND and reclaim the SD card space it previously used.
+Odată arm9loaderhax este instalat și Luma3DS este setat cu setările corecte, facem un backup la cardul SD și îl formatăm folosind EmuNAND9 pentru a șterge, acum învechit RedNAND și să recăpătăm spațiul SD folosit.
 
-During this process, we also setup programs such as **FBI** *(installs CIA formatted games and applications)*, **Luma3DS Updater** *(updates our CFW installation easily)*, **Decrypt9** *(NAND + decryption tool which can also convert physical cartridge games to digital CIA files)*, **Hourglass9** *(allows us to restore NANDs and such before boot to recover from bricks and do many other miscellaneous functions)*, and **EmuNAND9** *(manages RedNAND installations in addition to several miscellaneous features)*.
+În acest proces, noi instalăm și porgrame ca **FBI** *(instalează fișiere CIA)*, **Luma3DS Updater** *(ne ajută să faceum update la CFW ușor)*, **Decrypt9** *(Ne ajută să reparăm un 3DS stricat și multe altele)*, **Hourglass9** *(o versiune mai minimalistică a Decrypt9)*, și **EmuNAND9** *(ne ajută cu RedNAND)*.
 
-Screeninit arm9loaderhax payloads turn on the screen before handing control over to arm9loaderhax.bin (making sure it works with all arm9loaderhax.bin files), while noscreeninit arm9loaderhax payloads do not (allowing arm9loaderhax.bin to control things like brightness during boot). You can choose to use either (the guide used to only have screeninit payloads).
+arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loaderhax.bin (fiind sigur că merge cu toate fișierele arm9loaderhax.bin), dar noscreeninit arm9loaderhax nu fac asta (dând voie la arm9loaderhax.bin să controleze chestii ca luminz la pornire). Poți să folosești oricare.
 
-#### What you need
+#### De ce ai nevoie
 
 * [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
-* The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)    
+* Ultima versiune de [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)    
    + See above paragraphs for explanation of "screeninit" and "noscreeninit"
-* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
-* The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
-* The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
-* The latest release of [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
-* The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
-* The latest release of [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
-* The latest release of [DspDump](https://github.com/Cruel/DspDump/releases)
+* Ultima versiune de [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
+* Ultima versiune de [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
+* Ultima versiune de [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
+* Ultima versiune de [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
+* Ultima versiune de [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
+* Ultima versiune de [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
+* Ultima versiune de [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
+* Ultima versiune de [DspDump](https://github.com/Cruel/DspDump/releases)
 
-#### Instructions
+#### Instrucțiuni
 
-##### Section I - Preparatory work
+##### Secțiunea I - Preparații
 
-1. **Copy `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, and `firm0firm1.xorpad` from the root of your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); they do not replace NAND backups, but in the event of lost backups could save you from total data loss (after further research and development is completed)**
-2. Delete `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, and `firm0firm1.xorpad` from the root of your SD card
+1. **Copie `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, și `firm0firm1.xorpad` de la rădăcina cardului SD pe calculatorul dvs.; ele nu înlocuiesc backupuri NAND, dar în caz de NAND backupuri pierdute te pot salva de la pierdere totală a datelor (după ce se mai face un pic de căutări)**
+2. Șterge `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, și `firm0firm1.xorpad` de la rădăcina cardului SD
 2. Delete the `EmuNAND9` folder from the root of your SD card if you have one
 3. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
 3. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
