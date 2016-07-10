@@ -18,12 +18,11 @@ Folosiți următoarele instrucțiuni pentru alte căi de intrare *în loc de* Pa
 
 <9.0.0: poți găsi instrucțiuni pentru a updata la 9.2.0-20 [aici](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update). Browserhax nu suportă versiuni mai mici de 9.0.0.
 
-If you are using a game for hax, you will need to enter HomeBrew Launcher using it instead of browserhax or menuhax while on 10.6.0/10.7.0. After completing the initial 9.2.0 downgrade, you no longer need the game to complete the rest of the guide.
+Dacă folosești un joc pentru hax, va trebui să folosești același joc pentru a intra în HomeBrew Launcher folosindul în locul lui browserhax sau menuhax cât sunteți pe 10.6.0/10.7.0. După ce ați completat downgradeul la 9.2.0, nu vă mai trebuie jocul pentru a completa restul ghidului.
 
-#### Overview of steps
+#### Pașii
 
-This section will take you through the steps of downloading [smea](https://github.com/smealum)'s Homebrew Starter Pack which includes the necessary file to run the Homebrew Launcher (`boot.3dsx`) along with some other useful utilities (the apps in `/3ds/`).
-
+Această secțiune vă va duce prin descărcarea unui homebrew starter pack făcut de [smea](https://github.com/smealum) care include fișierele necesare pentru a rula homebrew launcher('boot.3dsx') și alte aplicații ('/3ds/')
 All \*hax variety entrypoints (which are the most commonly used entrypoints such as Ninjhax, oot3dhax, menuhax, and browserhax), after setting up their exploit code, launch a file named `boot.3dsx`, which is the Homebrew Launcher in this case. The file itself can be any valid `.3dsx` homebrew, but the Homebrew Launcher is prefered because it lets us launch *other* homebrew once it's running.
 
 This guide uses browserhax, which runs the homebrew launcher through an exploit site, to install menuhax, which is an exploited theme that can run the Homebrew Launcher at boot. Both of these exploits were patched in 10.6.0, and as a result if you are using 10.6.0 or higher, you will need one of the alternate entrypoints described at the top.
