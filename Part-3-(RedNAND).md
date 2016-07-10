@@ -31,7 +31,7 @@ Ca urmare a acestui fapt, vom actualiza RedNAND, dar nu avem încă de când Sys
 
 #### Instructions
 
-2. Copie `Luma3DS.dat`, folderul `3ds`, și folderul `luma` din arhiva 'Luma3DS' la rădăcina cardului SD
+2. Copie `Luma3DS.dat`, folderul `3ds`, și folderul `luma` din arhiva `Luma3DS` la rădăcina cardului SD
 1. Copie folderul `3ds` din arhiva EmuNAND9 la rădăcina cardului SD
 2. Copie folderul `3ds` din arhiva TinyFormat la rădăcina cardului SD
 3. **Copie toate fișierle de pe cardul SD pe un folder pe calculatorul dvs., următorul pas va șterge tot cardul SD**
