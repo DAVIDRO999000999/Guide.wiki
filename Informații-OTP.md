@@ -4,7 +4,7 @@ OTP este o regiune octet 0x100 de date aparent aleatorii la adresa 0x10012000. S
 
 Înainte de versiunea 3.0.0-X, modelul de 0x10012000-regiune (OTP) a fost lăsat neprotejat și ar putea fi aruncate de către un atacator cu permisiuni suficiente (cod de execuție ARM9).
 
-După versiunea 3.0.0-X, Nintendo a apelat la blocarea acestei regiuni, folosind CFG_SYSPROT9 de registru, care blochează de asemenea bootloader și este setat extrem de timpuriu în cizme, cu mult înainte de a putea să obțină executarea de cod. Acest registru poate fi setat exact o dată, și nu poate fi oprit până când aparatul este complet oprit, și, prin urmare, este imposibil să se arunce complet OTP fără o versiune 2.1.0-X sau mai jos.
+După versiunea 3.0.0-X, Nintendo a apelat la blocarea acestei regiuni, folosind CFG_SYSPROT9 de registru, care blochează de asemenea bootloader și este setat extrem de timpuriu în pornire, cu mult înainte de a putea să obțină executarea de cod. Acest registru poate fi setat exact o dată, și nu poate fi oprit până când aparatul este complet oprit, și, prin urmare, este imposibil să se arunce complet OTP fără o versiune 2.1.0-X sau mai jos.
 
 Există, totuși, o metodă de a arunca hash al OTP pe versiunea 9.6.0-X. Pentru că Kernel9Loader nu șterge registrul SHA_HASH după ce a fost utilizat, de dumping SHA_HASH va da hash al OTP, care a fost predat Kernel9 de la Kernel9Loader. În plus, există o vulnerabilitate de lungă durată în cazul în care o repornire MCU cauzată de I2C va trebui să RAM nu este clar ca ea.
 
