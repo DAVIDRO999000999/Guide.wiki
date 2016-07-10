@@ -1,43 +1,42 @@
-[**All** variations of sysUpdater, *not* just PlaiSysUpdater, has a *very* small chance of causing a "soft brick" once the downgrade is complete and the device reboots. This will cause the system to boot directly to the Nintendo error screen instructing users to power off the device.](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+[**Toate** variantele de sysUpdater, *nu* doar PlaiSysUpdater, au o *foarte* mică șansă de a provoca o "caramida moale", odată ce downgradeul este complet și repornirea dispozitivului este efectuată. Acest lucru va face ca sistemul să pornească direct pe ecranul de eroare Nintendo instruind utilizatorilor să oprească alimentarea cu energie a dispozitivului.] (Https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-[The reason for this is unknown, but can be prevented by performing a system format *before* downgrading. It seems to happen very often on systems with ambassador status or who have DSiWare installed.](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+[Motivul pentru aceasta este necunoscut, dar poate fi prevenită prin efectuarea unui format de sistem *inainte* de downgrade. Se pare să se întâmple foarte des pe sisteme cu statut de ambasador sau care au instalat DSiWare.] (Https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
-[Once this error happens, it can *only* be fixed by using recovery mode (A + R + L + Up on the D-Pad) to update to the latest system version.](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857) 
+[Odată ce se întâmplă această eroare, se poate *numai* să fie fixat folosind modul de recuperare (A + R + L + Sus pe D-Pad) pentru a actualiza la cea mai recentă versiune de sistem.] (Https://github.com/Plailect/PlaiSysUpdater/issues/8# issuecomment-218588857)
 
-[As of the time this is written, the latest version (11.0.0) has completely blocked all software downgrading, and if someone encounters this error they will be locked out of any further downgrading unless they use a hardmod exploit.](https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+[Din momentul acesta este scris, cea mai recentă versiune (11.0.0) a blocat complet toate metodele de downgrade a software-ului, iar dacă cineva se confruntă cu această eroare acestea vor fi blocate de orice reducere suplimentară, cu excepția cazului în care folosesc un hardmod.] (Https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
 ---
 
-*If you encounter this error and cannot use recovery mode, you can edit the connection settings as long as the 3DS completely fails to connect to any access point (such as if the point being out of range).*
+* Dacă întâlniți această eroare și nu se poate utiliza în modul de recuperare, puteți modifica setările de conectare, atâta timp cât 3DS nu reușește să se conecteze la orice punct de acces (cum ar fi în cazul în care punctul de a fi în afara intervalului). *
 
-This version of PlaiSysUpdater (which is compatible with >9.2.0 systems) uses an unstable exploit, and because of this it may take many tries just to load the button prompts.
+Această versiune a PlaiSysUpdater (care este compatibil cu sistemele> 9.2.0) utilizează un exploit instabil, și acest lucru, deoarece poate dura mai multe incercari doar pentru a încărca lista de butoane și ce fac.
 
-If PlaiSysUpdater crashes at any point during the downgrade (which can happen occasionally), you can power off the system by holding the power button. You will be left with what's called a "partial downgrade" or "partial", which is recoverable.
+În cazul în care se blochează PlaiSysUpdater în orice moment în timpul downgrade (care se poate întâmpla ocazional), aveți posibilitatea să opriți sistemul ținând apăsat butonul de alimentare. Vei fi lăsat cu ceea ce se numește "downgrade parțial" sau "parțial", care poate fi recuperat.
 
-Although a partially downgraded system may show 9.2.0 as the system version, you are not done. You must restart from the beginning and downgrade a second time to install any files that were not installed. Browserhax will work for partial downgrades as long as you are using the recommended version of PlaiSysUpdater.
+Cu toate că un sistem parțial degradat poate arăta ca 9.2.0 versiunea de sistem, nu ați terminat. Trebuie să reporniți de la început și de downgrade a doua oară pentru a instala orice fișiere care nu au fost instalate. Browserhax va lucra pentru retrogradează parțială atâta timp cât utilizați versiunea recomandată de PlaiSysUpdater.
 
-**You MUST downgrade with the correct pack for your console/region or you will BRICK.**
+**TREBUIE downgrade cu pachetul corect pentru consola / regiunea dvs. sau vă veți strica consola.**
 
-**If you are on version 11.0.0, you MUST have used a hardmod downgrade to successfully complete this part.**
+**Dacă sunteți pe versiunea 11.0.0, trebuie să fi folosit o retrogradare hardmod pentru a finaliza cu succes această parte.**
 
-#### Overview of steps
+#### Prezentare generală a etapelor
 
-The 3DS has two different embedded processors, the arm9 and arm11. The arm11 processor is what runs all game and user intractable applications, while the arm9 handles the main security features such as managing cryptographic keys and verifying signatures.
+3DS are doua procesoare integrate diferite, ARM9 și ARM11. Procesorul ARM11 este ceea ce se execută toate joc și utilizatorilor aplicații de greu de rezolvat, în timp ce ARM9 se ocupă de principalele caracteristici de securitate, cum ar fi gestionarea cheilor criptografice și verificarea semnăturilor.
 
-In getting access to the Homebrew Launcher, we have successfully breached the outer layer of [the 3DS's security system](https://smealum.github.io/3ds/32c3/#/19), the arm11 userland. This means that we can now operate with the same privileges as any other regular game or application. Let's take it further.
+În obținerea accesului la Homebrew Launcher, am încălcat cu succes stratul exterior al [sistemului de securitate al 3DS-ului] (https://smealum.github.io/3ds/32c3/#/19), al userland ARM11. Acest lucru înseamnă că putem opera acum cu aceleași privilegii ca și orice alt joc obișnuit sau aplicație. Hai să o luăm în continuare.
 
-The last arm9 kernel exploit that works without extra install steps or hardware was patched with the release of 9.3.0, meaning that in order for us to gain the highest levels of access, which enable arm9loaderhax's installation, we must downgrade to a version below 9.3.0.
+Ultimele nuclee ARM9 exploata lucrări similare fără a instala suplimentar pași sau hardware a fost patch-uri cu eliberarea de 9.3.0, ceea ce înseamnă că, pentru noi de a obține cele mai înalte niveluri de acces, care permit instalarea arm9loaderhax, noi trebuie să downgrade la o versiune mai jos de 9.3.0.
 
-In this case, we take advantage of an arm11 kernel exploit, nicknamed ["svchax"](https://github.com/aliaspider/svchax), to gain the ability to install and uninstall system titles, which are components of the OS. This allows us to uninstall current system title versions and replace them with older ones to reopen previously fixed exploits, such as the <9.2.0 arm9 kernel exploit.
+În acest caz, vom profita de un nucleu ARM11 exploata, poreclit ["svchax"] (https://github.com/aliaspider/svchax), pentru a obține capacitatea de a instala și titluri de sisteme de dezinstalate, care sunt componente ale sistemului de operare. Acest lucru ne permite să dezinstalați versiunile curente din titlu de sistem și să le înlocuiască cu cele mai mari pentru a redeschide exploatarea fixate anterior, cum ar fi <kernel 9.2.0 ARM9 exploit.
 
-For a more detailed explanation of the 3DS's security, see [this](http://yifan.lu/2016/04/06/the-3ds-cryptosystem/) blog post by [yifanlu](https://github.com/yifanlu/).
+Pentru o explicație mai detaliată a securității 3DS, a se vedea [acest lucru] (http://yifan.lu/2016/04/06/the-3ds-cryptosystem/) post pe blog de [yifanlu] (https://github.com/yifanlu/).
+#### De ce ai nevoie
 
-#### What you need
-
-* The Homebrew Launcher and an installed entrypoint (such as menuhax)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* The 9.2.0 firmware pack zip file for your device and region:
+* Homebrew Launcher și un entrypoint instalat (ca menuhax)
+* Ultima versiune de [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* Ultima versiune de [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
+* Versiunea 9.2.0 stock pentru modelul dvs. de 3DS si regiunea:
  +    [New 3DS 9.2.0 - EUR](https://mega.nz/#!F4U32b4B!tPhl3G0HEmzg5Pd5zQ29ndf1icQqU_LBoogygSL13EY
 ) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDOWpMTWdybzF3TUU))    
  +    [New 3DS 9.2.0 - JPN](https://mega.nz/#!VxcF3TIK!Bm5LgFxo5V4Nepe9ZlWnx7bichE1V7p7pR_HqwimU5M
@@ -45,42 +44,42 @@ For a more detailed explanation of the 3DS's security, see [this](http://yifan.l
  +    [New 3DS 9.2.0 - USA](https://mega.nz/#!gslWiIoK!SF7uFk9rzWTK6oitCDoeAdvphcCzhKWsnTAMXw7zwOU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDbEV2aTRjb1oxekE/view?usp=sharing))        
 ~    
- +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+ +    [Old 3DS sau 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - JPN](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+ +    [Old 3DS sau 2DS 9.2.0 - JPN](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
+ +    [Old 3DS sau 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
 
-#### Instructions
+#### Instrucțiuni
 
-**If you are already on 9.2.0-20, skip to step 22.**
+**Dacă ești deja pe 9.2.0-20, sari la pasul 22.**
 
-1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (just in case something goes wrong unexpectedly)**
-1. Copy and merge the `3ds` folder from the PlaiSysUpdater zip to root of your SD card
-2. Copy and merge the `3ds` folder from the EmuNAND9 zip to root of your SD card
-2. Delete any existing `updates` folder from your SD card if there is one
-3. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Eject your SD card and put it back in your 3DS
-5. Boot into the Homebrew Launcher (if you followed the previous part, you can do this by holding D-Pad down on boot)    
-**If you are using supermysterychunkhax or smashbroshax as your entrypoint, you should open any homebrew application (such as menuhax_manager) then close it back to the Homebrew Launcher (which will fix memory contents). If you do not, svchax will not init properly.**
-6. Open PlaiSysUpdater
-7. If you do not see the button prompts, power off your 3DS by holding the power button and try again (this can take many tries)
-8. If you see button prompts, proceed
-9. Press Y to downgrade to 9.2.0
-7. If you are stuck on "HAX INIT", power off your 3DS by holding the power button and try again (this can take many tries)
-10. Wait; do not touch anything even if it appears to freeze
-10. If, after around 30 seconds, it is still frozen, it is safe to power off and try again
-11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
-12. If you get an error in the middle of installation, follow the instructions in the beginning for partial downgrades
-13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
-14. If you get a black screen after downgrading, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
-14. When you have booted, change your theme to anything else, then change it back to remove the old menuhax version
-14. Reinstall menuhax using browserhax and the HomeBrew Launcher (you do not need to reconfigure, just press install in menuhax_manager)
-15. Check the system settings, you should be on 9.2.0
-16. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
-17. Open EmuNAND9 **(This can sometimes take a few tries)**
-18. Go to EmuNAND Manager Options, then backup SysNAND to `sysNAND.bin`
-20. Press Select on the main menu to eject your SD card
-21. Put your SD card in your computer, then copy `sysNAND.bin` and `sysNAND.bin.sha` to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-22. You can delete `sysNAND.bin` and `sysNAND.bin.sha` from your SD card after copying it
-23. Reinsert your SD card into your 3DS, then press Start to reboot
+1. **Acum este un moment bun pentru a folosi un [save manager](https://github.com/meladroit/svdt/releases) pentru a face backup la orice salvări (în caz că ceva nu merge bine)**
+1. Copie folderul `3ds` din arhiva PlaiSysUpdater la rădăcina cardului SD
+2. Copie folderul `3ds` din arhiva EmuNAND9 la rădăcina cardului SD
+2. Șterge orice folder numit `updates` dacă există
+3. Copie folderul `updates` din arhiva cu 9.2.0 la rădăcina cardului SD
+4. Scoate cardul SD și pune-l în 3DS
+5. Deschide Homebrew Launcher-ul (dacă ai urmărit ultima parte, poți face asta ținând D-Pad jos la pornire)    
+**Dacă folosești supermysterychunkhax sau smashbroshax ca o cale de intrare, ar trebui să deschizi orice aplicație (ca menuhax_manager) și apoi să o închizi Homebrew Launcher (care va repara memoria folosită de joc). Dacă nu faceți asta, svchax nu va funcționa corect.**
+6. Deschide PlaiSysUpdater
+7. Dacă nu vezi o listă de butoane, închide 3DS-ul folosind butonul de putere și dute înapoi la pasul 5 (asta poate lua multe încercări)
+8. Dacă vezi lista de butoane, continua
+9. Apasă Y pentru a face downgrade la 9.2.0
+7. Dacă ești blocat pe "HAX INIT", închide 3DS-ul folosind butonul de putere și re-încearca (asta poate lua multe încercări)
+10. Așteaptă; nu apăsa nimic chiar dacă apare ca și cum s-ar fi blocatt
+10. Dacă, după 30 de secunde, este tot blocat, este sigur să închizi consola și să mai încerci odată
+11. Dacă primești o eroare înainte de instalare, închide 3DS-ul folosind butonul de putere și încearca din nou (asta poate lua multe încercări)
+12. Dacă primești o eroare în mijlocul instalării, urmărește instrucțiunile de la început pentru un partial downgrade
+13. Dacă te blocezi la "Rebooting in 10 seconds" pentru mai mult de 10 secunde, poți să închizi 3DS-ul folosind butonul de putere
+14. Dacă primești un ecran negru după downgrade, [încearcă asta](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+14. Când a reușit să pornești, schimbăți tema în altceva, apoi schimb-o înapoi pentru a șterge vechea versiune de menuhax
+14. Reinstalează menuhax folosind browserhax și HomeBrew Launcher (nu trebuie să reconfigurezi, doar apasă install în menuhax_manager)
+15. Verifica setările de sistem, ar trebui să fi pe 9.2.0
+16. Lansează Homebrew Launcher folosind calea de intrare aleasă (ca menuhax)
+17. Deschide EmuNAND9 **(Asta poate lua câteva încercări)**
+18. Du-te la EmuNAND Manager Options, apoi backup SysNAND to `sysNAND.bin`
+20. Apasă Select pe meniul principal pentru a putea scoate cardul SD în siguranță
+21. Pune cardul SD în calculator, apoi copie `sysNAND.bin` și `sysNAND.bin.sha` la o locație sigură; fă backupuri în mai multe locații; acest backup te va salva de la un brick în viitor **(Backupul ar trebui să fie una dintre [aceste](https://github.com/Plailect/Guide/wiki/NAND-Size) mărimi; dacă nu este așa, ar trebui să îl ștergi și să faci altul!)**
+22. Poți să ștergi `sysNAND.bin` și `sysNAND.bin.sha` de pe cardul SD după ce l-ai copiat
+23. Pune cardul înapoi în 3DS, apasă Start pentru a restarta
