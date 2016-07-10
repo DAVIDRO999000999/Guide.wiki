@@ -1,131 +1,131 @@
-**If you somehow get yourself stuck on 2.1.0, read all information on [this](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) page before attempting anything. It could save you from a brick!**
+** Dacă teai blocat cumva pe 2.1.0, citiți toate informațiile privind [asta](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) pagina înainte de a încerca ceva. S-ar putea să te salveze de la o caramida! **
 
-The OTP is a console unique region from which console specific keys seem to be derived, although it is unknown how.
+OTP este o regiune unică consolă de taste care consolă specifice par a fi derivate, cu toate că nu se știe cum.
 
-The OTP is a requirement to use arm9loaderhax, which gets you, among other things, 100% boot rate, RedNAND boot speed almost as fast as regular sysNAND (using something like Luma3DS), and very early Arm9 access. In the future, this will allow for running things like Decrypt9 to unbrick yourself without a hardmod and other awesome tools.
+OTP este o cerință de a utiliza arm9loaderhax, care devine, printre altele, rata de 100% de boot, viteza de boot RedNAND aproape la fel de rapid ca sysNAND regulat (folosind ceva de genul Luma3DS), si acces foarte timpuriu ARM9. In viitor, acest lucru va permite rularea lucruri ca Decrypt9 să te unbrick fără hardmod și alte instrumente minunat.
 
-Since version 3.0, the OTP is locked out early in sysNAND boot. There is a New 3DS only exploit that works on 9.6, but it requires extra hardware. The solution we are using is to downgrade RedNAND (to ensure we don't partial downgrade) to 2.1, then flash RedNAND to sysNAND to get the OTP.
+De la versiunea 3.0, OTP este blocat devreme în sysNAND de boot. Există un nou 3DS exploata numai, care funcționează pe 9.6, dar este nevoie de hardware suplimentar. Soluția pe care o folosim este de a retrograda RedNAND (pentru a ne asigura că nu declasare parțială) la 2,1, apoi flash RedNAND la sysNAND pentru a obține OTP.
 
-If you have an existing EmuNAND, you can follow this part without switching to RedNAND by following all RedNAND steps as if they said EmuNAND.
+Dacă aveți un EmuNAND existent, aveți posibilitatea să urmați această parte fără a comuta la RedNAND urmând toți pașii RedNAND ca și în cazul în care au spus EmuNAND.
 
-More info [here](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](https://3dbrew.org/wiki/OTP_Registers).
+Mai multe informații [aici] (https://github.com/Plailect/Guide/wiki/OTP-Info) și [aici] (https://3dbrew.org/wiki/OTP_Registers).
 
-**Your RedNAND SecureInfo_A MUST be the same as your SysNAND SecureInfo_A or you will BRICK. If you have changed your RedNAND region or otherwise modified SecureInfo_A in any way, you MUST create a NEW RedNAND or you will BRICK.**
+** RedNAND SecureInfo_A dvs. trebuie să fie la fel ca dvs. de SysNAND SecureInfo_A sau va BRICK. Dacă ați modificat regiunea RedNAND sau altfel SecureInfo_A modificate în nici un fel, să creați un nou RedNAND sau va BRICK. **
 
-**You MUST downgrade with the correct pack for your console region or you will BRICK.**
+** TREBUIE downgrade cu pachetul corect pentru regiunea dvs. consolă sau va BRICK. **
 
-*If you are using ReiNand, you MUST be using the latest version (v4.1 or above) or you will be unable to downgrade NATIVE_FIRM on EmuNAND/RedNAND and PlaiSysUpdater will fail 100% of the time.*
+* Dacă utilizați ReiNand, trebuie să utilizați cea mai recentă versiune (v4.1 sau mai sus) sau va fi în imposibilitatea de a retrograda NATIVE_FIRM pe EmuNAND / RedNAND și PlaiSysUpdater va eșua 100% din timp. *
 
-#### Overview of steps
+#### Prezentare generală a etapelor
 
-In this section, we will be downgrading to 2.1.0 in order to take advantage of an oversight in 2.1.0 for the purpose of extracting the [OTP](https://github.com/Plailect/Guide/wiki/OTP-Info) unique to your console. This OTP file is required to install arm9loaderhax, and **cannot** be shared with other consoles.
+În această secțiune, vom fi declasarea la 2.1.0, în scopul de a beneficia de o supraveghere în 2.1.0 în scopul extragerii [OTP] (https://github.com/Plailect/Guide/wiki/OTP- info) unic pentru consola. Acest fișier de OTP este necesar pentru a instala arm9loaderhax, și ** ** nu pot fi partajate cu alte console.
 
-This is accomplished by making backups of both RedNAND and SysNAND, then preparing them for downgrading. We prepare for downgrading by putting all files for various needed applications on the SD card (including injecting FBI, which is an installer for applications in CIA format), then formatting the RedNAND.
+Acest lucru este realizat prin a face copii de siguranță ale ambelor RedNAND și SysNAND, apoi pregătindu-i pentru declasare. Ne pregătim pentru declasare prin punerea toate fișierele pentru diverse aplicații necesare pe cardul SD (inclusiv prin injectare FBI, care este un program de instalare pentru aplicații în format CIA), apoi formatarea RedNAND.
 
-We use the RedNAND for the actual downgrade procedure, rather than SysNAND, because if something installs improperly or goes wrong then you are left with a broken RedNAND (which can be easily restored from SysNAND) rather than being left with a broken SysNAND which would be a brick (nonfunctional console).
+Noi folosim RedNAND pentru procedura actuala retrogradare, mai degrabă decât SysNAND, pentru că, dacă ceva se instalează în mod abuziv sau nu merge bine, atunci sunt lăsate cu un RedNAND rupt (care poate fi ușor restaurate de la SysNAND), mai degrabă decât să fie lăsat cu un SysNAND rupt, care ar fi o caramida (consola nefuncțională).
 
-Before downgrading the RedNAND, we first format it twice (after making a backup). The formatting itself is done to avoid any conflicts with installed user titles and further increase the safety of the process.
+Înainte de a declasarea RedNAND, l-am formata mai întâi de două ori (după efectuarea unei copii de rezervă). Formatarea în sine se face pentru a evita orice conflict cu titluri de utilizator instalate și de a crește și mai mult siguranța procesului.
 
-The reason we format twice, rather than just once, is because RedNAND and SysNAND are determined to be linked if they have both been formatted the same number of times (since the creation of RedNAND).
+Motivul pentru care am formata de doua ori, mai degrabă decât doar o dată, se datorează faptului că RedNAND și SysNAND sunt determinate să fie legate în cazul în care ambele au fost formatate același număr de ori (de la crearea RedNAND).
 
-In the case of most users, since you formatted SysNAND in Part 3, formatting the RedNAND will bring the format count for each NAND up to 1 format which will relink them and cause them to read from the same SD card folders. In our testing, linked NANDs exhibited weird behaviors during the 2.1.0 downgrade process, and because of this we format RedNAND a second time to unlink them again.
+În cazul în care cei mai mulți utilizatori, din moment ce ai formatat SysNAND în partea 3, formatarea RedNAND va aduce contorul de format pentru fiecare NAND de până la 1 format care le va reconecta și a le determina să citească din aceleași foldere de card SD. În testele noastre, NANDs comportamente ciudate legate expuse în timpul procesului de retrogradare 2.1.0, și din cauza acestui format am RedNAND a doua oară pentru a le deconectez din nou.
 
-Once prepared, the RedNAND is then downgraded to the Old 3DS 2.1.0 firmware. We then use OTPHelper, a handy tool once again created by [d0k3](https://github.com/d0k3/), to do the rest of the 2.1.0 setup by running its One Click Setup.
+Odată ce preparare, RedNAND este apoi retrogradat la Old 3DS 2.1.0 firmware-ului. Noi folosim apoi OTPHelper, un instrument la îndemână încă o dată creată de [d0k3] (https://github.com/d0k3/), pentru a face restul de configurare 2.1.0 rulând un singur clic Setup sale.
 
-This setup first checks to see if the console is a New 3DS, and if it finds one it applies some unbricking steps (swapping a NAND header and fixing encryption types) to allow the New 3DS to run an Old 3DS only firmware (since New 3DS shipped with the firmware 8.1.0).
+Această configurare verifică mai întâi pentru a vedea dacă consola este un nou 3DS, iar în cazul în care constată una se aplică niște pași unbricking (swapping un antet NAND și fixare tipuri de criptare) pentru a permite noii 3DS pentru a rula un doar 3DS firmware vechi (deoarece New 3DS livrat cu firmware-ul 8.1.0).
 
-After this New 3DS check, it then (on all consoles) verifies application hashes in RedNAND to ensure the 2.1.0 downgrade successfully completed before copying our RedNAND to SysNAND. It then does some final checks to ensure everything completed successfully, then allows you to reboot.
+După această verificare a New 3DS, ea apoi (pe toate consolele) verifică hash-uri de aplicare, în RedNAND pentru a asigura 2.1.0 downgrade finalizat cu succes înainte de a copia RedNAND nostru de SysNAND. Ea face apoi unele controale finale pentru a se asigura tot ceea ce a finalizat cu succes, atunci vă permite să reporniți.
 
-Upon booting 2.1.0, we use a browser-based arm9 kernel exploit (["2xrsa"](https://github.com/b1l1s/2xrsa) by [Bilis](https://github.com/b1l1s)) to boot OTPHelper and dump the console unique OTP before restoring our SysNAND from backup to go back to 9.2.0.
+La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] (https://github.com/b1l1s/2xrsa) de [Bilis] (https://github.com/b1l1s)) să pornim OTPHelper și dump consola unic OTP înainte de a restabili SysNAND noastre de rezervă pentru a merge înapoi la 9.2.0.
 
-#### What you need
+#### De ce ai nevoie
 
-* A working RedNAND and CFW (you should have gotten this with Part 3)
-* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* The latest release of [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases/)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The 2.1.0 firmware zip file for your device and region:
+* Un RedNAND funcțional și CFW (ar trebui să ai asta dacă ai urmat Partea 3)
+* Cea mai nouă versiune de [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases/)
+* Cea mai nouă versiune de [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* Cea mai nouă versiune de [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
+* Cea mai nouă versiune de [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
+* Cea mai nouă versiune de [FBI](https://github.com/Steveice10/FBI/releases/)
+* Cea mai nouă versiune de [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* 2.1.0 Stock pentru modelul de 3DS și regiunea:
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - JPN](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
-#### Instructions
+#### Instrucțiuni
 
-##### Section I - Prep Work
+##### Secțiunea I - Muncă de Pregătire
 
-1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (do steps 10 - 18 then install the [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA) (just in case something goes wrong unexpectedly)**
-1. Copy both the `OTPHelper` folder from the OTPHelper zip and the `Decrypt9WIP` folder from the Decrypt9 zip to the `/3ds/` folder on your SD card
-2. Copy `PlaiSysUpdater.cia` from the PlaiSysUpdater zip, `TinyFormat.cia` from the TinyFormat zip, and `arm11.bin` and `arm9.bin` from the OTPHelper zip to the root of your SD card
-18. Reinsert your SD card into your 3DS, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching Luma3DS from the HomeBrew Launcher)
-11. **MAKE SURE YOU ARE IN RedNAND (IF YOU FOLLOWED PART 3, MAKE SURE THAT YOU SEE "EMU" IN FRONT OF THE VERSION NUMBER)**
-10. Update your **RedNAND** to the latest version using system settings if it is not already (**DO NOT ENTER SD CARD MANAGEMENT OR EXIT SYSTEM SETTINGS AS THIS WILL REBOOT YOU INTO SYSNAND**)		
-12. Reboot into SysNAND
-3. **Make sure your WiFi is on (it has not been disabled from the SysNAND home menu settings), you can only toggle it by pulling the battery which resets it to be on**
-2. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-11. Open Decrypt9 **(This can sometimes take a few tries)**, then go to "EmuNAND Options", then "Miscellaneous...", then select the "Health & Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
-12. Press Select to eject your SD card, then put it in your computer
-13. Extract Universal Inject Generator, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
-14. Double click `go.bat` *(or  execute `go.sh` with Terminal on Linux, or double click `Mac_inject_launcher.app` on Mac)*
-15. Copy `FBI_inject_with_banner.app` to the root of your SD card and reinsert your SD card into your 3DS
-16. Press B on Decrypt9, then go to "EmuNAND Options", then "Miscellaneous...", and select the "Health & Safety Inject" option
-17. Press down once to select `FBI_inject_with_banner.app`, then press A and confirm to inject
-18. Go to the main menu, then press Start to reboot
+1. **Acum este un moment bun să folosești un [save manager](https://github.com/meladroit/svdt/releases) pentru a face backup la orice salvări (fă pașii 10 - 18 apoi instalează [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA) (în caz că ceva nu merge ca la plan)**
+1. Copie folderul `OTPHelper` din arhiva OTPHelper și folderul `Decrypt9WIP` din arhiva Decrypt9 în folderul `/3ds/` pe cardul SD
+2. Copie `PlaiSysUpdater.cia` din arhiva PlaiSysUpdater, `TinyFormat.cia` din arhiva TinyFormat, și `arm11.bin` și `arm9.bin` din arhiva OTPHelper la rădăcina cardului SD
+18. Pune cardul SD în 3DS, apoi pornește RedNAND cu orice CFW (dacă ai urmărit Partea 3, poți să faci asta folosind Luma3DS din Homebrew Launcher)
+11. **FI SIGUR CĂ EȘTI ÎN RedNAND (DACĂ AI URMĂRIT PARTEA 3, FI SIGUR CĂ VEZI "EMU" ÎN FAȚA VERSIUNI)**
+10. Fă update la **RedNAND** dacă nu este deja (**NU INTRA ÎN SD CARD MANAGMENT / IEȘI DIN SYSTEM SETTINGS DEOARECE ASTA TE VA PUNE ÎNAPOI ÎN SYSNAND**)		
+12. Restartează în SysNAND
+3. **Fi sigur că ai internetul pornit (nu a fost închis din SysNAND home menu settings)**
+2. Intră în Homebrew Launcher pe SysNAND prin calea preferată
+11. Deschide Decrypt9 **(Asta poate lua câteva încercări)**, apoi dute la "EmuNAND Options", apoi "Miscellaneous...", apoi selectează "Health & Safety Dump" pentru a da dump la Health & Safety într-un fișier numit `hs.app` **(Poți folosi sus, jos / stânga, dreapta pentru a schimba numele)**
+12. Apasă Select pentru a ejecta cardul SD, apoi pune-l în calculator
+13. Extractează Universal Inject Generator, apoi copie `hs.app` de pe cardul SD și `FBI.cia` din arhiva FBI în folderul `input` 
+14. Dublu Click `go.bat` *(sau execută `go.sh` cu Terminal pe Linux, sau double click `Mac_inject_launcher.app` pe Mac)*
+15. Copie `FBI_inject_with_banner.app` la rădăcina cardului SD și introdu cardul SD în 3DS.
+16. Apasă B pe Decrypt9, apoi du-te la "EmuNAND Options", apoi "Miscellaneous...", și selectează opțiunea "Health & Safety Inject"
+17. Apasă jos odată pentru a selecta `FBI_inject_with_banner.app`, apoi apasă A și confirmă pentru a injecta
+18. Du-te la meniul principal, apoi apasă Start pentru a restarta
 
-##### Section II - NAND Backups
+##### Secțiunea II - Backupuri NAND
 
-19. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-20. Open OTPHelper (this can take a few tries in some situations)
-21. Go to "NAND Backup & Restore"
-19. Backup EmuNAND to `emuNAND_original.bin` **(you can use Up and Down / Left and Right to change the name)**
-29. Backup SysNAND to `sysNAND_original.bin`
-7. Press Select on the main menu to eject your SD card
-8. Put your SD card in your computer, then copy over `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.bin.sha`, and `emuNAND_original.bin.sha`  to a safe folder on your computer, you will need them later **(Your backups should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if they do not, you should delete them and make new ones!)**
-9. Delete `emuNAND_original.bin` from your SD card
-9. If you have a small SD card and require space, also delete `sysNAND_original.bin` from your SD card
+19. Intră în Homebrew Launcher pe SysNAND folosind calea preferată
+20. Deschide OTPHelper (asta poate lua câteva încercări)
+21. Du-te la "NAND Backup & Restore"
+19. Backup EmuNAND la `emuNAND_original.bin` **(poți să folosești Sus și Jos / Stânga și Dreapta pentru a schimba numele)**
+29. Backup SysNAND la `sysNAND_original.bin`
+7. Apasă Select pe meniul principal pentru a ejecta cardul SD
+8. Pune cardul SD în calculator, apoi copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.bin.sha`, și `emuNAND_original.bin.sha` la un folder sigur pe calculator, îți vor trebui mai târziu **(Backuprile ar trebui să fie una dintre aceste mărimi [this](https://github.com/Plailect/Guide/wiki/NAND-Size); dacă nu sunt, ar trebui să le ștergi și să faci altele!)**
+9. Șterge `emuNAND_original.bin` de pe cardul SD
+9. Dacă ai un card SD mic și îți trebuie spațiu, șterge și `sysNAND_original.bin` de pe cardul SD
 
-##### Section III - RedNAND Prep
+##### Section III - Preparați RedNAND
 
-18. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching Luma3DS from the HomeBrew Launcher)
-19. Launch the Health and Safety Application (which is now FBI) on RedNAND
-20. Navigate to SD then `TinyFormat.cia` and press A to install
-21. Press home to exit FBI, then launch TinyFormat using the home menu icon
-7. Press Y to format **RedNAND**
-8. Reboot back into RedNAND and complete initial setup *without* signing into your Nintendo Network ID
-  + Be patient, this boot after format has been reported take as long as two minutes for some users!
-9. **Repeat steps 1 through 6, this is not optional (in other words, you must TinyFormat your RedNAND twice - if you do not, your device may brick when you downgrade)**
-10. Remove any TWL_FIRM modifications done to the device or PlaiSysUpdater will throw an error      
-(if you have no idea what this is, don't worry about it; most users will not need to do this)    
-    + To do this, use [3DNUS](https://github.com/zoltx23/3DNUS/releases) to download the stock TWL_FIRM as a CIA, then install it
+18. Pune cardul SD card înapoi în 3DS, apasă Start și dreapta în același timp pentru a restarta, apoi pornește 3DS-ul în RedNAND folosind orice CFW(dacă ai urmărit Partea 3, poți să faci asta folosind Luma3DS din Homebrew Launcher)
+19. Lansează Health and Safety (care este acum FBI) pe RedNAND
+20. Navigează la SD apoi `TinyFormat.cia` și apasă A pentru a instala TinyFormat
+21. Apasă home pentru a ieși din FBI, apoi lansează TinyFormat folosind iconița de pe home menu
+7. Apasă Y pentru a formata **RedNAND**
+8. Restartează înapoi în RedNAND și completează setup-ul inițial *fară* a intra în Nintendo Network ID
+  + Fii răbdător, aceasta pornire după formatare a fost raportată să ia chiar și doua minute!
+9. **Repetă pașii 1-6, asta nu este opțional (în alte cuvinte trebuie să folosești TinyFormat pe RedNAND de două ori - dacă nu faci asta, ai o șansă **mult** mai mare să ai o cărămidă de 250 de dolari)**
+10. Șterge orice modificări TWL_FIRM sau PlaiSysUpdater va da o eroare      
+(dacă nu ai idee ce este asta, nu te gândi; cei mai mulți utilizatori nu trebuie să facă asta)    
+    + Pentru a face asta folosește [3DNUS](https://github.com/zoltx23/3DNUS/releases) pentru a descarcă TWL_FIRM stock sub formă de cia, apoi instaleazăl
     + New 3DS TWL_FIRM Title ID: `0004013820000102`
     + Old 3DS / 2DS TWL_FIRM Title ID: `0004013800000102`
-19. Launch the Health and Safety Application (which is now FBI)
-20. Navigate to SD then `PlaiSysUpdater.cia` and press A to install
+19. Lansează Health and Safety (care este acum FBI)
+20. Navigează până la SD, apoi `PlaiSysUpdater.cia` și apasă A pentru a instala
 
-##### Section IV - Downgrading
-26. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-27. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
-28. Backup your RedNAND to `emuNAND_formatted.bin`
-29. Press Select on the main menu to eject your SD card
-23. Put your SD card in your computer, then copy over `emuNAND_formatted.bin` and `emuNAND_formatted.bin.sha` to a safe folder on your computer
-24. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
-25. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
-27. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW
-28. Open PlaiSysUpdater **on RedNAND**
-29. Press X to downgrade RedNAND to 2.1.0    
-  + **If you encounter an error in downgrading related to NFIRM, make sure you have read the information just above the "Overview of steps" and done all relevant instructions**
-30. If you encounter an error at any point during the downgrade, restore your RedNAND backup from `emuNAND_formatted.bin` using OTPHelper through the Homebrew Menu on SysNAND. Afterwards, you can retry the downgrade on RedNAND, restoring from backup whenever it fails until it goes through successfully. *This downgrade process can take many many tries in some situations, just keep trying until it works*     
-31. **RedNAND will be bricked by the downgrade on New 3DS (not on Old 3DS), but you will no longer be able to get into it on either since no current CFW can boot a 2.1.0 RedNAND (a black screen when you try to load RedNAND is normal)**
-32. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-33. Open OTPHelper
-33. Select "One Click Setup" and confirm (you do not need to do an extra backup if asked, but you should make sure that you have copied the backup you made earlier to your computer as you **will** need it later). This can take a while.         
-**(If this fails or gives you an error do NOT continue or you may BRICK; you should [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
-35. Cross your fingers
-36. Reboot
-37. If you get a black screen, boot with the SD card removed then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+##### Section IV - Downgrade
+26. Restartează în SysNAND, apoi intră în Homebrew Launcher folosind calea preferată
+27. Deschide OTPHelper, apoi dute la "NAND Backup and Restore", și selectează "EmuNAND Backup"
+28. Fă backup la RedNAND cu numele `emuNAND_formatted.bin`
+29. Apasă Select pe meniul principal pentru a ejecta cardul SD
+23. Pune cardul SD în calculator, apoi copie `emuNAND_formatted.bin` și `emuNAND_formatted.bin.sha` într-o locație sigură
+24. Șterge orice folder numit `updates` de pe cardul SD care poate să fi rămas de la un downgrade sau update
+25. Copie folderul `updates` din arhiva 2.1.0 firmware la rădăcina cardului SD
+27. Pune cardul SD înapoi în 3DS, apasă Start și dreapta în același timp pentru a restarta, apoi pornește 3DS-ul în RedNAND folosind orice CFW
+28. Deschide PlaiSysUpdater **pe RedNAND**
+29. Apasă X pentru a face downgrade la RedNAND la versiunea 2.1.0    
+  + **Dacă ai o eroare în timpul downgrade-ului care se referă la NFIRM, fii sigur că ai citit toate informațiile deasupra "Prezentare generală a etapelor" și ai făcut toate instrucțiunile**
+30. Dacă ai orice eroare în timpul downgrade-ului, dă restore la RedNAND backup din `emuNAND_formatted.bin` folosind OTPHelper prin Homebrew Menu pe SysNAND. Dupaia, poți să re-încerci downgrade-ul pe RedNAND, dând restore în caz de eroare până merge. *Acest proces de downgrade poate lua multe încercări!*     
+31. **RedNAND va fi stricat din cauza downgrade-ului pe New 3DS (nu pe Old 3DS), dar nu vei putea să intri oricum deoarece nici un CFW curent nu suportă un RedNAND de 2.1.0 (un ecran negru când încerci să intri în RedNAND este noraml)**
+32. Restartează în SysNAND, apoi intră în Homebrew Launcher folosind calea de intrare preferată
+33. Deschide OTPHelper
+33. Selectează "One Click Setup" și confirmă (nu îți trebuie un backup dacă te întreabă, dar ar trebui să verifici că ai copiat backup pe calculator deoarece **vei** avea nevoie de el mai târziu). Asta poate lua mult timp.         
+**(Dacă nu merge sau îți dă o eroare nu continua sau poți să faci o cărămidă DIY cu două ecrane; ar trebui [să urmezi această pagina](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
+35. Roagăte la orice Zeu în care crezi că merge
+36. Restartează
+37. Dacă vezi un ecran negru, încearcă să pornești fără un card SD și să îl pui înapoi cand vezi ecranul principal. Dacă asta nu merge, [poți încerca asta](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_sys_down)
 
-*(On 2DS at 2.1.0, the screen being stretched is normal)*
+*(Pe 2DS la 2.1.0, ecranul fiind întins este ok)*
 
-**There have been multiple reports of bricks caused by leaving a 2.1.0 New 3DS in sleep mode for long periods of time. Because of this, you should avoid leaving the device in sleep mode and could complete Part V without delay (this strictly applies to devices left in sleep mode for long periods of time, not devices that are being used).**
+**Au fost câteva reporturi că un New 3DS pe 2.1.0 lăsat în sleep mode pentru mult timp a cauzat o cărămidă cu două ecrane. Din cauza asta, ar trebui să eviți să lași 3DS-ul în sleep mode și să completezi Partea V cât de repede posibil.**
