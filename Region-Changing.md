@@ -1,4 +1,4 @@
-This is add-on section for region changing your arm9loaderhax CFW SysNAND. This is done by installing the CIAs for and injecting the SecureInfo_A file from the region you want to switch to.
+Această secțiune este pentru cei care vor să își schimbe regiunea.
 
 **You MUST have already completed Part 5 and installed arm9loaderhax + Luma3DS to use this.**
 
