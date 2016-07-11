@@ -15,7 +15,7 @@
 [Partea 4 - Downgrade la 2.1.0](https://github.com/DAVIDRO999000999/Guide/wiki/Partea-4-(Downgrade-la-2.1.0))    
 [Partea 5 - arm9loaderhax](https://github.com/DAVIDRO999000999/Guide/wiki/Partea-5-(arm9loaderhax))     
 
-[Update-ul 9.2.0](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update)    
+[Update-ul 9.2.0](https://github.com/DAVIDRO999000999/Guide/wiki/Update-ul-9.2.0)    
 [Schimbare de Regiune](https://github.com/DAVIDRO999000999/Guide/wiki/Region-Changing)      
 [Downgrade cu hardmod](https://github.com/DAVIDRO999000999/Guide/wiki/Hardmod-Downgrade/)    
 [Updatare arm9loaderhax](https://github.com/DAVIDRO999000999/Guide/wiki/Updating-arm9loaderhax/)    
