@@ -1,87 +1,87 @@
 Această secțiune este pentru cei care vor să își schimbe regiunea.
 
-**You MUST have already completed Part 5 and installed arm9loaderhax + Luma3DS to use this.**
+**Trebuie să fi completat Partea 5 și să ai instalat arm9loaderhax pentru a face asta.**
 
-**You SHOULD have confirmed functional NAND backups of your arm9loaderhax 3DS (such as `sysNAND-A9LHAX.bin`) in case something goes wrong.**
+**Ar TREBUI să ai un NAND backup pentru arm9loaderhax care știi că merge (ca `sysNAND-A9LHAX.bin`) în caz că ceva dă greș.**
 
-*For the eShop to be functional (Old 3DS only, New 3DS cannot access eShop after region change), you MUST [delete your eShop account](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) before starting then format the system once you have completed all steps. You must then create a new eShop account. You will lose all user data such as games, DLC, themes, and saves (unless you back them up with something like [JK Save Manager](https://gbatemp.net/threads/413143/)).*
-Note that region changing is experimental and can break several things.
+*Pentru ca eShopul să meargă (doar Old 3DS, New 3DS nu poate acesa eShop după region change), trebuie [să ștergi contul de eShop](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) înainte de a începe apoi dă format la sistem după ce ai completat toți pașii. Apoi trebuie să creezi un cont eShop nou. Vei pierde toate datele tale Jocuri, DLC, teme, și salvări (doar dacă nu faci backup cu [JK Save Manager](https://gbatemp.net/threads/413143/)).*
+Notează că region change-ul este înca nou și poate cauza probleme.
 
-**Region changing is almost completely unnecessary since Luma3DS now supports out of region games and individual [title region emulation](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage).**
+**Region changing este aproape nefolositor deoarece Luma3DS acum suportă jocuri din altă regiune și [title region emulation](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage) individual.**
 
-#### What you need
+#### De ce ai nevoie
 
-* The latest release of [sysUpdater](https://github.com/profi200/sysUpdater/releases)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases)
-* The latest release of [GodMode9](https://github.com/d0k3/GodMode9/releases/)
-* The 9.2.0 firmware pack zip file for your device and the region you want to switch to:    
-**Note that the New 3DS 9.2.0 packs are not the same as the ones in Part 2**
+* Ultima versiune de [sysUpdater](https://github.com/profi200/sysUpdater/releases)
+* Ultima versiune de [FBI](https://github.com/Steveice10/FBI/releases)
+* Ultima versiune de [GodMode9](https://github.com/d0k3/GodMode9/releases/)
+* Fișierul cu 9.2.0 pentru modelul și regiunea consolei:    
+**Notează că packurile pentru N3DS nu sunt la fel ca cele din Partea 2**
  +    [New 3DS 9.2.0 (Region Change) - EUR](https://mega.nz/#!Rg8XlZaR!-q7Xe_GHyt2MEWrLzKc3rxY2fE47QMFk-VN_3PE5i4w) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDSDdEY1d1Zkg3eDg/view?usp=sharing))    
  +    [New 3DS 9.2.0 (Region Change) - JPN](https://mega.nz/#!x0c3CKBA!zJCScD9i_pVyu3s35N8ap4nLLC6M0GmDyz_VdNunGms) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDTHlWNmlKaFRBM2s/view?usp=sharing))    
  +    [New 3DS 9.2.0 (Region Change) - USA](https://mega.nz/#!1oc0XASa!kAeUYyKEKFwdnE31c2hNHjvavSkE5HThDNLpMqXHH4o) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDUURZUmc2d0VSVW8/view?usp=sharing))    
  ~
- +    [Old 3DS or 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
+ +    [Old 3DS sau 2DS 9.2.0 - EUR](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - JPN](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
+ +    [Old 3DS sau 2DS 9.2.0 - JPN](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24
 ) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
- +    [Old 3DS or 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
+ +    [Old 3DS sau 2DS 9.2.0 - USA](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))    
 
-#### Instructions
+#### Instrucțiuni
 
-**Some consoles have a `SecureInfo_B` instead of `SecureInfo_A`; this is fine and you should use `SecureInfo_B` for the relevant steps.**    
+**Unele console au `SecureInfo_B` în loc de `SecureInfo_A`; este ok să folosești `SecureInfo_B` pentru pașii care sunt legați de `SecureInfo_A`.**    
 
-1. Copy `GodMode9.bin` from the GodMode9 zip to the `/luma/payloads` folder on your SD card
-1. Rename `GodMode9.bin` in `/luma/payloads` to `up_GodMode9.bin`
-1. Copy `sysUpdater.cia` from the sysUpdater zip to the root of your SD card
-1. Copy `FBI.cia` from the FBI zip to the root of your SD card
-2. Delete any existing `updates` folder from your SD card if there is one
-3. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Eject your SD card and put it back in your 3DS
-5. Use FBI to install `sysUpdater.cia` and `FBI.cia`
-6. Get back to the home menu then open sysUpdater
-7. Press Y to downgrade to the region you want to switch to
-11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
-13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
-5. Boot into arm9loaderhax GodMode9 by holding Up    
-**(Be VERY careful with this tool, it can brick you if you misuse it, even with arm9loaderhax installed!)**
-14. Navigate to `SYSNAND CTRNAND` -> `rw` -> `sys`
-15. Press Y on `SecureInfo_A` to copy it
-16. Press Y to paste a copy of `SecureInfo_A`
-17. Select "Copy path(s)"
-18. Press A to unlock SysNAND writing, then input the key combo given
-20. Use the D-Pad to rename the file to `SecureInfo_C`, pressing A when you're done (overwrite any existing `SecureInfo_C`)
-18. Scroll down to the `SecureInfo_C` you just pasted
-21. Press A on `SecureInfo_C` then select "Show in Hexeditor"
-22. Press A to continue
-23. Press A to enter edit mode
-11. Go to the beginning of line 00000100 and press A on it
-12. Hold A while pressing Up or Down on the D-Pad to edit the number
-13. Change the first number pair on line 00000100 to the following pair that corresponds to *the region you want to change to*:
+1. Copie `GodMode9.bin` din arhiva GodMode9 în `/luma/payloads` pe cardul SD
+1. Renumește `GodMode9.bin` în folderul `/luma/payloads` în `up_GodMode9.bin`
+1. Copie `sysUpdater.cia` din arhvia sysUpdater la rădăcina cardului SD
+1. Copie `FBI.cia` din arhiva FBI la rădăcina cardului SD
+2. Șterge orice folder `updates` de pe cardul SD dacă este unul
+3. Copie folderul `updates` din arhiva cu 9.2.0 la rădăcina cardului SD
+4. Ejectează cardul SD și pune-l înapoi în 3DS
+5. Folosește FBI pentru a instala `sysUpdater.cia` și `FBI.cia`
+6. Du-te înapoi la home menu și pornește sysUpdater
+7. Apasă Y pentru a face downgrade la versiunea pe care o vrei
+11. Dacă primești o eroare înainte de instalare, închide 3DS-ul și încearcă din nou (asta poate lua multe încercări)
+13. Dacă te blochezi la "Rebooting in 10 seconds" pentru mai mult de 10 secunde, este sigur să îți închizi 3DS-ul folosind butonul de putere
+5. Pornește în arm9loaderhax GodMode9 ținând D-Pad sus la pornire  
+**(Fi FOARTE atent cu scula asta, poți să faci brick cu ea, chiar și cu arm9loaderhax instalat!)**
+14. Navigează la `SYSNAND CTRNAND` -> `rw` -> `sys`
+15. Apasă Y pe `SecureInfo_A` pentru a copia fișierul
+16. Apasă Y pentru a da paste la copie `SecureInfo_A`
+17. Selectează "Copy path(s)"
+18. Apasă A pentru a de-bloca SysNAND writing, apoi confirmă prin apăsarea butoanelor
+20. Folosește D-Padul pentru a renumi fișierul în `SecureInfo_C`, apăsând A când ai terminat (dă overwrite la orice `SecureInfo_C`)
+18. Dă scroll la `SecureInfo_C` la care ai dat paste
+21. Apasă A pe `SecureInfo_C` apoi selectează "Show in Hexeditor"
+22. Apasă A pentru a continua
+23. Apasă A pentru a intra în edit mode
+11. Du-te la începutul liniei 00000100 și apasă A pe ea
+12. Ține A apăsat cât apeși Sus sau Jos pe D-Pad pentru a edita numărul
+13. Schimbă prima pereche de numere 00000100 la perechea care corespunde cu *regiunea la care vrei să fi schimbat*:
     - "00" : JPN
     - "01" : USA
     - "02" : EUR
-13. Press B to exit edit mode, then press B again to return to the directory
-19. You should see both a `SecureInfo_A` and `SecureInfo_C` if everything was done properly. (`SecureInfo_C` is used in place of `SecureInfo_A` when using Luma3DS if it detects the file on boot)
-16. Press Start to reboot
-11. Launch the FBI
-12. Navigate to the "Titles" menu
+13. Apasă B pentru a ieși din edit mode, apasă B din nou pentru a te întoarce la folder
+19. Ar trebui să vezi un `SecureInfo_A` și un `SecureInfo_C` dacă totul a mers cum trebuie. (`SecureInfo_C` este folosit în locul a `SecureInfo_A` când folosești Luma3DS dacă detectează fișierul la pornire)
+16. Apasă Start pentru a reporni
+11. Lansează FBI
+12. Navigează la "Titles"
 
-Scroll past the green titles until you see the red ones begin. These are system titles installed to the internal flash memory of your device, not to the SD card. Many, but not all, of these red system titles will have a "Product Code" on the top screen.
+Dă scroll până ajungi la cele roșii. Acestea sunt titlurile instalate pe memoria flash internă, nu cardul SD. Mult, dar nu toate, din acestea vor avea un "Product Code" la vârful ecranului.
 
-**Any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" should be ignored for the following instructions!**
+**Orice titlu care nu are un "Product Code", sau are Product Codeul "CTR-P-CTAP" ar trebui să fie ignorat pentru următoarele instrucțiuni!**
 
-Look at the following list and determine the letter that corresponds to your PREVIOUS device region. This should be the one from *BEFORE* the region change.
+Uităte la lista asta și alege cea DINAINTE de a schimba regiunea.
 
 + "E" : USA
 + "J" : JPN
 + "P" : EUR
 
-Use the FBI title menu to delete any title whose product code *ends* in the letter corresponding to your previous device region. This will remove leftover system programs designed for your previous region which will cause issues if left installed.
+Folosește meniul FBI pentru a șterge orice titlu care se *termină* în litera corespondentă cu regiunea dinainte de a face schimbarea. Asta va șterge orice programe de sistem făcute pentru regiunea anterioară care vor cauză probleme dacă lăsate instalate.
 
-**Remember that any red system title that either does not have a Product Code, or has the Product Code "CTR-P-CTAP" (even though it ends in "P") should be ignored!**
+**Ține minte că orice titlu de sistem roșu care nu are un Product Code, sau are Product Codeul "CTR-P-CTAP" (chiar dacă se termină în "P") ar trebui să fie ignorate!**
 
-You can now update your region changed CFW SysNAND to the latest version
+Acum poți face update la cea mai nouă versiune
 
-If you experience any strange bugs (especially any related to Super Smash Bros and Monster Hunter 4 if you are on an Old 3DS), you should make a SysNAND backup, then backup your SD card, then try performing a System Format.
+Dacă ai buguri ciudate (dacă ai probleme cu Super Smash Bros sau Monster Hunter 4 pe O3DS), ar trebui să faci un SysNAND backup, apoi un backup la cardul SD, și să faci un format de sistem.
 
-*For the eShop to be functional (Old 3DS only, New 3DS cannot access eShop after region change), you MUST have [deleted your eShop account](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) before starting then format the system now that you have completed all steps. You must then create a new eShop account. You will lose all user data such as games, DLC, themes, and saves (unless you back them up with something like [JK Save Manager](https://gbatemp.net/threads/413143/)).*
+*Pentru ca eShopul să fie funcțional (doar pe Old 3DS, New 3DS nu poate acesa eShop după region change), trebuia să fi [șters contul eShop](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) înainte de a începe formatul acum că ai completat toți pașii. Apoi trebuie să faci un cont eShop nou. Îți vei pierde toate datele ca jocuri, DLC, teme, și salvări (doar dacă nu le faci backup cu [JK Save Manager](https://gbatemp.net/threads/413143/)).*
