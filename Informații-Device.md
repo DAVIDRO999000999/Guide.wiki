@@ -1,4 +1,4 @@
-Această pagină este de a ajuta utilizatorii noi să facă diferența între diferitele dispozitive 3DS.
+Această pagină este pentru a ajuta utilizatorii noi să facă diferența între diferitele dispozitive 3DS.
 
 Culorile pot varia, dar nu și plasarea butonului și caracteristicile fiecărui dispozitiv.
 
