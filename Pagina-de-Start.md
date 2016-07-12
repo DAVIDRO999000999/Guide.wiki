@@ -27,7 +27,7 @@ Cele China, Coreea, Taiwan și regiunile livrate împreună cu versiunea 4.X, ca
 
 O mare parte din acest ghid presupune crearea unor multiple copii de rezerva a NAND-ului,precum si multiple retrogradari,astfel încât întregul proces poate dura mai multe ore grație procesorului lent al 3DSului
 
-C, K, T și regiunile pot fi în măsură să treacă la U, E sau J temporar, dar care se află în afara domeniului de aplicare al acestui ghid.
+C, K, T pot fi în măsură să treacă la U, E sau J temporar, dar se afla in afara domeniului.
 
 Acest ghid a fost scris de mine cu procesul de rafinat și software-ul dezvoltat de cei de la [#Cakey pe FreeNode] (http://webchat.freenode.net/?channels=%23Cakey). A se vedea pagina de credite pentru creditele complete, acest ghid nu ar exista acei oameni.
 
