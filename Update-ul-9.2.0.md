@@ -4,7 +4,7 @@ Dacă ește pe 9.0.0 până la și incluzând 10.7.0 poți să urmezi instrucți
 
 Dacă ai deja un RedNAND, acest ghid se ocupă exclusiv de SysNAND și ar trebui să urmezi toate instrucțiunile din sau aplicânduse la SysNAND.
 
-**Ar TREBUI să faci un backup SysNAND cu Decrypt9 când ai ajuns la 9.2.0.**
+**Ar TREBUI să faci o copie de rezervă SysNAND cu Decrypt9 când ai ajuns la 9.2.0.**
 
 Numerele în listă se referă la ultimul număr din versiune (care corespunde cu versiunea browser instalată). In cazul în care ești pe "5.0.0-7U", ai urmări ghidul ">6" în coloana 5.X.X deoarece -7 este mai sus de 6. Dacă ai avut "5.0.0-4U", ai urmări ghidul "2-6" în coloana 5.X.X deoarece -4 este între 2 și 6
 
