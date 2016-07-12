@@ -1,4 +1,4 @@
-<h4 align="center">If you appreciate this guide, I accept donations.</h4>
+<h4 align="center">Dacă îți place acest ghid acept donații.</h4>
 
 ---
 
