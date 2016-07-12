@@ -10,9 +10,9 @@
 
 * Dacă întâlniți această eroare și nu se poate utiliza în modul de recuperare, puteți modifica setările de conectare, atâta timp cât 3DS nu reușește să se conecteze la orice punct de acces (cum ar fi în cazul în care punctul de a fi în afara intervalului). *
 
-Această versiune a PlaiSysUpdater (care este compatibil cu sistemele> 9.2.0) utilizează un exploit instabil, și acest lucru, deoarece poate dura mai multe incercari doar pentru a încărca lista de butoane și ce fac.
+Această versiune a PlaiSysUpdater (care este compatibilă cu sistemele> 9.2.0) utilizează un exploit instabil, de asta poate dura mai multe incercari doar pentru a încărca lista de butoane și ce fac.
 
-În cazul în care se blochează PlaiSysUpdater în orice moment în timpul downgrade (care se poate întâmpla ocazional), aveți posibilitatea să opriți sistemul ținând apăsat butonul de alimentare. Vei fi lăsat cu ceea ce se numește "downgrade parțial" sau "parțial", care poate fi recuperat.
+În cazul în care se blochează PlaiSysUpdater în orice moment în timpul downgradeului (care se poate întâmpla ocazional), aveți posibilitatea să opriți sistemul ținând apăsat butonul de alimentare. Vei fi lăsat cu ceea ce se numește "downgrade parțial" sau "parțial", care poate fi recuperat.
 
 Cu toate că un sistem parțial degradat poate arăta ca 9.2.0 versiunea de sistem, nu ați terminat. Trebuie să reporniți de la început și de downgrade a doua oară pentru a instala orice fișiere care nu au fost instalate. Browserhax va lucra pentru retrogradează parțială atâta timp cât utilizați versiunea recomandată de PlaiSysUpdater.
 
@@ -22,15 +22,15 @@ Cu toate că un sistem parțial degradat poate arăta ca 9.2.0 versiunea de sist
 
 #### Prezentare generală a etapelor
 
-3DS are doua procesoare integrate diferite, ARM9 și ARM11. Procesorul ARM11 este ceea ce se execută toate joc și utilizatorilor aplicații de greu de rezolvat, în timp ce ARM9 se ocupă de principalele caracteristici de securitate, cum ar fi gestionarea cheilor criptografice și verificarea semnăturilor.
+3DS are doua procesoare integrate diferite, ARM9 și ARM11. Procesorul ARM11 este ceea ce se execută toate jocuri și aplicații care au nevoie de mult RAM, în timp ce ARM9 se ocupă de principalele caracteristici de securitate, cum ar fi gestionarea cheilor criptografie și verificarea semnăturilor.
 
 În obținerea accesului la Homebrew Launcher, am încălcat cu succes stratul exterior al [sistemului de securitate al 3DS-ului] (https://smealum.github.io/3ds/32c3/#/19), al userland ARM11. Acest lucru înseamnă că putem opera acum cu aceleași privilegii ca și orice alt joc obișnuit sau aplicație. Hai să o luăm în continuare.
 
-Ultimele nuclee ARM9 exploata lucrări similare fără a instala suplimentar pași sau hardware a fost patch-uri cu eliberarea de 9.3.0, ceea ce înseamnă că, pentru noi de a obține cele mai înalte niveluri de acces, care permit instalarea arm9loaderhax, noi trebuie să downgrade la o versiune mai jos de 9.3.0.
+Ultimele nuclee ARM9 exploata lucrări similare fără a instala suplimentar pași sau hardware a fost patch-uri cu eliberarea de 9.3.0, ceea ce înseamnă că, pentru ca noi să obținem cele mai înalte niveluri de acces, care permit instalarea arm9loaderhax, noi trebuie să facem downgrade la o versiune mai jos de 9.3.0.
 
-În acest caz, vom profita de un nucleu ARM11 exploata, poreclit ["svchax"] (https://github.com/aliaspider/svchax), pentru a obține capacitatea de a instala și titluri de sisteme de dezinstalate, care sunt componente ale sistemului de operare. Acest lucru ne permite să dezinstalați versiunile curente din titlu de sistem și să le înlocuiască cu cele mai mari pentru a redeschide exploatarea fixate anterior, cum ar fi <kernel 9.2.0 ARM9 exploit.
+În acest caz, vom profita de un exploit de nucleu ARM11, poreclit ["svchax"] (https://github.com/aliaspider/svchax), pentru a obține capacitatea de a instala și titluri de sisteme de dezinstalate, care sunt componente ale sistemului de operare. Acest lucru ne permite să dezinstalați versiunile curente din titlu de sistem și să le înlocuiască cu cele mai mari pentru a redeschide exploatarea fixate anterior, cum ar fi <kernel 9.2.0 ARM9 exploit.
 
-Pentru o explicație mai detaliată a securității 3DS, a se vedea [acest lucru] (http://yifan.lu/2016/04/06/the-3ds-cryptosystem/) post pe blog de [yifanlu] (https://github.com/yifanlu/).
+Pentru o explicație mai detaliată a securității 3DS, a se vedea [acest] (http://yifan.lu/2016/04/06/the-3ds-cryptosystem/) post pe blog de [yifanlu] (https://github.com/yifanlu/).
 #### De ce ai nevoie
 
 * Homebrew Launcher și un entrypoint instalat (ca menuhax)
