@@ -1,4 +1,4 @@
-Versiunea de autofirm în ghidul astă a fost modificat de la originalul lui [Raugo](https://gbatemp.net/members/356694/) de [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), este rehostat [cu permisune](http://archive.is/KOrWp).
+Versiunea de autofirm în ghidul ăsta a fost modificat de la originalul lui [Raugo](https://gbatemp.net/members/356694/) de [Reboot.ms](https://www.reboot.ms/forum/threads/2403/), este rehostat [cu permisune](http://archive.is/KOrWp).
 
 Dacă ești pe 11.0.0, trebuie să urmezi acest ghid pentru a face downgrade la NATIVE_FIRM folosind un Hardmod pentru a face dump la NAND și să dăm restore la NAND-ul modificat.    
 
@@ -16,7 +16,7 @@ Asta va merge și pe Old 3DS dar și pe New 3DS.
 
 #### De ce ai nevoie
 
-* NANDul 11.0.0 extractat folosind [hardmod](https://gbatemp.net/threads/414498/)
+* NAND-ul 11.0.0 extractat folosind [hardmod](https://gbatemp.net/threads/414498/)
 * [Autofirm 11.0 - Ediția Reboot.ms](https://mega.nz/#!dl8ASTjB!2jsKbAYTAlspHhxYCt9Wzvia74xEvgtzGQxGLe3TJiM) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDRTlwYUQ1NDJoVlk))
 * 10.4.0 și 11.0.0 NATIVE_FIRM decryptat CIA pentru deviceul tău:
     + [Old 3DS 10.4.0 - 0004013800000002 v23341](https://mega.nz/#!I5EmyCZC!pU-bG9Esg30LINlasTP43Sei6aDNnTIzh1ojwECKOrU) ([Mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDUGxYbmkwVThSUHc))    
@@ -29,7 +29,7 @@ Asta va merge și pe Old 3DS dar și pe New 3DS.
 1. Extractează arhiva `autofirm_Reboot_11.0.zip` într-un folder numit `autofirm_Reboot_11.0`
 2. Pune o copie a backup-ului nand (numit `nand.bin`) în folderul `autofirm_Reboot_11.0`
 4. Pune ambele NATIVE_FIRM CIA care corespund deviceului în folderul `autofirm_Reboot_11.0`
-7. Rulează "autofirm_ENG.bat" și selectează pentru ce device este NAND backupul
+7. Rulează "autofirm_ENG.bat" și selectează pentru ce device este NAND backup-ul
 8. Așteaptă
 8. Dacă totul a mers, vei avea un `nand.bin` conținând 10.4.0 NATIVE_FIRM pe versiunea 11.0.0
 9. Dă Flash la `nand.bin` folosind hardmodul tău
