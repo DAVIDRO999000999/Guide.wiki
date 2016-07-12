@@ -1,4 +1,4 @@
-Daca nu poți să îți bootezi 3DS-ul, uităte la secțuinea potrivită și continuă cu ghidul.
+Daca nu poți să îți pornești 3DS-ul, uităte la secțuinea potrivită și continuă cu ghidul.
 
 (Această secțiune este destul de lungă, încearca să folosești Ctrl+F pentru a îți căuta problema.)
 
@@ -8,10 +8,10 @@ Daca nu poți să îți bootezi 3DS-ul, uităte la secțuinea potrivită și con
 Exploituri bazate pe browser (ca browserhax sau 2xrsa) sunt instabile și au crashuri frecvent, dar uneori pot fi reparate prin urmarea a următorilor pași.
 
 1. Deschide browserul, apoi setarile
-   1. Dă scroll și Initialize Savedata (s-ar putea să fie numit și Clear All Save Data) 
+   1. Dă scroll și apasă pe Initialize Savedata (s-ar putea să fie numit și Clear All Save Data) 
    2. Încearca exploitul din nou până merge.
 
-## <a name="ts_safe_a9lh" />Sistemul bootează direct în SafeA9LHInstaller
+## <a name="ts_safe_a9lh" />Sistemul pornește direct în SafeA9LHInstaller
 Ai copiat versiunea greșită de `arm9loaderhax.bin` pe cardul tău SD (trebuia să copii doar folderul `3ds` și `SafeA9LHInstaller.dat` din SafeA9LHInstaller.zip).
 
 1. Folosește `arm9loaderhax.bin`-ul corect.
@@ -28,7 +28,7 @@ Se întâmplã ocazional , cauza este necunoscută. Butoanele încă merg, doar 
 ## <a name="ts_bs_rednand" />Ecran negru când lansez RedNAND
 
 1. Încearcă să resetezi configul
-   1. Șterge `/luma/config.bin` depe cardul SD
+   1. Șterge `/luma/config.bin` de pe cardul SD
    2. Setează opțiunile când încerci sa pornești RedNAND.
 2. Încearca să d-ai restore la un backup. *(Ar trebui să ai unul)*
 
@@ -38,8 +38,8 @@ Fă pași pentru eroarea pe care o primești.
 
 ####"FIRM0 hash mismatch!"
 
-1. **STOP; NU ATINGE NIMIC!; UN RESTART AR PUTEA SA STRICE CONSOLA!**
-3. Descarca [firm.bin] 2.1.0 (https://mega.nz/#!R0NHBBhZ!R8EjGr9aL5iL_OFoGmDpXxtoIk4bLlFxE68ioo4zLEQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVm55N1dhNmsyZjQ/view?usp=sharing))
+1. **STOP; NU ATINGE NIMIC!; UN RESTART AR PUTEA SĂ STRICE CONSOLA!**
+3. Descarcă [firm.bin] 2.1.0 (https://mega.nz/#!R0NHBBhZ!R8EjGr9aL5iL_OFoGmDpXxtoIk4bLlFxE68ioo4zLEQ) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDVm55N1dhNmsyZjQ/view?usp=sharing))
 2. Pe 3DS, apasă B până vezi meniul principal
 3. **Atent** apasă **SELECT** pentru a putea scoate cardul SD
 4. **FARA A ÎȚI ÎNCHIDE 3DS-UL** scoate cardul SD și pune-l în calculator
@@ -61,7 +61,7 @@ Ar trebui să d-ai restore la SysNAND din `sysNAND_original.bin`, restore la Red
 
 Asta se va întâmpla din cauza unui NAND fragmentat (cauzat de 'rxTools' FBI injection sau niște programe Gateway). OTPHelper nu poate să verifice fișierele unui NAND fragmentat, dar dacă ai primit "Validation Stage 1: SUCCESS" apoi "Validation Stage 2: FAILED" rar va fi altceva decât o pozitivă-falsă.
 
-Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defragment la NAND folosind Decrypt9 pentru a da dump la partiția CTRNAND, apoit montând-o pe calculator folosind ceva de genul [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) și defragmentând acel CTRNAND montat folosind ceva ca[Defraggler](https://www.piriform.com/defraggler/download/standard).
+Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defragment la NAND folosind Decrypt9 pentru a da dump la partiția CTRNAND, apoit montând-o pe calculator folosind ceva de genul [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) și defragmentând acel CTRNAND montat folosind ceva ca [Defraggler](https://www.piriform.com/defraggler/download/standard).
 
 ## <a name="ts_otp_helper" />OTPHelper/Decrypt9 nu dă restore / nu îmi poate găsi backup-ul NAND
 
@@ -73,13 +73,13 @@ Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defra
 
 ## <a name="ts_sys_down" />Ecran negru pe SysNAND după downgrade
 
-1. Încearca să bootezi fară cardul SD, și pune-l înauntru dupa ce ai bootat.
+1. Încearca să pornești fară cardul SD, și pune-l înauntru dupa ce ai bootat.
    1. Închideți 3DS-ul folosind butonul de power.
    2. Scoate cardul SD.
    3. Pornește 3DS-ul.
    4. Când ecranul principal apare poți să pui cardul SD inapoi.
 2. Dacă ai un hardmod și un backup NAND, dă flash la backup pe SysNAND.
-3. Încearcă să bootezi în recovery mode și să faci update.    
+3. Încearcă să pornești în recovery mode și să faci update.    
    *Probabil nu va merge pe un O3DS pe 2.1.0*    
    **Acest lucru probabil va strica un N3DS pe 2.1.0**
    1. Închideți 3DS-ul folosind butonul de putere.
@@ -95,7 +95,7 @@ Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defra
 2. Încearcă să resetezi configul Luma și să repari opțiunile
    1. Șterge `/luma/config.bin` din rădăcina cardului SD
    2. Setează opțiunile la boot.
-2. Încearcă să bootezi Hourglass9
+2. Încearcă să pornești Hourglass9
    2. Pe Luma3DS, ține apăsat Start la pornire
 2. Încearcă [acest payload de test](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
    1. Renumește `/arm9loaderhax.bin`, dacă există în altceva.
