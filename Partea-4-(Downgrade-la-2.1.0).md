@@ -1,6 +1,6 @@
 **Dacă te-ai blocat cumva pe 2.1.0, citiți toate informațiile privind [asta](https://github.com/DAVIDRO999000999/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) pagina înainte de a încerca ceva. S-ar putea să te salveze de la un softbrick! **
 
-OTP este o regiune unică pe consolă care conține chei care sunt specifice fiecărei console par a fi derivate, cu toate că nu se știe cum.
+OTP-ul este o regiune de memorie unica din care sunt derivate chei unice pentru fiecare consolă, dar metoda nu este cunoscută incă.
 
 OTP este o cerință de a utiliza arm9loaderhax, care devine, printre altele, rata de 100% de boot, viteza de boot RedNAND aproape la fel de rapid ca SysNAND regulat (folosind ceva de genul Luma3DS), si acces foarte rapid la ARM9. In viitor, acest lucru va permite rularea lucruri ca Decrypt9 să te salvezi de la un brick fără hardmod și alte lucruri minunate.
 
