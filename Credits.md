@@ -1,31 +1,31 @@
-*If I forgot you here, contact me and I'll add your name.*
-+ AHP_Person for the original code.bin
-+ Normmatt for the original load.bin
-+ yellows8 for answering my questions
-+ b1l1s for being fucking amazing
-+ mid-kid for letting us use his channel
-+ Gelex for being fucking amazing
-+ dank101 for testing
-+ Vappy for emotional support
-+ MassExplosion123 for answering questions
-+ Psi-Hate for testing
-+ Shadowtrance for answering questions and testing
-+ icecream for testing
-+ xy2_ for being pretty cool
-+ dukesrg for hosting 2xrsa
-+ s_99 for emotional support
-+ dark_samus for being fucking amazing
-+ Urbanshadow for fixing my python script
-+ Hamcha for Luma3DS Updater
-+ codepoet82 for Luma3DS Updater in CIA format
-+ Mrrraou for helping with support
-+ Raugo for autofirm
-+ Reboot.ms for the modified autofirm version
-+ felipejfc for the a9lhax web compiler
-+ Syphurith for 8.1.0-0 update server files
-+ yifan_lu for original 8.1.0-0 update info
-+ ashinnblunts for first 8.1.0-0 update guide
-+ AuroraWright for SafeA9LHInstaller
-+ d0k3 for OTPHelper, Decrypt9WIP, Hourglass9, and EmuNAND9
-+ elSeledonio for tip about eShop on Region Changed systems
-+ all of [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) for being awesome
+*Dacă te-am uitat contacteazămă si te voi adăuga.*
++ AHP_Person pentru originalul code.bin
++ Normmatt pentru originalul load.bin
++ yellows8 pentru că mi-a răspuns la întrebări
++ b1l1s pentru că a fost ajutător
++ mid-kid pentru că ne-a lăsat să îi folosim canalul
++ Gelex pentru că a fost ajutător
++ dank101 pentru teste
++ Vappy pentru suport emoțional
++ MassExplosion123 pentru că a răspuns la întrebări
++ Psi-Hate pentru teste
++ Shadowtrance pentru că a răspuns la întrebări și a testat
++ icecream pentru teste
++ xy2_ pentru fiind cool
++ dukesrg deoarece hostează 2xrsa
++ s_99 pentru suport emoțional
++ dark_samus pentru că a fost ajutător
++ Urbanshadow pentru că mi-a reparat scriptul Python
++ Hamcha pentru Luma3DS Updater
++ codepoet82 pentru Luma3DS Updater în format CIA
++ Mrrraou pentru ajutor cu suport
++ Raugo pentru autofirm
++ Reboot.ms pentru versiunea modificată de autofirm
++ felipejfc pentru a9lhax web compiler
++ Syphurith pentru 8.1.0-0 update server files
++ yifan_lu pentru originalul 8.1.0-0 update info
++ ashinnblunts pentru primul 8.1.0-0 update guide
++ AuroraWright pentru SafeA9LHInstaller
++ d0k3 pentru OTPHelper, Decrypt9WIP, Hourglass9, și EmuNAND9
++ elSeledonio pentru un ajutor cu eShop și sisteme cu regiunea schimbată
++ toți din [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey) pentru fiind tari
