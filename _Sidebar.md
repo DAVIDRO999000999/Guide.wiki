@@ -6,7 +6,7 @@
 
 [Informații OTP](https://github.com/DAVIDRO999000999/Guide/wiki/Informații-OTP)    
 [Mărimi NAND](https://github.com/DAVIDRO999000999/Guide/wiki/Mărimi-NAND)    
-[Informații Device](https://github.com/DAVIDRO999000999/Guide/wiki/Informații-Device)    
+[Informații Device](https://github.com/DAVIDRO999000999/Guide/wiki/Informații-Dispozitiv)    
 
 
 [Partea 1 - Homebrew](https://github.com/DAVIDRO999000999/Guide/wiki/Partea-1-(Homebrew))    
