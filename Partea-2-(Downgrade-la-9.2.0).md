@@ -54,7 +54,7 @@ Pentru o explicație mai detaliată a securității 3DS, a se vedea [acest] (htt
 
 **Dacă ești deja pe 9.2.0-20, sari la pasul 22.**
 
-1. **Acum este un moment bun pentru a folosi un [save manager](https://github.com/meladroit/svdt/releases) pentru a face backup la orice salvări (în caz că ceva nu merge bine)**
+1. **Acum este un moment bun pentru a folosi un [save manager](https://github.com/meladroit/svdt/releases) pentru a face o copie de rezervă la orice salvări (în caz că ceva nu merge bine)**
 1. Copie folderul `3ds` din arhiva PlaiSysUpdater la rădăcina cardului SD
 2. Copie folderul `3ds` din arhiva EmuNAND9 la rădăcina cardului SD
 2. Șterge orice folder numit `updates` dacă există
@@ -80,6 +80,6 @@ Pentru o explicație mai detaliată a securității 3DS, a se vedea [acest] (htt
 17. Deschide EmuNAND9 **(Asta poate lua câteva încercări)**
 18. Du-te la EmuNAND Manager Options, apoi backup SysNAND to `sysNAND.bin`
 20. Apasă Select pe meniul principal pentru a putea scoate cardul SD în siguranță
-21. Pune cardul SD în calculator, apoi copie `sysNAND.bin` și `sysNAND.bin.sha` la o locație sigură; fă backupuri în mai multe locații; acest backup te va salva de la un brick în viitor **(Backupul ar trebui să fie una dintre [aceste](https://github.com/Plailect/Guide/wiki/NAND-Size) mărimi; dacă nu este așa, ar trebui să îl ștergi și să faci altul!)**
+21. Pune cardul SD în calculator, apoi copie `sysNAND.bin` și `sysNAND.bin.sha` la o locație sigură; fă copii de rezervă în mai multe locații; aceste copii de rezervă te vor salva de la un brick în viitor **(copia de rezervă ar trebui să fie una dintre [aceste](https://github.com/Plailect/Guide/wiki/NAND-Size) mărimi; dacă nu este așa, ar trebui să îl ștergi și să faci altul!)**
 22. Poți să ștergi `sysNAND.bin` și `sysNAND.bin.sha` de pe cardul SD după ce l-ai copiat
 23. Pune cardul înapoi în 3DS, apasă Start pentru a restarta
