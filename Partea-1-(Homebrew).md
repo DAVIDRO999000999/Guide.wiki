@@ -26,9 +26,9 @@ Această secțiune vă va duce prin descărcarea unui homebrew starter pack făc
 Toate exploiturile de varietatea *hax (care sunt cele mai folosite ca Ninjhax, oot3dhax, menuhax, și browserhax), după ce își setează codul de exploit, lansează un fișier numit `boot.3dsx`, care este homebrew launcher în acest caz. Fișierul poate fi orice homebrew dar homebrew launcher este preferat deoarece ne lasă să lansam *alt* homebrew odată ce rulează.
 Acest ghid folosește browserhax, care lansează homebrew launcher printr-un site exploit, dupaia instalăm menuhax, care este o temă exploatată și rulează Homebrew Launcher la pornire. Ambele exploituri au fost rezolvate cu updateul 10.6.0, și dacă folosiți 10.6.0 sau mai sus, vă va trebui un joc de mai sus.
 
-Orice versiune mai sus de 9.9.0 includ un check de versiune odată ce lansați browserul și nu vă va lăsa să mergeți pe orice site fără a fi pe cea mai nouă versiune, asta înseamnă că ar trebui să updatezi pentru a rula browserhax, dar asta ar însemna să rezolvam problema pe care browserhax o folosește.
+Orice versiune mai sus de 9.9.0 includ o verificare de versiune odată ce lansați browserul și nu vă va lăsa să mergeți pe orice site fără a fi pe cea mai nouă versiune, asta înseamnă că ar trebui să updatezi pentru a rula browserhax, dar asta ar însemna să rezolvam problema pe care browserhax o folosește.
 
-[Workaroundul](https://yls8.mtheall.com/3dsbrowserhax.php) pentru asta, descoperit de [yellows8](https://github.com/yellows8), este să schimbăm data la data de mai jos, apoi să dăm initalize save data rapid (*înainte* ca 3dsul să se conecteze la serverele Nintendo și să verifice versiunea browser). La acest punct, poți continua să folosești browserul normal până ce ceasul ajunge la o zi mai târziu sau închizi browserul.
+[Rezolvarea](https://yls8.mtheall.com/3dsbrowserhax.php) pentru asta, descoperit de [yellows8](https://github.com/yellows8), este să schimbăm data la data de mai jos, apoi să dăm initalize save data rapid (*înainte* ca 3dsul să se conecteze la serverele Nintendo și să verifice versiunea browser). La acest punct, poți continua să folosești browserul normal până ce ceasul ajunge la o zi mai târziu sau închizi browserul.
 
 Urmărind asta, când instalăm menuhax (o tema cu un exploit) pentru a lansa `boot.3dsx` (în acest caz Homebrew Launcher) când ținem D-Pad jos la pornire.
 
