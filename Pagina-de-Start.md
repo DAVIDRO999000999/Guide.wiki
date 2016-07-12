@@ -29,7 +29,7 @@ O mare parte din acest ghid presupune crearea unor multiple copii de rezerva a N
 
 C, K, T pot fi în măsură să treacă la U, E sau J temporar, dar se afla in afara domeniului.
 
-Acest ghid a fost scris de mine cu procesul de rafinat și software-ul dezvoltat de cei de la [#Cakey pe FreeNode] (http://webchat.freenode.net/?channels=%23Cakey). A se vedea pagina de credite pentru creditele complete, acest ghid nu ar exista acei oameni.
+Acest ghid a fost scris de mine cu procesul de rafinat și software-ul dezvoltat de cei de la [#Cakey pe FreeNode] (http://webchat.freenode.net/?channels=%23Cakey). A se vedea pagina de credite pentru creditele complete, acest ghid nu ar exista fără acei oameni.
 
 Sha256Sum | Zip File
 :---: | :---:
