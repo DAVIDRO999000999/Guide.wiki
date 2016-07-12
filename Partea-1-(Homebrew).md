@@ -9,7 +9,7 @@ Folosiți următoarele instrucțiuni pentru alte căi de intrare *în loc de* Pa
     
 + [Ninjhax](http://smealum.github.io/ninjhax2/) (îți trebuie Cubic Ninja)    
 + [smashbroshax](https://gbatemp.net/threads/397194/) (îți trebuie Super Smash Bros. **și funcționează doar pe New3DS**) 
-+ [oot3dhax](https://github.com/yellows8/oot3dhax) (îți trebuie Ocarina of Time 3D și powersave-uri saul alt 3DS cu homebrew)       
++ [oot3dhax](https://github.com/yellows8/oot3dhax) (îți trebuie Ocarina of Time 3D și powersave-uri sau alt 3DS cu homebrew)       
 + [supermysterychunkhax](https://smd.salthax.org/) (îți trebuie Pokemon Super Mystery Dungeon și alt 3DS cu homebrew)
 + [freakyhax](http://plutooo.github.io/freakyhax/) (îți trebuie Freakyforms Deluxe)
 + [basehaxx](http://mrnbayoh.github.io/basehaxx/) (îți trebuie Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 cu abilitatea de a avea o bază secretă si alt 3DS cu homebrew)
