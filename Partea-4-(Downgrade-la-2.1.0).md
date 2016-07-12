@@ -2,7 +2,7 @@
 
 OTP-ul este o regiune de memorie unica din care sunt derivate chei unice pentru fiecare consolă, dar metoda nu este cunoscută incă.
 
-OTP este o cerință de a utiliza arm9loaderhax, care devine, printre altele, rata de 100% de boot, viteza de boot RedNAND aproape la fel de rapid ca SysNAND regulat (folosind ceva de genul Luma3DS), si acces foarte rapid la ARM9. In viitor, acest lucru va permite rularea lucruri ca Decrypt9 să te salvezi de la un brick fără hardmod și alte lucruri minunate.
+OTP este o cerință de a utiliza arm9loaderhax, care devine, printre altele, rata de 100% de boot, viteza de boot RedNAND aproape la fel de rapid ca SysNAND regulat (folosind ceva de genul Luma3DS), si acces foarte rapid la ARM9. In viitor, acest lucru va permite rularea a lucruri ca Decrypt9 să te salvezi de la un brick fără hardmod și alte programe bazate pe arm9loaderhax.
 
 De la versiunea 3.0, OTP este blocat devreme în pornirea SysNAND. Există un exploit doar pe New3DS, care funcționează pe 9.6, dar este nevoie de hardware suplimentar. Soluția pe care o folosim este de a retrograda RedNAND (pentru a ne asigura că nu facem downgrade parțial) la 2.1, apoi flash RedNAND la sysNAND pentru a obține OTP.
 
