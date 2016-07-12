@@ -23,7 +23,7 @@ Acest ghid vă va duce prin etapele de a obține un punct de intrare Homebrew La
 
 **Dacă totul merge conform planului, Nu veți pierde nimic și ghidul se încheie cu tot ceea ce ai început (jocuri, salvări, etc vor fi păstrate).**
 
-Cele China, Coreea, Taiwan și regiunile livrate împreună cu versiunea 4.X, care este, după blocaj OTP, și, ca atare, nu se poate face retrogradare suficient de mult pentru a obține OTP lor sau pentru a folosi arm9loaderhax.
+Cele China, Coreea, Taiwan sunt regiunile livrate împreună cu versiunea 4.X, care este, după blocaj OTP, și, ca atare, nu se poate face retrogradare suficient de mult pentru a obține OTP lor sau pentru a folosi arm9loaderhax.
 
 O mare parte din acest ghid presupune crearea unor multiple copii de rezerva a NAND-ului,precum si multiple retrogradari,astfel încât întregul proces poate dura mai multe ore grație procesorului lent al 3DSului
 
