@@ -1,14 +1,14 @@
 Hombrew Launcher are multe căi de lansare, sau multe metode de lansare. Dar cel mai comun este browserhax, care lansează Homebrew Launcher folosind doar browserul. Asta poate fi folosit pentru a instala menuhax, care te lasă să ți apăsat un buton la pornirea consolei pentru a lansa Homebrew Launcher înainte de restul sistemului.
 
-9.0.0 - 9.8.0: Urmează ghidul, dar sari peste schimbarea dății și Initalize Save Data de la început
+9.0.0 - 9.8.0: Urmează ghidul, dar sari peste schimbarea dății și Initialize Save Data de la început
 
-9.9.0 - 10.5.0: Urmează ghidul ca scris.
+9.9.0 - 10.5.0: Urmează ghidul ca și scris.
 
 10.6.0 - 11.0.0, au o versiune browser (Ultimul număr în versiune, ca 11.0.0**-33**) mai mică decât **-20**:    
 Folosiți următoarele instrucțiuni pentru alte căi de intrare *în loc de* Partea 1 (ca Browserhax și menuhax care au fost rezolvate cu 10.6.0 și nu va mai funcționa și versiuni mai mici de -20 nu pot fi folosite cu Browserhax.)
     
 + [Ninjhax](http://smealum.github.io/ninjhax2/) (îți trebuie Cubic Ninja)    
-+ [smashbroshax](https://gbatemp.net/threads/397194/) (îți trebuie Super Smash Bros. and **și funcționează doar pe New3DS**) 
++ [smashbroshax](https://gbatemp.net/threads/397194/) (îți trebuie Super Smash Bros. **și funcționează doar pe New3DS**) 
 + [oot3dhax](https://github.com/yellows8/oot3dhax) (îți trebuie Ocarina of Time 3D și powersave-uri saul alt 3DS cu homebrew)       
 + [supermysterychunkhax](https://smd.salthax.org/) (îți trebuie Pokemon Super Mystery Dungeon și alt 3DS cu homebrew)
 + [freakyhax](http://plutooo.github.io/freakyhax/) (îți trebuie Freakyforms Deluxe)
@@ -16,14 +16,14 @@ Folosiți următoarele instrucțiuni pentru alte căi de intrare *în loc de* Pa
 
 **11.0.0: Iți trebuie un hardmod pentru a completa Partea a II-a.**
 
-<9.0.0: poți găsi instrucțiuni pentru a updata la 9.2.0-20 [aici](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update). Browserhax nu suportă versiuni mai mici de 9.0.0.
+<9.0.0: poți găsi instrucțiuni pentru a face update la 9.2.0-20 [aici](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update). Browserhax nu suportă versiuni mai mici de 9.0.0.
 
-Dacă folosești un joc pentru hax, va trebui să folosești același joc pentru a intra în HomeBrew Launcher folosindul în locul lui browserhax sau menuhax cât sunteți pe 10.6.0/10.7.0. După ce ați completat downgradeul la 9.2.0, nu vă mai trebuie jocul pentru a completa restul ghidului.
+Dacă folosești un joc pentru hax, va trebui să folosești același joc pentru a intra în Homebrew Launcher folosindul în locul lui browserhax sau menuhax cât sunteți pe 10.6.0/10.7.0. După ce ați completat downgradeul la 9.2.0, nu vă mai trebuie jocul pentru a completa restul ghidului.
 
 #### Pașii
 
 Această secțiune vă va duce prin descărcarea unui homebrew starter pack făcut de [smea](https://github.com/smealum) care include fișierele necesare pentru a rula homebrew launcher('boot.3dsx') și alte aplicații ('/3ds/')
-Toate exploiturile de varietatea \*hax (care sunt cele mai folosite ca Ninjhax, oot3dhax, menuhax, și browserhax), după ce își setează codul de exploit, lansează un fișier numit `boot.3dsx`, care este homebrew launcher în acest caz. Fișierul poate fi orice homebrew dar homebrew launcher este preferat deoarece ne lasă să lansam *alt* homebrew odată ce rulează.
+Toate exploiturile de varietatea *hax (care sunt cele mai folosite ca Ninjhax, oot3dhax, menuhax, și browserhax), după ce își setează codul de exploit, lansează un fișier numit `boot.3dsx`, care este homebrew launcher în acest caz. Fișierul poate fi orice homebrew dar homebrew launcher este preferat deoarece ne lasă să lansam *alt* homebrew odată ce rulează.
 Acest ghid folosește browserhax, care lansează homebrew launcher printr-un site exploit, dupaia instalăm menuhax, care este o temă exploatată și rulează Homebrew Launcher la pornire. Ambele exploituri au fost rezolvate cu updateul 10.6.0, și dacă folosiți 10.6.0 sau mai sus, vă va trebui un joc de mai sus.
 
 Orice versiune mai sus de 9.9.0 includ un check de versiune odată ce lansați browserul și nu vă va lăsa să mergeți pe orice site fără a fi pe cea mai nouă versiune, asta înseamnă că ar trebui să updatezi pentru a rula browserhax, dar asta ar însemna să rezolvam problema pe care browserhax o folosește.
