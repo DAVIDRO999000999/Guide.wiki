@@ -45,7 +45,7 @@
   **A:** Pentru sprijin, contactați-mă sau orice alt operator de canal de la [#3dshacks de pe Rizon IRC] (https://qchat.rizon.net/?channels=3dshacks&uio=d4).
 
 + <a name="faq_le4gbsd" />**Q:** *Pot face acest lucru cu un card de 4GB (sau mai mic)?*    
-  **A:** S-ar putea sa fiți capabili de a face acest lucru cu 4GB, dar orice este mai mic împinge limitele, pentru că emuNAND în sine va lua aproximativ 1GB de spațiu și backup-urile NAND sunt mari. Poate fi necesar să demonteazi cardul SD pentru a transfera fișiere către sau de la computer mai frecvent decât ghidul instructează. Daca faci acest lucru ești pe propriul risc.
+  **A:** S-ar putea sa fiți capabili de a face acest lucru cu 4GB, dar orice este mai mic împinge limitele, pentru că emuNAND în sine va lua aproximativ 1GB de spațiu și copiile de rezerva NAND sunt mari. Poate fi necesar să demonteazi cardul SD pentru a transfera fișiere către sau de la computer mai frecvent decât ghidul instructează. Daca faci acest lucru ești pe propriul risc.
 
 + <a name="faq_ge128gbsd" />**Q:** *Pot să folosesc un card SD de 128 de GB(sau mai mare)?*    
   **A:** Da, Dar unii utilizatori au raportat reducerea vitezei atunci când se utilizează astfel de dimensiuni mari. Rețineți că nu puteți formata cardul cu exFAT; trebuie să-l formatați cu FAT32.
