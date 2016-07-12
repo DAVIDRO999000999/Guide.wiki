@@ -30,7 +30,7 @@ Se întâmplã ocazional , cauza este necunoscută. Butoanele încă merg, doar 
 1. Încearcă să resetezi configul
    1. Șterge `/luma/config.bin` de pe cardul SD
    2. Setează opțiunile când încerci sa pornești RedNAND.
-2. Încearca să d-ai restore la un backup. *(Ar trebui să ai unul)*
+2. Încearca să d-ai restore la o copie de rezervă. *(Ar trebui să ai una)*
 
 ## <a name="ts_otphelper_verify_fail" />OTPHelper nu poate să îmi verifice NAND-ul
 
@@ -63,12 +63,12 @@ Asta se va întâmpla din cauza unui NAND fragmentat (cauzat de 'rxTools' FBI in
 
 Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defragment la NAND folosind Decrypt9 pentru a da dump la partiția CTRNAND, apoit montând-o pe calculator folosind ceva de genul [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) și defragmentând acel CTRNAND montat folosind ceva ca [Defraggler](https://www.piriform.com/defraggler/download/standard).
 
-## <a name="ts_otp_helper" />OTPHelper/Decrypt9 nu dă restore / nu îmi poate găsi backup-ul NAND
+## <a name="ts_otp_helper" />OTPHelper/Decrypt9 nu dă restore / nu îmi poate găsi copie de rezervă NAND
 
 1. Fi sigur că nu ai nici un folder numit "Decrypt9" pe **rădăcina** cardului SD
 1. Încearcă să re-descarci și să re-copi fișierele pentru OTPHelper
 3. Încearca să verifici file systemul cardului tău SD folosind ceva de genul `fsck.vfat <locația partiției>` (pe *nix) sau `CHKDSK <litera cardului SD> /F` (pe Windows)
-2. Încearca să faci un backup la toate fișierele de pe cardul SD, formateaza cardul, și copiăle înapoi
+2. Încearca să faci o copie de rezervă la toate fișierele de pe cardul SD, formateaza cardul, și copiăle înapoi
 5. Încearca un card SD diferit.
 
 ## <a name="ts_sys_down" />Ecran negru pe SysNAND după downgrade
@@ -78,7 +78,7 @@ Poți să dai flash la SysNAND la propriul risc, sau să încerci să d-ai defra
    2. Scoate cardul SD.
    3. Pornește 3DS-ul.
    4. Când ecranul principal apare poți să pui cardul SD inapoi.
-2. Dacă ai un hardmod și un backup NAND, dă flash la backup pe SysNAND.
+2. Dacă ai un hardmod și o copie de rezervă NAND, dă flash la copia de rezervă pe SysNAND.
 3. Încearcă să pornești în recovery mode și să faci update.    
    *Probabil nu va merge pe un O3DS pe 2.1.0*    
    **Acest lucru probabil va strica un N3DS pe 2.1.0**
