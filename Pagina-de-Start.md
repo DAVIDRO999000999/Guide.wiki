@@ -19,7 +19,7 @@ Acest ghid funcționează pentru New 3DS, 3DS vechi, și 2DS în EUR, JPN, și r
 
 Acest ghid utilizează arm9loaderhax, cea mai nouă și cea mai bună metodă de firmware care ne oferă un control complet al sistemului doar milisecunde în pornirea lui, care este similar cu efectul BootMii pentru Wii. Beneficiile acestui fapt sunt numeroase, și, ca atare, se recomandă utilizarea acestui ghid asupra oricărei alte care se bazează pe software depășite (cum ar fi menuhax sau rxTools). (Noi folosim rxTools în ghidul de update la 9.2.0, deoarece nimic altceva suporta versiuni de software foarte vechi.)
 
-Acest ghid vă va duce prin etapele de a obține un punct de intrare Homebrew Launcher, retrogradarea la 9.2.0 pentru a reactiva problema de securitate in ARM9-kernel, care au fost blocate, declasarea la versiunea 2.1.0 pentru a obține un OTP unic, apoi instalarea arm9loaderhax + Luma3DS pentru homebrew permanent pe SysNAND și un firmware custom.
+Acest ghid vă va duce prin etapele de a obține un punct de intrare Homebrew Launcher, retrogradarea la 9.2.0 pentru a reactiva problema de securitate in ARM9-kernel, care au fost blocate, retrogradarea la versiunea 2.1.0 pentru a obține un OTP unic, apoi instalarea arm9loaderhax + Luma3DS pentru homebrew permanent pe SysNAND și un firmware custom.
 
 **Dacă totul merge conform planului, Nu veți pierde nimic și ghidul se încheie cu tot ceea ce ai început cu (jocuri, salvări, etc vor fi păstrate).**
 
