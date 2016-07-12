@@ -56,7 +56,7 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 
 ##### Secțiunea I - Muncă de Pregătire
 
-1. **Acum este un moment bun să folosești un [save manager](https://github.com/meladroit/svdt/releases) pentru a face backup la orice salvări (fă pașii 10 - 18 apoi instalează [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA) (în caz că ceva nu merge ca la plan)**
+1. **Acum este un moment bun să folosești un [save manager](https://github.com/meladroit/svdt/releases) pentru a face o copie de rezervă la orice salvări (fă pașii 10 - 18 apoi instalează [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA) (în caz că ceva nu merge ca la plan)**
 1. Copie folderul `OTPHelper` din arhiva OTPHelper și folderul `Decrypt9WIP` din arhiva Decrypt9 în folderul `/3ds/` pe cardul SD
 2. Copie `PlaiSysUpdater.cia` din arhiva PlaiSysUpdater, `TinyFormat.cia` din arhiva TinyFormat, și `arm11.bin` și `arm9.bin` din arhiva OTPHelper la rădăcina cardului SD
 18. Pune cardul SD în 3DS, apoi pornește RedNAND cu orice CFW (dacă ai urmărit Partea 3, poți să faci asta folosind Luma3DS din Homebrew Launcher)
@@ -74,15 +74,15 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 17. Apasă jos odată pentru a selecta `FBI_inject_with_banner.app`, apoi apasă A și confirmă pentru a injecta
 18. Du-te la meniul principal, apoi apasă Start pentru a restarta
 
-##### Secțiunea II - Backupuri NAND
+##### Secțiunea II - Copii de rezervă NAND
 
 19. Intră în Homebrew Launcher pe SysNAND folosind calea preferată
 20. Deschide OTPHelper (asta poate lua câteva încercări)
 21. Du-te la "NAND Backup & Restore"
-19. Backup EmuNAND la `emuNAND_original.bin` **(poți să folosești Sus și Jos / Stânga și Dreapta pentru a schimba numele)**
-29. Backup SysNAND la `sysNAND_original.bin`
+19. Copie de rezervă EmuNAND în `emuNAND_original.bin` **(poți să folosești Sus și Jos / Stânga și Dreapta pentru a schimba numele)**
+29. Copie de rezervă SysNAND în `sysNAND_original.bin`
 7. Apasă Select pe meniul principal pentru a ejecta cardul SD
-8. Pune cardul SD în calculator, apoi copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.bin.sha`, și `emuNAND_original.bin.sha` la un folder sigur pe calculator, îți vor trebui mai târziu **(Backuprile ar trebui să fie una dintre aceste mărimi [this](https://github.com/Plailect/Guide/wiki/NAND-Size); dacă nu sunt, ar trebui să le ștergi și să faci altele!)**
+8. Pune cardul SD în calculator, apoi copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.bin.sha`, și `emuNAND_original.bin.sha` la un folder sigur pe calculator, îți vor trebui mai târziu **(Copiile de rezervă ar trebui să fie una dintre aceste mărimi [this](https://github.com/Plailect/Guide/wiki/NAND-Size); dacă nu sunt, ar trebui să le ștergi și să faci altele!)**
 9. Șterge `emuNAND_original.bin` de pe cardul SD
 9. Dacă ai un card SD mic și îți trebuie spațiu, șterge și `sysNAND_original.bin` de pe cardul SD
 
@@ -107,7 +107,7 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 ##### Section IV - Downgrade
 26. Restartează în SysNAND, apoi intră în Homebrew Launcher folosind calea preferată
 27. Deschide OTPHelper, apoi dute la "NAND Backup and Restore", și selectează "EmuNAND Backup"
-28. Fă backup la RedNAND cu numele `emuNAND_formatted.bin`
+28. Fă o copie de rezervă la RedNAND cu numele `emuNAND_formatted.bin`
 29. Apasă Select pe meniul principal pentru a ejecta cardul SD
 23. Pune cardul SD în calculator, apoi copie `emuNAND_formatted.bin` și `emuNAND_formatted.bin.sha` într-o locație sigură
 24. Șterge orice folder numit `updates` de pe cardul SD care poate să fi rămas de la un downgrade sau update
@@ -116,11 +116,11 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 28. Deschide PlaiSysUpdater **pe RedNAND**
 29. Apasă X pentru a face downgrade la RedNAND la versiunea 2.1.0    
   + **Dacă ai o eroare în timpul downgrade-ului care se referă la NFIRM, fii sigur că ai citit toate informațiile deasupra "Prezentare generală a etapelor" și ai făcut toate instrucțiunile**
-30. Dacă ai orice eroare în timpul downgrade-ului, dă restore la RedNAND backup din `emuNAND_formatted.bin` folosind OTPHelper prin Homebrew Menu pe SysNAND. Dupaia, poți să re-încerci downgrade-ul pe RedNAND, dând restore în caz de eroare până merge. *Acest proces de downgrade poate lua multe încercări!*     
+30. Dacă ai orice eroare în timpul downgrade-ului, dă restore la copia de rezervă RedNAND din `emuNAND_formatted.bin` folosind OTPHelper prin Homebrew Menu pe SysNAND. Dupaia, poți să re-încerci downgrade-ul pe RedNAND, dând restore în caz de eroare până merge. *Acest proces de downgrade poate lua multe încercări!*     
 31. **RedNAND va fi stricat din cauza downgrade-ului pe New 3DS (nu pe Old 3DS), dar nu vei putea să intri oricum deoarece nici un CFW curent nu suportă un RedNAND de 2.1.0 (un ecran negru când încerci să intri în RedNAND este noraml)**
 32. Restartează în SysNAND, apoi intră în Homebrew Launcher folosind calea de intrare preferată
 33. Deschide OTPHelper
-33. Selectează "One Click Setup" și confirmă (nu îți trebuie un backup dacă te întreabă, dar ar trebui să verifici că ai copiat backup pe calculator deoarece **vei** avea nevoie de el mai târziu). Asta poate lua mult timp.         
+33. Selectează "One Click Setup" și confirmă (nu îți trebuie o copie de rezervă dacă te întreabă, dar ar trebui să verifici că ai copiat o copie de rezervă pe calculator deoarece **vei** avea nevoie de el mai târziu). Asta poate lua mult timp.         
 **(Dacă nu merge sau îți dă o eroare nu continua sau poți să faci o cărămidă DIY cu două ecrane; ar trebui [să urmezi această pagina](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
 35. Roagăte la orice Zeu în care crezi că merge
 36. Restartează
