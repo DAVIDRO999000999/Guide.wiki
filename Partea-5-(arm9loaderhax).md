@@ -18,7 +18,7 @@ Fișierul `arm9loaderhax.bin` este ce fișierul lansat de arm9loaderhax după ce
 
 În acest caz, folosim Luma3DS de [AuroraWright](https://github.com/AuroraWright/) pentru a porni un SysNAND patchuit direct, cea ce înseamnă că nu ne mai trebuie RedNAND, și simplifică folosirea 3DS-ului și salvează spațiu deoarece ștergem RedNAND la final.
 
-Odată arm9loaderhax este instalat și Luma3DS este setat cu setările corecte, facem un backup la cardul SD și îl formatăm folosind EmuNAND9 pentru a șterge, acum învechit RedNAND și să recăpătăm spațiul SD folosit.
+Odată arm9loaderhax este instalat și Luma3DS este setat cu setările corecte, facem o copie de rezervă la cardul SD și îl formatăm folosind EmuNAND9 pentru a șterge, acum învechit RedNAND și să recăpătăm spațiul SD folosit.
 
 În acest proces, noi instalăm și porgrame ca **FBI** *(instalează fișiere CIA)*, **Luma3DS Updater** *(ne ajută să faceum update la CFW ușor)*, **Decrypt9** *(Ne ajută să reparăm un 3DS stricat și multe altele)*, **Hourglass9** *(o versiune mai minimalistică a Decrypt9)*, și **EmuNAND9** *(ne ajută cu RedNAND)*.
 
@@ -43,7 +43,7 @@ arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loader
 
 ##### Secțiunea I - Preparații
 
-1. **Copie `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, și `firm0firm1.xorpad` de la rădăcina cardului SD pe calculatorul dvs.; ele nu înlocuiesc backupuri NAND, dar în caz de NAND backupuri pierdute te pot salva de la pierdere totală a datelor (după ce se mai face un pic de căutări)**
+1. **Copie `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, și `firm0firm1.xorpad` de la rădăcina cardului SD pe calculatorul dvs.; ele nu înlocuiesc copii de rezervă NAND, dar în caz de copii de rezervă NAND pierdute te pot salva de la pierdere totală a datelor (după ce se mai face un pic de căutări)**
 2. Șterge `emergency_SecureInfo_A`, `emergency_movable.sed`, `emergency_title.db`, `emergency_ticket.db`, `NCSD_header_[o/n]3ds.bin`, și `firm0firm1.xorpad` de la rădăcina cardului SD
 2. Șterge folderul `EmuNAND9` de la rădăcina cardului SD dacă ai așa un folder
 3. Copie folderul `a9lh` din arhiva `data_input_v2.zip` la rădăcina cardului SD
@@ -102,7 +102,7 @@ arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loader
 2. Apasă Select pe meniul principal pentru a scoate cardul SD
 4. Șterge `emuNAND_original.bin` și `emuNAND_original.bin.sha` de pe rădăcina cardului SD
 3. **Copie toate fișierele de pe cardul SD pe calculator, toate fișierele vor fi șterse în următorul pas**    
-(dacă ai urmărit partea 3 a ghidului, poți să ștergi backup-ul de acolo - asta îl va înlocui)
+(dacă ai urmărit partea 3 a ghidului, poți să ștergi copia de rezervă de acolo - asta o va înlocui)
 0. Pune cardul înapoi în 3DS.
 2. Ține Y la pornire pentru a lansa EmuNAND9
 4. Du-te la "SD Format Options", apoi "Format SD..."
@@ -113,9 +113,9 @@ arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loader
 ##### Secțiunea VI - Terminând Setup-ul
 
 14. Pune cardul SD înapoi în 3DS
-15. Încă din EmuNAND9, dute în EmuNAND Manager Options și fă un backup la SysNAND în `sysNAND.bin`
+15. Încă din EmuNAND9, dute în EmuNAND Manager Options și fă o copie de rezervă la SysNAND în `sysNAND.bin`
 14. Apasă Select pe meniul principal pentru a ejecta cardul SD, apoi pune-l în calculator
-17. Renumește `sysNAND.bin` în `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` `sysNAND-A9LHAX.bin.sha`, și copie ambele la o locație sigură pe calculator; acesta este un backup SysNAND conținând arm9loaderhax **(Backupul ar trebui să fie una dintre [aceste](https://github.com/Plailect/Guide/wiki/NAND-Size) mărimi; dacă nu este așa ar trebui să îl ștergi și să faci altul!)**
+17. Renumește `sysNAND.bin` în `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` `sysNAND-A9LHAX.bin.sha`, și copie ambele la o locație sigură pe calculator; acesta este o copie de rezervă SysNAND conținând arm9loaderhax **(Copia de rezervă ar trebui să fie una dintre [aceste](https://github.com/Plailect/Guide/wiki/NAND-Size) mărimi; dacă nu este așa ar trebui să îl ștergi și să faci altul!)**
 15. Șterge `sysNAND-A9LHAX.bin` și `sysNAND-A9LHAX.bin.sha` de pe cardul SD
 7. Reintrodu cardul SD în 3DS și apasă Start pentru a reporni
 6. Fă Update la CFW SysNAND(dacă nu este deja)
