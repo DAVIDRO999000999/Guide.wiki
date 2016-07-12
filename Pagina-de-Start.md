@@ -9,27 +9,27 @@ https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
 #### Citiți toate paginile introductive înainte de a continua.
 
-**Înainte de a începe ghidul, trebuie să se cunoască riscurile de 3DS hacking: De fiecare dată când modificați sistemul dumneavoastră, există întotdeauna potențialul pentru o consolă iremediabilă. Sunt rare, dar încă o posibilitate astfel încât asigurați-vă că urmați toate direcțiile EXACT.**
+**Înainte de a începe ghidul, trebuie să se cunoască riscurile: De fiecare dată când modificați sistemul dumneavoastră, există întotdeauna potențialul pentru o consolă iremediabilă. Sunt rare, dar încă o posibilitate astfel încât asigurați-vă că urmați toate direcțiile EXACT.**
 
-Acest ghid este conceput pentru a ajuta un utilizator să ia un 3DS complet nemodificat din stoc de firmware complet la firmware-ul arm9loaderhax(ceea ce permite un control aproape complet al dispozitivului pentru lucruri, cum ar fi instalarea software-ului la meniul de start).
+Acest ghid este conceput pentru a ajuta un utilizator să ia un 3DS complet nemodificat din firmware stock complet la firmware-ul arm9loaderhax(ceea ce permite un control aproape complet al dispozitivului pentru lucruri cum ar fi instalarea software-ului la meniul de start).
 
-**A existat o oarecare confuzie în rândul utilizatorilor cu privire la dispozitivele pe care le dețin și numele acestora. Vedeți [aceasta](https://github.com/Plailect/Guide/wiki/Device-Info) pagina pentru imagini cu fiecare tip de 3DS.**
+**A existat o oarecare confuzie în rândul utilizatorilor cu privire la dispozitivele pe care le dețin și numele acestora. Vedeți [aceasta](https://github.com/DAVIDRO999000999/Guide/wiki/Device-Info) pagina pentru imagini cu fiecare tip de 3DS.**
 
-Acest ghid merge la New 3DS, 3DS vechi, și 2DS în EUR, JPN, și regiunile din SUA privind firmware-ul 11.0.0 sau mai jos.
+Acest ghid funcționează pentru New 3DS, 3DS vechi, și 2DS în EUR, JPN, și regiunile din SUA privind firmware-ul 11.0.0 sau mai jos.
 
-Acest ghid utilizează arm9loaderhax, cel mai nou și cea mai bună metodă de firmware care ne oferă un control aproape complet al sistemului de doar milisecunde în deschiderea lui, care este similar cu efectul BootMii pentru Wii. Beneficiile acestui fapt sunt numeroase, și, ca atare, se recomandă utilizarea acestui ghid asupra oricărei alte care se bazează pe software depășite (cum ar fi menuhax sau rxTools). (Noi folosim rxTools în ghidul 9.2.0 actualizare, deoarece nimic altceva suporta versiuni de software foarte vechi.)
+Acest ghid utilizează arm9loaderhax, cel mai nou și cea mai bună metodă de firmware care ne oferă un control aproape complet al sistemului doar milisecunde în pornirea lui, care este similar cu efectul BootMii pentru Wii. Beneficiile acestui fapt sunt numeroase, și, ca atare, se recomandă utilizarea acestui ghid asupra oricărei alte care se bazează pe software depășite (cum ar fi menuhax sau rxTools). (Noi folosim rxTools în ghidul de update la 9.2.0, deoarece nimic altceva suporta versiuni de software foarte vechi.)
 
-Acest ghid vă va duce prin etapele de a obține un punct de intrare Homebrew Launcher, retrogradarea la 9.2.0 pentru a reactiva problema de securitate in ARM9-kernel, care au fost blocate, declasarea la versiunea 2.1.0 pentru a obține un OTP unic, apoi instalarea arm9loaderhax + Luma3DS pentru homebrew permanent pe SysNAND și un adevărat firmware.
+Acest ghid vă va duce prin etapele de a obține un punct de intrare Homebrew Launcher, retrogradarea la 9.2.0 pentru a reactiva problema de securitate in ARM9-kernel, care au fost blocate, declasarea la versiunea 2.1.0 pentru a obține un OTP unic, apoi instalarea arm9loaderhax + Luma3DS pentru homebrew permanent pe SysNAND și un firmware custom.
 
-**Dacă totul merge conform planului, Nu veți pierde nimic și ghidul se încheie cu tot ceea ce ai început cu (jocuri, și, salvează, etc vor fi păstrate).**
+**Dacă totul merge conform planului, Nu veți pierde nimic și ghidul se încheie cu tot ceea ce ai început cu (jocuri, salvări, etc vor fi păstrate).**
 
 Cele China, Coreea, Taiwan și regiunile livrate împreună cu versiunea 4.X, care este, după blocaj OTP, și, ca atare, nu se poate face downgrade suficient de mult pentru a obține OTP lor sau de a folosi arm9loaderhax.
 
-O mare parte a acestui ghid este de lungă durată backupri NAND și downgraduri, astfel încât întregul proces poate dura mai multe ore grație procesorului lent al 3DS lui.
+O mare parte a acestui ghid este de lungă durată backupri NAND și downgraduri, astfel încât întregul proces poate dura mai multe ore grație procesorului lent al 3DSului.
 
 C, K, T și regiunile pot fi în măsură să treacă la U, E sau J temporar, dar care se află în afara domeniului de aplicare al acestui ghid.
 
-Acest ghid a fost scris de mine cu procesul de rafinat și software-ul dezvoltat de cei de la peste fine [#Cakey pe FreeNode] (http://webchat.freenode.net/?channels=%23Cakey). A se vedea pagina de credite pentru creditele complete, acest ghid nu ar exista fără ele.
+Acest ghid a fost scris de mine cu procesul de rafinat și software-ul dezvoltat de cei de la [#Cakey pe FreeNode] (http://webchat.freenode.net/?channels=%23Cakey). A se vedea pagina de credite pentru creditele complete, acest ghid nu ar exista acei oameni.
 
 Sha256Sum | Zip File
 :---: | :---:
