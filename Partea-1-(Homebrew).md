@@ -18,7 +18,7 @@ Folosiți următoarele instrucțiuni pentru alte căi de intrare *în loc de* Pa
 
 <9.0.0: poți găsi instrucțiuni pentru a face update la 9.2.0-20 [aici](https://github.com/DAVIDRO999000999/Guide/wiki/9.2.0-Update). Browserhax nu suportă versiuni mai mici de 9.0.0.
 
-Dacă folosești un joc pentru hax, va trebui să folosești același joc pentru a intra în Homebrew Launcher folosindul în locul lui browserhax sau menuhax cât sunteți pe 10.6.0/10.7.0. După ce ați completat downgradeul la 9.2.0, nu vă mai trebuie jocul pentru a completa restul ghidului.
+Dacă folosești un joc pentru hax, va trebui să folosești același joc pentru a intra în Homebrew Launcher folosind-ul în locul lui browserhax sau menuhax cât sunteți pe 10.6.0/10.7.0. După ce ați completat downgradeul la 9.2.0, nu vă mai trebuie jocul pentru a completa restul ghidului.
 
 #### Pașii
 
