@@ -1,6 +1,6 @@
 Această pagină este pentru a ajuta utilizatorii noi să facă diferența între diferitele dispozitive 3DS.
 
-Culorile pot varia, dar nu și plasarea butonului și caracteristicile fiecărui dispozitiv.
+Culorile pot varia, dar fiți atenți la plasarea butoanelor și caracteristicile fiecărui dispozitiv.
 
 ##New 3DS
 
