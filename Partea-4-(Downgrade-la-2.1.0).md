@@ -1,28 +1,28 @@
-** Dacă teai blocat cumva pe 2.1.0, citiți toate informațiile privind [asta](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) pagina înainte de a încerca ceva. S-ar putea să te salveze de la o caramida! **
+**Dacă te-ai blocat cumva pe 2.1.0, citiți toate informațiile privind [asta](https://github.com/DAVIDRO999000999/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) pagina înainte de a încerca ceva. S-ar putea să te salveze de la un softbrick! **
 
-OTP este o regiune unică consolă de taste care consolă specifice par a fi derivate, cu toate că nu se știe cum.
+OTP este o regiune unică pe consolă care conține chei care sunt specifice fiecărei console par a fi derivate, cu toate că nu se știe cum.
 
-OTP este o cerință de a utiliza arm9loaderhax, care devine, printre altele, rata de 100% de boot, viteza de boot RedNAND aproape la fel de rapid ca sysNAND regulat (folosind ceva de genul Luma3DS), si acces foarte timpuriu ARM9. In viitor, acest lucru va permite rularea lucruri ca Decrypt9 să te unbrick fără hardmod și alte instrumente minunat.
+OTP este o cerință de a utiliza arm9loaderhax, care devine, printre altele, rata de 100% de boot, viteza de boot RedNAND aproape la fel de rapid ca SysNAND regulat (folosind ceva de genul Luma3DS), si acces foarte rapid la ARM9. In viitor, acest lucru va permite rularea lucruri ca Decrypt9 să te salvezi de la un brick fără hardmod și alte lucruri minunate.
 
-De la versiunea 3.0, OTP este blocat devreme în sysNAND de boot. Există un nou 3DS exploata numai, care funcționează pe 9.6, dar este nevoie de hardware suplimentar. Soluția pe care o folosim este de a retrograda RedNAND (pentru a ne asigura că nu declasare parțială) la 2,1, apoi flash RedNAND la sysNAND pentru a obține OTP.
+De la versiunea 3.0, OTP este blocat devreme în pornirea SysNAND. Există un exploit doar pe New3DS, care funcționează pe 9.6, dar este nevoie de hardware suplimentar. Soluția pe care o folosim este de a retrograda RedNAND (pentru a ne asigura că nu facem downgrade parțial) la 2.1, apoi flash RedNAND la sysNAND pentru a obține OTP.
 
 Dacă aveți un EmuNAND existent, aveți posibilitatea să urmați această parte fără a comuta la RedNAND urmând toți pașii RedNAND ca și în cazul în care au spus EmuNAND.
 
-Mai multe informații [aici] (https://github.com/Plailect/Guide/wiki/OTP-Info) și [aici] (https://3dbrew.org/wiki/OTP_Registers).
+Mai multe informații [aici] (https://github.com/DAVIDRO999000999/Guide/wiki/OTP-Info) și [aici] (https://3dbrew.org/wiki/OTP_Registers).
 
-** RedNAND SecureInfo_A dvs. trebuie să fie la fel ca dvs. de SysNAND SecureInfo_A sau va BRICK. Dacă ați modificat regiunea RedNAND sau altfel SecureInfo_A modificate în nici un fel, să creați un nou RedNAND sau va BRICK. **
+**RedNAND SecureInfo_A dvs. trebuie să fie la fel ca SecureInfo_A de pe SysNAND sau veți avea softbrick. Dacă ați modificat regiunea RedNAND sau ați făcut o modificare la SecureInfo_A, să creați un nou RedNAND sau veți avea softbrick.**
 
-** TREBUIE downgrade cu pachetul corect pentru regiunea dvs. consolă sau va BRICK. **
+**TREBUIE downgrade cu pachetul corect pentru regiunea dvs. consolă sau veți avea brick.**
 
-* Dacă utilizați ReiNand, trebuie să utilizați cea mai recentă versiune (v4.1 sau mai sus) sau va fi în imposibilitatea de a retrograda NATIVE_FIRM pe EmuNAND / RedNAND și PlaiSysUpdater va eșua 100% din timp. *
+*Dacă utilizați ReiNand, trebuie să utilizați cea mai recentă versiune (v4.1 sau mai sus) sau va fi în imposibilitatea de a retrograda NATIVE_FIRM pe EmuNAND / RedNAND și PlaiSysUpdater va eșua 100% din timp.*
 
 #### Prezentare generală a etapelor
 
-În această secțiune, vom fi declasarea la 2.1.0, în scopul de a beneficia de o supraveghere în 2.1.0 în scopul extragerii [OTP] (https://github.com/Plailect/Guide/wiki/OTP- info) unic pentru consola. Acest fișier de OTP este necesar pentru a instala arm9loaderhax, și ** ** nu pot fi partajate cu alte console.
+În această secțiune, vom fi face downgrade la 2.1.0, în scopul de a beneficia de o supraveghere în 2.1.0 în scopul extragerii [OTP] (https://github.com/DAVIDRO999000999/Guide/wiki/OTP- info) unic pentru fiecare consola. Acest fișier de OTP este necesar pentru a instala arm9loaderhax, și **nu** poate fi partajat cu alte console.
 
-Acest lucru este realizat prin a face copii de siguranță ale ambelor RedNAND și SysNAND, apoi pregătindu-i pentru declasare. Ne pregătim pentru declasare prin punerea toate fișierele pentru diverse aplicații necesare pe cardul SD (inclusiv prin injectare FBI, care este un program de instalare pentru aplicații în format CIA), apoi formatarea RedNAND.
+Acest lucru este realizat prin a face copii de siguranță ale ambelor RedNAND și SysNAND, apoi pregătindu-le pentru downgrade. Ne pregătim pentru downgrade prin punerea a toate fișierele pentru diverse aplicații necesare pe cardul SD (inclusiv prin injectare FBI, care este un program de instalare pentru aplicații în format CIA), apoi formatarea RedNAND.
 
-Noi folosim RedNAND pentru procedura actuala retrogradare, mai degrabă decât SysNAND, pentru că, dacă ceva se instalează în mod abuziv sau nu merge bine, atunci sunt lăsate cu un RedNAND rupt (care poate fi ușor restaurate de la SysNAND), mai degrabă decât să fie lăsat cu un SysNAND rupt, care ar fi o caramida (consola nefuncțională).
+Noi folosim RedNAND pentru procedura actuala a retrogradării, mai degrabă decât SysNAND, pentru că, dacă ceva se instalează în mod abuziv sau nu merge bine, atunci suntem lăsați cu un RedNAND stricat (care poate fi mai ușor de restaurat decât SysNAND), mai degrabă decât să fie lăsat cu un SysNAND stricat, care ar fi o caramida (consola nefuncțională).
 
 Înainte de a declasarea RedNAND, l-am formata mai întâi de două ori (după efectuarea unei copii de rezervă). Formatarea în sine se face pentru a evita orice conflict cu titluri de utilizator instalate și de a crește și mai mult siguranța procesului.
 
