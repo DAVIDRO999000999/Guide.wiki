@@ -2,9 +2,9 @@ Această secțiune este pentru cei care vor să își schimbe regiunea.
 
 **Trebuie să fi completat Partea 5 și să ai instalat arm9loaderhax pentru a face asta.**
 
-**Ar TREBUI să ai un NAND backup pentru arm9loaderhax care știi că merge (ca `sysNAND-A9LHAX.bin`) în caz că ceva dă greș.**
+**Ar TREBUI să ai o copie de rezervă NAND pentru arm9loaderhax care știi că merge (ca `sysNAND-A9LHAX.bin`) în caz că ceva dă greș.**
 
-*Pentru ca eShopul să meargă (doar Old 3DS, New 3DS nu poate acesa eShop după region change), trebuie [să ștergi contul de eShop](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) înainte de a începe apoi dă format la sistem după ce ai completat toți pașii. Apoi trebuie să creezi un cont eShop nou. Vei pierde toate datele tale Jocuri, DLC, teme, și salvări (doar dacă nu faci backup cu [JK Save Manager](https://gbatemp.net/threads/413143/)).*
+*Pentru ca eShopul să meargă (doar Old 3DS, New 3DS nu poate acesa eShop după region change), trebuie [să ștergi contul de eShop](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) înainte de a începe apoi dă format la sistem după ce ai completat toți pașii. Apoi trebuie să creezi un cont eShop nou. Vei pierde toate datele tale Jocuri, DLC, teme, și salvări (doar dacă nu faci o copie de rezervă cu [JK Save Manager](https://gbatemp.net/threads/413143/)).*
 Notează că region change-ul este înca nou și poate cauza probleme.
 
 **Region changing este aproape nefolositor deoarece Luma3DS acum suportă jocuri din altă regiune și [title region emulation](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage) individual.**
@@ -82,6 +82,6 @@ Folosește meniul FBI pentru a șterge orice titlu care se *termină* în litera
 
 Acum poți face update la cea mai nouă versiune
 
-Dacă ai buguri ciudate (dacă ai probleme cu Super Smash Bros sau Monster Hunter 4 pe O3DS), ar trebui să faci un SysNAND backup, apoi un backup la cardul SD, și să faci un format de sistem.
+Dacă ai buguri ciudate (dacă ai probleme cu Super Smash Bros sau Monster Hunter 4 pe O3DS), ar trebui să faci o copie de rezervă SysNAND, apoi o copie de rezervă la cardul SD, și să faci un format de sistem.
 
-*Pentru ca eShopul să fie funcțional (doar pe Old 3DS, New 3DS nu poate acesa eShop după region change), trebuia să fi [șters contul eShop](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) înainte de a începe formatul acum că ai completat toți pașii. Apoi trebuie să faci un cont eShop nou. Îți vei pierde toate datele ca jocuri, DLC, teme, și salvări (doar dacă nu le faci backup cu [JK Save Manager](https://gbatemp.net/threads/413143/)).*
+*Pentru ca eShopul să fie funcțional (doar pe Old 3DS, New 3DS nu poate acesa eShop după region change), trebuia să fi [șters contul eShop](http://en-americas-support.nintendo.com/app/answers/detail/a_id/74/~/how-to-delete-a-nintendo-eshop-account) înainte de a începe formatul acum că ai completat toți pașii. Apoi trebuie să faci un cont eShop nou. Îți vei pierde toate datele ca jocuri, DLC, teme, și salvări (doar dacă nu le faci o copie de rezervă cu [JK Save Manager](https://gbatemp.net/threads/413143/)).*
