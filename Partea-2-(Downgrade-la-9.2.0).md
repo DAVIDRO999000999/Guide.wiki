@@ -4,7 +4,7 @@
 
 [Odată ce se întâmplă această eroare, se poate *numai* să fie fixat folosind modul de recuperare (A + R + L + Sus pe D-Pad) pentru a actualiza la cea mai recentă versiune de sistem.] (Https://github.com/Plailect/PlaiSysUpdater/issues/8# issuecomment-218588857)
 
-[În momentul în care acest ghid este scris, cea mai recentă versiune (11.0.0) a blocat complet toate metodele de downgrade a software-ului, iar dacă cineva se confruntă cu această eroare acestea vor fi blocate de orice reducere suplimentară, cu excepția cazului în care folosesc un hardmod.] (Https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
+[La momentul redactării, cea mai recentă versiune (11.0.0) a blocat complet toate metodele de downgrade a software-ului, iar dacă cineva se confruntă cu această eroare acestea vor fi blocate de orice reducere suplimentară, cu excepția cazului în care folosesc un hardmod.] (Https://github.com/Plailect/PlaiSysUpdater/issues/8#issuecomment-218588857)
 
 ---
 
