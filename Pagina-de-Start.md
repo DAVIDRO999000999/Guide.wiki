@@ -21,7 +21,7 @@ Acest ghid utilizează arm9loaderhax, cea mai nouă și cea mai bună metodă de
 
 Acest ghid vă va duce prin etapele de a obține un punct de intrare Homebrew Launcher, retrogradarea la 9.2.0 pentru a reactiva problema de securitate in ARM9-kernel, care au fost blocate, retrogradarea la versiunea 2.1.0 pentru a obține un OTP unic, apoi instalarea arm9loaderhax + Luma3DS pentru homebrew permanent pe SysNAND și un firmware custom.
 
-**Dacă totul merge conform planului, Nu veți pierde nimic și ghidul se încheie cu tot ceea ce ai început cu (jocuri, salvări, etc vor fi păstrate).**
+**Dacă totul merge conform planului, Nu veți pierde nimic și ghidul se încheie cu tot ceea ce ai început (jocuri, salvări, etc vor fi păstrate).**
 
 Cele China, Coreea, Taiwan și regiunile livrate împreună cu versiunea 4.X, care este, după blocaj OTP, și, ca atare, nu se poate face downgrade suficient de mult pentru a obține OTP lor sau de a folosi arm9loaderhax.
 
