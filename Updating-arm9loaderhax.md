@@ -4,11 +4,11 @@ Până în prezent, arm9loaderhax în sine a fost doar actualizat major doar oda
 
 Vechea versiune a arm9loaderhax (denumit uneori "v1", deoarece a fost instalat folosind SafeA9LHInstaller v1) a fost cea mai recentă versiune a [aplicarea inițială a lui Delebile] (https://github.com/delebile/arm9loaderhax).
 
-Noua versiune a arm9loaderhax (denumit uneori "v2", deoarece acesta este instalat folosind SafeA9LHInstaller v2 sau FIRM81 datorită utilizării sale a fișierelor 8.1 a firmware-ului pentru a face loc pentru sarcini utile mai mari) este cea mai recentă versiune a [Fork AuroraWright lui] (https : //github.com/AuroraWright/arm9loaderhax) a [aplicarea inițială a lui Delebile] (https://github.com/delebile/arm9loaderhax).
+Noua versiune a arm9loaderhax (denumit uneori "v2", deoarece acesta este instalat folosind SafeA9LHInstaller v2 sau FIRM81 datorită utilizării sale a fișierelor 8.1 a firmware-ului pentru a face loc pentru sarcini utile mai mari) este cea mai recentă versiune a unui [Fork de AuroraWright] (https : //github.com/AuroraWright/arm9loaderhax) a [aplicarea inițială a lui Delebile] (https://github.com/delebile/arm9loaderhax).
 
 Avantajele actualizării în acest moment sunt foarte mici și să se asigure numai într-adevăr compatibilitatea cu `fișierele arm9loaderhax.bin`, și ca atare este complet opțională.
 
-Utilizatorii CtrBootManager9, trebuie să utilizați [furculiță OperationNT414C de CtrBootManager] (https://github.com/OperationNT414C/CtrBootManager/releases/tag/V7), care este compatibil cu v2 arm9loaderhax.
+Utilizatorii CtrBootManager9, trebuie să utilizați [forkul OperationNT414C de CtrBootManager] (https://github.com/OperationNT414C/CtrBootManager/releases/tag/V7), care este compatibil cu v2 arm9loaderhax.
 
 Screeninit sarcini utile arm9loaderhax porniți ecranul înainte de a preda controlul la arm9loaderhax.bin (asigurându-vă că funcționează cu toate arm9loaderhax.bin fișiere), în timp ce sarcinile utile arm9loaderhax noscreeninit nu (permițând arm9loaderhax.bin pentru a controla lucruri cum ar fi luminozitatea în timpul de boot). Puteți alege să utilizați fie (ghidul de utilizat pentru sarcinile utile, numai că au screeninit).
 
