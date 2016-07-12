@@ -24,19 +24,19 @@ Acest lucru este realizat prin a face copii de siguranță ale ambelor RedNAND �
 
 Noi folosim RedNAND pentru procedura actuala a retrogradării, mai degrabă decât SysNAND, pentru că, dacă ceva se instalează în mod abuziv sau nu merge bine, atunci suntem lăsați cu un RedNAND stricat (care poate fi mai ușor de restaurat decât SysNAND), mai degrabă decât să fie lăsat cu un SysNAND stricat, care ar fi o caramida (consola nefuncțională).
 
-Înainte de a declasarea RedNAND, l-am formata mai întâi de două ori (după efectuarea unei copii de rezervă). Formatarea în sine se face pentru a evita orice conflict cu titluri de utilizator instalate și de a crește și mai mult siguranța procesului.
+Înainte de a face downgrade la RedNAND, îl vom formata mai întâi de două ori (după efectuarea unei copii de rezervă). Formatarea în sine se face pentru a evita orice conflict cu titluri de utilizator instalate și de a crește și mai mult siguranța procesului.
 
-Motivul pentru care am formata de doua ori, mai degrabă decât doar o dată, se datorează faptului că RedNAND și SysNAND sunt determinate să fie legate în cazul în care ambele au fost formatate același număr de ori (de la crearea RedNAND).
+Motivul pentru care am formatat de doua ori, mai degrabă decât doar o dată, se datorează faptului că RedNAND și SysNAND sunt determinate să fie legate în cazul în care ambele au fost formatate același număr de ori (de la crearea RedNAND).
 
-În cazul în care cei mai mulți utilizatori, din moment ce ai formatat SysNAND în partea 3, formatarea RedNAND va aduce contorul de format pentru fiecare NAND de până la 1 format care le va reconecta și a le determina să citească din aceleași foldere de card SD. În testele noastre, NANDs comportamente ciudate legate expuse în timpul procesului de retrogradare 2.1.0, și din cauza acestui format am RedNAND a doua oară pentru a le deconectez din nou.
+În cazul în care cei mai mulți utilizatori, din moment ce ai formatat SysNAND în partea 3, formatarea RedNAND va aduce contorul de format pentru fiecare NAND la 1 format care le va reconecta și a le determina să citească din aceleași foldere de card SD. În testele noastre, NAND-urile se comportă ciudat legate în timpul procesului de retrogradare la 2.1.0, și din cauza acestui fapt formatat RedNAND a doua oară pentru a le deconecta din nou.
 
-Odată ce preparare, RedNAND este apoi retrogradat la Old 3DS 2.1.0 firmware-ului. Noi folosim apoi OTPHelper, un instrument la îndemână încă o dată creată de [d0k3] (https://github.com/d0k3/), pentru a face restul de configurare 2.1.0 rulând un singur clic Setup sale.
+Odată ce am terminat cu pregătirile, RedNAND este apoi retrogradat la Old 3DS 2.1.0. Noi folosim apoi OTPHelper, un instrument la îndemână încă o dată creată de [d0k3] (https://github.com/d0k3/), pentru a face restul de configurare 2.1.0 rulând un singur clic.
 
-Această configurare verifică mai întâi pentru a vedea dacă consola este un nou 3DS, iar în cazul în care constată una se aplică niște pași unbricking (swapping un antet NAND și fixare tipuri de criptare) pentru a permite noii 3DS pentru a rula un doar 3DS firmware vechi (deoarece New 3DS livrat cu firmware-ul 8.1.0).
+Această configurare verifică mai întâi pentru a vedea dacă consola este un nou 3DS, iar în cazul în care constată una se aplică niște pași unbricking (swapping un NAND header și fixare tipuri de criptare) pentru a permite un New3DS să ruleze un firmware de O3DS (deoarece New 3DS a fost livrat cu firmware-ul 8.1.0).
 
-După această verificare a New 3DS, ea apoi (pe toate consolele) verifică hash-uri de aplicare, în RedNAND pentru a asigura 2.1.0 downgrade finalizat cu succes înainte de a copia RedNAND nostru de SysNAND. Ea face apoi unele controale finale pentru a se asigura tot ceea ce a finalizat cu succes, atunci vă permite să reporniți.
+După această verificare a New 3DS, ea apoi (pe toate consolele) verifică hash-uri de aplicare, în RedNAND pentru a se asigura că downgrade-ul 2.1.0 s-a finalizat cu succes înainte de a copia RedNAND-ul nostru de SysNAND. Ea apoi face unele controale finale pentru a se asigura că tot sa terminat cu suces, atunci vă permite să reporniți.
 
-La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] (https://github.com/b1l1s/2xrsa) de [Bilis] (https://github.com/b1l1s)) să pornim OTPHelper și dump consola unic OTP înainte de a restabili SysNAND noastre de rezervă pentru a merge înapoi la 9.2.0.
+La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe un browser exploit ([ "2xrsa"] (https://github.com/b1l1s/2xrsa) de [Bilis] (https://github.com/b1l1s)) să pornim OTPHelper și să d-ăm dump la OTP înainte de a restabili SysNAND noastre de rezervă pentru a merge înapoi la 9.2.0.
 
 #### De ce ai nevoie
 
@@ -65,7 +65,7 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 12. Restartează în SysNAND
 3. **Fi sigur că ai internetul pornit (nu a fost închis din SysNAND home menu settings)**
 2. Intră în Homebrew Launcher pe SysNAND prin calea preferată
-11. Deschide Decrypt9 **(Asta poate lua câteva încercări)**, apoi dute la "EmuNAND Options", apoi "Miscellaneous...", apoi selectează "Health & Safety Dump" pentru a da dump la Health & Safety într-un fișier numit `hs.app` **(Poți folosi sus, jos / stânga, dreapta pentru a schimba numele)**
+11. Deschide Decrypt9 **(Asta poate lua câteva încercări)**, apoi du-te la "EmuNAND Options", apoi "Miscellaneous...", apoi selectează "Health & Safety Dump" pentru a da dump la Health & Safety într-un fișier numit `hs.app` **(Poți folosi sus, jos / stânga, dreapta pentru a schimba numele)**
 12. Apasă Select pentru a ejecta cardul SD, apoi pune-l în calculator
 13. Extractează Universal Inject Generator, apoi copie `hs.app` de pe cardul SD și `FBI.cia` din arhiva FBI în folderul `input` 
 14. Dublu Click `go.bat` *(sau execută `go.sh` cu Terminal pe Linux, sau double click `Mac_inject_launcher.app` pe Mac)*
@@ -79,10 +79,10 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 19. Intră în Homebrew Launcher pe SysNAND folosind calea preferată
 20. Deschide OTPHelper (asta poate lua câteva încercări)
 21. Du-te la "NAND Backup & Restore"
-19. Copie de rezervă EmuNAND în `emuNAND_original.bin` **(poți să folosești Sus și Jos / Stânga și Dreapta pentru a schimba numele)**
-29. Copie de rezervă SysNAND în `sysNAND_original.bin`
+19. Fă o Copie de rezervă la EmuNAND în `emuNAND_original.bin` **(poți să folosești Sus și Jos / Stânga și Dreapta pentru a schimba numele)**
+29. Fă o Copie de rezervă la SysNAND în `sysNAND_original.bin`
 7. Apasă Select pe meniul principal pentru a ejecta cardul SD
-8. Pune cardul SD în calculator, apoi copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.bin.sha`, și `emuNAND_original.bin.sha` la un folder sigur pe calculator, îți vor trebui mai târziu **(Copiile de rezervă ar trebui să fie una dintre aceste mărimi [this](https://github.com/Plailect/Guide/wiki/NAND-Size); dacă nu sunt, ar trebui să le ștergi și să faci altele!)**
+8. Pune cardul SD în calculator, apoi copie `sysNAND_original.bin`, `emuNAND_original.bin`, `sysNAND_original.bin.sha`, și `emuNAND_original.bin.sha` într-un folder sigur pe calculator, îți vor trebui mai târziu **(Copiile de rezervă ar trebui să fie una dintre aceste [mărimi](https://github.com/DAVIDRO999000999/Guide/wiki/NAND-Size); dacă nu sunt, ar trebui să le ștergi și să faci altele!)**
 9. Șterge `emuNAND_original.bin` de pe cardul SD
 9. Dacă ai un card SD mic și îți trebuie spațiu, șterge și `sysNAND_original.bin` de pe cardul SD
 
@@ -93,12 +93,12 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 20. Navigează la SD apoi `TinyFormat.cia` și apasă A pentru a instala TinyFormat
 21. Apasă home pentru a ieși din FBI, apoi lansează TinyFormat folosind iconița de pe home menu
 7. Apasă Y pentru a formata **RedNAND**
-8. Restartează înapoi în RedNAND și completează setup-ul inițial *fară* a intra în Nintendo Network ID
+8. Restartează înapoi în RedNAND și completează setup-ul inițial *fară* a intra un Nintendo Network ID
   + Fii răbdător, aceasta pornire după formatare a fost raportată să ia chiar și doua minute!
-9. **Repetă pașii 1-6, asta nu este opțional (în alte cuvinte trebuie să folosești TinyFormat pe RedNAND de două ori - dacă nu faci asta, ai o șansă **mult** mai mare să ai o cărămidă de 250 de dolari)**
+9. **Repetă pașii 1-6, asta nu este opțional (în alte cuvinte trebuie să folosești TinyFormat pe RedNAND de două ori - dacă nu faci asta, ai o șansă **mult** mai mare să ai un softbrick)**
 10. Șterge orice modificări TWL_FIRM sau PlaiSysUpdater va da o eroare      
 (dacă nu ai idee ce este asta, nu te gândi; cei mai mulți utilizatori nu trebuie să facă asta)    
-    + Pentru a face asta folosește [3DNUS](https://github.com/zoltx23/3DNUS/releases) pentru a descarcă TWL_FIRM stock sub formă de cia, apoi instaleazăl
+    + Pentru a face asta folosește [3DNUS](https://github.com/zoltx23/3DNUS/releases) pentru a descarcă TWL_FIRM stock sub formă de cia, apoi instalează-l
     + New 3DS TWL_FIRM Title ID: `0004013820000102`
     + Old 3DS / 2DS TWL_FIRM Title ID: `0004013800000102`
 19. Lansează Health and Safety (care este acum FBI)
@@ -106,7 +106,7 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 
 ##### Section IV - Downgrade
 26. Restartează în SysNAND, apoi intră în Homebrew Launcher folosind calea preferată
-27. Deschide OTPHelper, apoi dute la "NAND Backup and Restore", și selectează "EmuNAND Backup"
+27. Deschide OTPHelper, apoi du-te la "NAND Backup and Restore", și selectează "EmuNAND Backup"
 28. Fă o copie de rezervă la RedNAND cu numele `emuNAND_formatted.bin`
 29. Apasă Select pe meniul principal pentru a ejecta cardul SD
 23. Pune cardul SD în calculator, apoi copie `emuNAND_formatted.bin` și `emuNAND_formatted.bin.sha` într-o locație sigură
@@ -120,12 +120,12 @@ La pornirea 2.1.0, folosim un nucleu ARM9 bazat pe browser exploata ([ "2xrsa"] 
 31. **RedNAND va fi stricat din cauza downgrade-ului pe New 3DS (nu pe Old 3DS), dar nu vei putea să intri oricum deoarece nici un CFW curent nu suportă un RedNAND de 2.1.0 (un ecran negru când încerci să intri în RedNAND este noraml)**
 32. Restartează în SysNAND, apoi intră în Homebrew Launcher folosind calea de intrare preferată
 33. Deschide OTPHelper
-33. Selectează "One Click Setup" și confirmă (nu îți trebuie o copie de rezervă dacă te întreabă, dar ar trebui să verifici că ai copiat o copie de rezervă pe calculator deoarece **vei** avea nevoie de el mai târziu). Asta poate lua mult timp.         
-**(Dacă nu merge sau îți dă o eroare nu continua sau poți să faci o cărămidă DIY cu două ecrane; ar trebui [să urmezi această pagina](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
+33. Selectează "One Click Setup" și confirmă (nu îți trebuie o copie de rezervă dacă te întreabă, dar ar trebui să verifici că ai copiat o copie de rezervă pe calculator deoarece **vei** avea nevoie de ea mai târziu). Asta poate lua mult timp.         
+**(Dacă nu merge sau îți dă o eroare nu continua sau poți să faci un softbrick; ar trebui [să urmezi această pagina](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
 35. Roagăte la orice Zeu în care crezi că merge
 36. Restartează
 37. Dacă vezi un ecran negru, încearcă să pornești fără un card SD și să îl pui înapoi cand vezi ecranul principal. Dacă asta nu merge, [poți încerca asta](https://github.com/DAVIDRO999000999/Guide/wiki/Troubleshooting#ts_sys_down)
 
 *(Pe 2DS la 2.1.0, ecranul fiind întins este ok)*
 
-**Au fost câteva reporturi că un New 3DS pe 2.1.0 lăsat în sleep mode pentru mult timp a cauzat o cărămidă cu două ecrane. Din cauza asta, ar trebui să eviți să lași 3DS-ul în sleep mode și să completezi Partea V cât de repede posibil.**
+**Au fost câteva raporturi că un New 3DS pe 2.1.0 lăsat în sleep mode pentru mult timp a cauzat o cărămidă cu două ecrane. Din cauza asta, ar trebui să eviți să lași 3DS-ul în sleep mode și să completezi Partea V cât de repede posibil.**
