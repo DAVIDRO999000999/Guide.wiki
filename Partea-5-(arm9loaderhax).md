@@ -1,8 +1,8 @@
-**Nu poți folosi OTP de la altă consolă sau vei avea o cărămidă GARANTATĂ.**
+**Nu poți folosi OTP de la altă consolă sau vei avea un softbrick GARANTAT.**
 
 Ultimul pas al acestui ghid este să instalăm arm9loaderhax și să setam Luma3DS așa în cât să ruleze milisecunde în pornire. Asta este reușit folosind SafeA9LHInstaller de [AuroraWright](https://github.com/AuroraWright/).
 
-Asta va folosi [AuroraWright's Fork](https://github.com/AuroraWright/arm9loaderhax) de arm9loaderhax.
+Asta va folosi [Forkul făcut de AuroraWright](https://github.com/AuroraWright/arm9loaderhax) de arm9loaderhax.
 
 Acest ghid folosește "Updated SysNAND" mode, în care copiem RedNAND la SysNAND (pentru a păstra jocuri și altele) și instalăm arm9loaderhax pentru a avea SysNAND hax permanent fără RedNAND.
 
@@ -12,24 +12,24 @@ O să și setăm abilitatea de a lansa diferite payloaduri folosind arm9loaderha
 
 În această secțiune, vom merge prin procesul care toți ceilalți pași ne au ajutat să ajungem la: instalând arm9loaderhax.
 
-Aceast exploit este aproape cel mai bun tip posibil deoarece este instalabil permanent în NAND, și rulează înainte de restul sistemului, cea ce înseamnă că nu doar functionează pe **toate** versiunile odată ce este instalat, dar ne poate ajuta și în cazul unei cărămide.
+Aceast exploit este aproape cel mai bun tip posibil deoarece este instalabil permanent în NAND, și rulează înainte de restul sistemului, cea ce înseamnă că nu doar functionează pe **toate** versiunile odată ce este instalat, dar ne poate ajuta și în cazul unui softbrick.
 
-Fișierul `arm9loaderhax.bin` este ce fișierul lansat de arm9loaderhax după ce este încărcat de pe NAND, și poate fi orice payload ARM9 valid. Acest fișier poate fi înlocuit la orice timp, deși Luma3DS ne lasă să lansăm alte payloaduri prin ținerea butoanelor configurate la pornire(ca menuhax doar că de vro **100x** mai rapid).
+Fișierul `arm9loaderhax.bin` este fișierul lansat de arm9loaderhax după ce este încărcat de pe NAND, și poate fi orice payload ARM9 valid. Acest fișier poate fi înlocuit la orice timp, deși Luma3DS ne lasă să lansăm alte payloaduri prin ținerea butoanelor configurate la pornire(ca menuhax doar că de vro **100x** mai rapid).
 
 În acest caz, folosim Luma3DS de [AuroraWright](https://github.com/AuroraWright/) pentru a porni un SysNAND patchuit direct, cea ce înseamnă că nu ne mai trebuie RedNAND, și simplifică folosirea 3DS-ului și salvează spațiu deoarece ștergem RedNAND la final.
 
-Odată arm9loaderhax este instalat și Luma3DS este setat cu setările corecte, facem o copie de rezervă la cardul SD și îl formatăm folosind EmuNAND9 pentru a șterge, acum învechit RedNAND și să recăpătăm spațiul SD folosit.
+Odată ce arm9loaderhax este instalat și Luma3DS este setat cu setările corecte, facem o copie de rezervă la cardul SD și îl formatăm folosind EmuNAND9 pentru a șterge, acum învechit RedNAND și să recăpătăm spațiul SD folosit.
 
-În acest proces, noi instalăm și porgrame ca **FBI** *(instalează fișiere CIA)*, **Luma3DS Updater** *(ne ajută să faceum update la CFW ușor)*, **Decrypt9** *(Ne ajută să reparăm un 3DS stricat și multe altele)*, **Hourglass9** *(o versiune mai minimalistică a Decrypt9)*, și **EmuNAND9** *(ne ajută cu RedNAND)*.
+În acest proces, noi instalăm și porgrame ca **FBI** *(instalează fișiere CIA)*, **Luma3DS Updater** *(ne ajută să facem update la CFW ușor)*, **Decrypt9** *(Ne ajută să reparăm un 3DS stricat și multe altele)*, **Hourglass9** *(o versiune mai minimalistică a Decrypt9)*, și **EmuNAND9** *(ne ajută cu RedNAND)*.
 
-arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loaderhax.bin (fiind sigur că merge cu toate fișierele arm9loaderhax.bin), dar noscreeninit arm9loaderhax nu fac asta (dând voie la arm9loaderhax.bin să controleze chestii ca luminz la pornire). Poți să folosești oricare.
+arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loaderhax.bin (fiind sigur că merge cu toate fișierele arm9loaderhax.bin), dar noscreeninit arm9loaderhax nu face asta (dând voie la arm9loaderhax.bin să controleze chestii ca lumina la pornire). Poți să folosești oricare.
 
 #### De ce ai nevoie
 
 * [data_input**_v2**.zip](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * [aeskeydb.bin](https://mega.nz/#!lhMnnDRJ!1ss7wJNU6ep02nCzEBHLytZd6he79UAnvq7G9hzL2uk) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDdGRPbzltTzJTRzg))
 * Ultima versiune de [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)    
-   + See above paragraphs for explanation of "screeninit" and "noscreeninit"
+   + Vezi paragraphele de mai sus pentru explicații între "screeninit" și "noscreeninit"
 * Ultima versiune de [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * Ultima versiune de [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
 * Ultima versiune de [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
@@ -88,7 +88,7 @@ arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loader
 2. Apasă Start pentru a salva și a restarta
 18. După asta, pornind la un ecran negru este normal (Luma3DS nu poate porni un NAND de 2.1.0).
 
-##### Secțiunea IV - Copiând informațiile RedNAND pe SysNAND
+##### Secțiunea IV - Copiiând informațiile RedNAND pe SysNAND
 
 1. Deschide Hourglass9 din arm9loaderhax folosind Start la pornire
 1. Du-te la "SysNAND Backup/Restore..."
@@ -113,9 +113,9 @@ arm9loaderhax screeninit deschide ecranul înainte de a da control la arm9loader
 ##### Secțiunea VI - Terminând Setup-ul
 
 14. Pune cardul SD înapoi în 3DS
-15. Încă din EmuNAND9, dute în EmuNAND Manager Options și fă o copie de rezervă la SysNAND în `sysNAND.bin`
+15. Încă din EmuNAND9, du-te în EmuNAND Manager Options și fă o copie de rezervă la SysNAND în `sysNAND.bin`
 14. Apasă Select pe meniul principal pentru a ejecta cardul SD, apoi pune-l în calculator
-17. Renumește `sysNAND.bin` în `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` `sysNAND-A9LHAX.bin.sha`, și copie ambele la o locație sigură pe calculator; acesta este o copie de rezervă SysNAND conținând arm9loaderhax **(Copia de rezervă ar trebui să fie una dintre [aceste](https://github.com/Plailect/Guide/wiki/NAND-Size) mărimi; dacă nu este așa ar trebui să îl ștergi și să faci altul!)**
+17. Renumește `sysNAND.bin` în `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` `sysNAND-A9LHAX.bin.sha`, și copie ambele la o locație sigură pe calculator; acesta este o copie de rezervă SysNAND conținând arm9loaderhax **(Copia de rezervă ar trebui să fie una dintre [aceste](https://github.com/DAVIDRO999000999/Guide/wiki/Mărimi-NAND) mărimi; dacă nu este așa ar trebui să o ștergi și să faci alta!)**
 15. Șterge `sysNAND-A9LHAX.bin` și `sysNAND-A9LHAX.bin.sha` de pe cardul SD
 7. Reintrodu cardul SD în 3DS și apasă Start pentru a reporni
 6. Fă Update la CFW SysNAND(dacă nu este deja)
